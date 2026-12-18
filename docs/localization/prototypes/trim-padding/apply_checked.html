@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seal of Rimsala — Correctif expérimental</title>
+<style>
+:root {color-scheme:light dark; font-family:system-ui,sans-serif; line-height:1.55; --ink:#14233b; --paper:#f5f7fb; --card:#fff; --edge:#d6deea; --accent:#245dbe; --muted:#52647a; }
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink)} main{max-width:740px;margin:0 auto;padding:48px 22px} h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;margin:0 0 12px} h2{font-size:1.08rem;margin:0 0 12px} p{margin:0 0 14px} .subtitle{color:var(--muted);max-width:59ch} .panel{border:1px solid var(--edge);background:var(--card);border-radius:14px;padding:24px;margin-top:24px} label{display:block;font-weight:650;margin-bottom:8px} input{max-width:100%;font-size:1rem;margin-bottom:16px} button{font:inherit;font-weight:650;background:var(--accent);color:white;border:0;border-radius:8px;padding:12px 18px;cursor:pointer;width:100%} button:disabled{opacity:.48;cursor:not-allowed} .status{padding:12px 14px;border:1px solid var(--edge);border-radius:8px;overflow-wrap:anywhere;margin:12px 0 16px}.status.ok{background:#e2f6eb;color:#174e32;border-color:#94cbaa}.status.error{background:#fde9e8;color:#8e2222;border-color:#edb3b0} .note{font-size:.92rem;color:var(--muted);margin:14px 0 0} ul{margin:.5rem 0 0;padding-left:1.3rem} code{overflow-wrap:anywhere} @media(prefers-color-scheme:dark){:root{--ink:#eef3fb;--paper:#121922;--card:#1d2734;--edge:#425066;--accent:#326ac9;--muted:#b2c1d6}}
+</style>
+</head>
+<body><main>
+<h1>Seal of Rimsala — correctif de test</h1>
+<p class="subtitle">Version 3.1b9 · Suppression du dernier espace de remplissage dans les deux routines communes de texte.</p>
+<section class="panel">
+<h2>Choisir la ROM déjà patchée en 3.1b9</h2>
+<label for="rom">Fichier SFC ou SMC sans en-tête de copieur</label>
+<input id="rom" type="file" accept=".sfc,.smc,application/octet-stream">
+<div id="status" class="status" role="status" aria-live="polite">Aucun fichier sélectionné. Votre ROM d'origine restera intacte.</div>
+<button id="apply" disabled>Créer et télécharger la ROM de test</button>
+<p class="note">Fonctionne hors ligne : aucune transmission de votre ROM. Le fichier produit est une nouvelle copie. Ne sélectionnez pas la ROM Arcana originale ni un fichier IPS.</p>
+</section>
+<section class="panel">
+<h2>Avant de tester</h2>
+<ul><li>Conservez la ROM 3.1b9 d'origine.</li><li>Ouvrez la nouvelle ROM dans votre émulateur pour la comparer à l'originale.</li><li>La traduction française, la limite de longueur et les autres menus ne sont pas modifiés par ce patch.</li><li>Le patch est expérimental et n'a pas encore été testé en émulation. Ne l'utilisez pas pour une partie RetroAchievements en mode Hardcore.</li></ul>
+</section>
+</main>
+<script>
+'use strict';
+const ROM_SIZE = 0x200000;
+const MARKER_OFFSET = 0x7FC7;
+const MARKER = 'SOR V3.1B9    ';
+const SITES = [0x03A9C1, 0x03BE48];
+const BEFORE = [0xC9, 0x20];
+const AFTER = [0x89, 0xDF];
+function matchesAt(bytes, offset, expected) {return expected.every((value, i) => bytes[offset+i] === value);}
+function validateRom(bytes) {
+  if (bytes.length === ROM_SIZE + 512) throw new Error('Un en-tête de copieur de 512 octets semble présent. Utilisez une copie sans cet en-tête.');
+  if (bytes.length !== ROM_SIZE) throw new Error('Taille inattendue : '+bytes.length+' octets. Une ROM 3.1b9 sans en-tête de 2 097 152 octets est attendue.');
+  const marker = String.fromCharCode(...bytes.slice(MARKER_OFFSET, MARKER_OFFSET + MARKER.length));
+  if (marker !== MARKER) throw new Error('Identifiant de version différent de Seal of Rimsala 3.1b9. Ne forcez pas le patch.');
+  if (SITES.every(offset => matchesAt(bytes, offset, AFTER))) throw new Error('Les deux instructions du correctif sont déjà présentes. Aucun fichier ne sera créé.');
+  for (const offset of SITES) {
+    if (!matchesAt(bytes, offset, BEFORE)) throw new Error('Instruction inattendue à l’adresse de fichier 0x'+offset.toString(16).toUpperCase()+'. Ne forcez pas le patch.');
+  }
+  return true;
+}
+function patchRom(bytes) {
+  validateRom(bytes);
+  const out = new Uint8Array(bytes);
+  for (const offset of SITES) out.set(AFTER, offset);
+  return out;
+}
+let romBytes = null, romName = '', selection = 0, objectUrl = null;
+const input = document.getElementById('rom'), status = document.getElementById('status'), apply = document.getElementById('apply');
+function setStatus(message, kind='') {status.textContent=message; status.className='status'+(kind?' '+kind:'');}
+input.addEventListener('change', async () => {
+  const ticket=++selection; apply.disabled=true; romBytes=null; romName='';
+  const file=input.files[0];
+  if (!file) {setStatus('Aucun fichier sélectionné.'); return;}
+  setStatus('Vérification en cours…');
+  try {
+    const bytes=new Uint8Array(await file.arrayBuffer());
+    if (ticket!==selection) return;
+    validateRom(bytes); romBytes=bytes; romName=file.name;
+    apply.disabled=false;
+    setStatus('Vérification réussie : identifiant 3.1b9, taille et quatre octets d’origine conformes. Prêt à produire une copie.','ok');
+  } catch(e) {if(ticket===selection) setStatus(e.message || 'Impossible de lire le fichier.','error');}
+});
+apply.addEventListener('click', () => {
+  if (!romBytes) return;
+  try {
+    const out=patchRom(romBytes);
+    if(objectUrl) URL.revokeObjectURL(objectUrl);
+    objectUrl=URL.createObjectURL(new Blob([out], {type:'application/octet-stream'}));
+    const filename=romName.replace(/\.[^.]+$/, '')+'-trim-padding-test.sfc';
+    const a=document.createElement('a'); a.href=objectUrl; a.download=filename; document.body.appendChild(a); a.click(); a.remove();
+    setStatus('Copie préparée : '+filename+'. Vérifiez votre dossier de téléchargements. Seulement quatre octets ont été modifiés ; le fichier source est intact.','ok');
+  } catch(e) {setStatus(e.message,'error');}
+});
+</script>
+</body></html>

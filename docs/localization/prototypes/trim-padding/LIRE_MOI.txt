@@ -1,0 +1,22 @@
+SEAL OF RIMSALA 3.1b9 — CORRECTIF DE TEST DES ESPACES
+===================================================
+
+Objectif : supprimer l'espace de remplissage isolé devant la fin d'un texte dans deux routines communes. Ce correctif expérimental ne traduit pas le jeu et n'augmente pas la longueur maximale des noms.
+
+MÉTHODE RECOMMANDÉE (HORS LIGNE)
+1. Décompresser cette archive ZIP dans un nouveau dossier.
+2. Ouvrir apply_checked.html dans votre navigateur (double-clic).
+3. Choisir une COPIE de votre ROM Seal of Rimsala 3.1b9 déjà patchée, au format SFC/SMC, sans en-tête de copieur (2 097 152 octets). Ne pas choisir la ROM Arcana originale, une autre version du hack ou le fichier IPS.
+4. Le formulaire vérifie la taille, l'identifiant 3.1b9 et les octets attendus aux deux adresses. Si la vérification réussit, cliquer sur « Créer et télécharger la ROM de test ».
+5. Enregistrer le nouveau fichier qui se termine par -trim-padding-test.sfc. La ROM choisie n'est pas modifiée. Conserver votre copie d'origine.
+6. Ouvrir le nouveau fichier avec votre émulateur pour les tests. Ne pas utiliser les RetroAchievements en mode Hardcore pour ce ROM de recherche. Son empreinte diffère de la version reconnue, même si les variables de jeu n'ont pas été volontairement changées.
+
+Le formulaire ne contient aucun accès réseau et ne transmet pas votre ROM. Il refuse les versions, tailles et octets inattendus. Il ne prouve pas l'identité intégrale d'une ROM : utiliser uniquement une copie de la version 3.1b9 connue.
+
+AUTRE MÉTHODE (PATCH IPS)
+Avec votre outil IPS habituel, choisir la ROM 3.1b9 sans en-tête de copieur comme fichier source et sor31b9_trim_padding_test.ips comme patch. Enregistrer la ROM de sortie sous un autre nom. L'IPS seul ne vérifie PAS la version ni les octets avant écriture ; la méthode HTML est donc préférable. Ne pas appliquer les deux méthodes sur le même fichier.
+
+VALIDATION EN JEU
+Tester en priorité les messages d'acquisition, les sorts et objets, les suffixes des ennemis et la consultation des menus ; comparer avec la ROM d'origine. Sur le texte anglais, aucune modification visuelle évidente n'est forcément visible. Avec une traduction adaptée à la même base 3.1b9, comparer les noms d'équipement de 14, 15 et 16 octets dans les contextes concernés. Les lecteurs indépendants (par exemple certaines listes) ne sont pas modifiés par ce patch.
+
+ATTENTION : ce prototype a passé les contrôles binaires sur des données synthétiques, PAS les tests sur une ROM réelle ou dans un émulateur. Il ne recalcule pas le checksum interne du jeu afin de limiter strictement la différence à quatre octets. L'identification RetroAchievements n'est pas garantie. Pour revenir en arrière, utiliser la ROM d'origine non modifiée. Si la vérification échoue ou qu'un bug apparaît, ne pas forcer : noter la version et les circonstances, puis nous les communiquer.
