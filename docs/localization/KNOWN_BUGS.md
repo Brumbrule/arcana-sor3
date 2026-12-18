@@ -2,6 +2,8 @@
 
 **Research only — not a patch.** Baseline: Seal of Rimsala 3.1b9, `0201d9be52201fba3535e429dc4696cf88d9732a`. Reference disassembly: `e9f82636f06fca1aa90efd061892843ab9864b0c` (original Arcana, not the hack). Addresses below use the FastROM alias ($80–$9F) for SoR where appropriate; original disassembly addresses use $00–$1F. IPS comparison is static, not an emulator trace.
 
+**Follow-up:** [COMMON_STRING_ROUTINES.md](COMMON_STRING_ROUTINES.md) contains the targeted two-instruction review proposal, caller inventory and passing static model. No ROM code has been changed.
+
 Status terminology: **Static confirmed** = observable in source/IPS or deterministic model; **runtime unverified** = not yet reproduced on an actual SoR ROM. Do not call a suspected symptom a confirmed game bug.
 
 ## TE-01 — one trailing padding space survives trimming

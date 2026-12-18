@@ -2,7 +2,7 @@
 
 **Research only — not a patch.** Baseline: Seal of Rimsala 3.1b9, `0201d9be52201fba3535e429dc4696cf88d9732a`. Reference disassembly: `e9f82636f06fca1aa90efd061892843ab9864b0c` (original Arcana, not the hack). Addresses below use the FastROM alias ($80–$9F) for SoR where appropriate; original disassembly addresses use $00–$1F. IPS comparison is static, not an emulator trace.
 
-**Status: planned tests, not executed in emulator.** Static record inventory and the deterministic trailing-space model are completed; no compiled ROM, test saves or screenshots generated. Use a legally obtained local ROM and the official build procedure ([README.md L7-L19](https://github.com/SarahShinespark/arcana-sor3/blob/0201d9be52201fba3535e429dc4696cf88d9732a/README.md#L7-L19)); do not publish a ROM or user saves.
+**Status: planned emulator tests, not executed in emulator.** Static record inventory and the deterministic trailing-space model are completed. Follow-up model: 849 source/synthetic records, 6,792 copy checks, all passing; see [COMMON_STRING_ROUTINES.md](COMMON_STRING_ROUTINES.md) and `tests/test_string_padding.py`. No compiled ROM, test saves or screenshots generated. Use a legally obtained local ROM and the official build procedure ([README.md L7-L19](https://github.com/SarahShinespark/arcana-sor3/blob/0201d9be52201fba3535e429dc4696cf88d9732a/README.md#L7-L19)); do not publish a ROM or user saves.
 
 ## Baselines
 
