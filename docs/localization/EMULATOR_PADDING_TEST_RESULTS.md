@@ -39,14 +39,17 @@ Four additional user screenshots show the acquired shields in Rooks' equipment l
 | Bouclier dragon (15 bytes) | 32 | 42 | 25 | 3% |
 | Bouclier argenté (16 bytes) | 32 | 36 | 20 | 3% |
 
-No visible equipment-menu issue was observed. This is a ROM B-only smoke test: displayed stat changes are observed, not independently verified against source stat tables or a ROM A equip sequence. Explicit unequip-to-empty, save/reload and memory inspection remain pending. The 16-byte French name approaches the right boundary of the list and the stat-icon column in the lower panel. Future variable-length storage must address rendered pixel width separately rather than assume that longer strings fit the existing UI.
+No visible equipment-menu issue was observed. This is a ROM B-only smoke test: displayed stat changes are observed, not independently verified against source stat tables or a ROM A equip sequence. Memory inspection remains pending. The 16-byte French name approaches the right boundary of the list and the stat-icon column in the lower panel. Future variable-length storage must address rendered pixel width separately rather than assume that longer strings fit the existing UI.
+
+
+Three further screenshots show (1) explicit unequip, with the three shields still listed and display stats returning to 32/9/0/3%; (2) a subsequent inventory check showing the same three unequipped shields and stats after the requested save/reload procedure; and (3) re-equipping the 15-byte Bouclier dragon, restoring 32/42/25/3%. The user supplied these in response to the in-game save/reload and re-equip instructions, but the exact save/reload method was not independently confirmed or instrumented. No visible inventory loss or equip/unequip issue was observed. This completes the requested visual treasure/equipment smoke-test sequence; persistent-save behavior remains conditional on the actual reload method. ROM A equipment-menu comparison, full caller coverage and debugger traces remain outstanding.
 
 ## Scope and next tests
 
 This reproduces the single-padding-byte bug and supports the correction in the treasure acquisition display path, which uses Truncate_Strings according to the static caller audit. It does **not** independently validate Text_to_RAM or all callers, confirm all inventory behavior, registers/flags or adjacent RAM, or raise the equipment-name length ceiling. The carry-flag difference documented in [COMMON_STRING_ROUTINES.md](COMMON_STRING_ROUTINES.md) remains an open review item. No integration into the runtime build is implied.
 
 Next:
-- Complete equipment regression checks: explicit unequip, save/reload, and comparison with ROM A and source stats as needed.
+- If further equipment regression checks are needed, explicitly confirm native save/reload method, compare ROM A and source stat tables, and inspect memory.
 - Exercise Text_to_RAM independently (spell names at 19/20/21 bytes, card/item messages, enemy suffix composition) with matched A/B fixtures and, where possible, debugger traces and return-flag checks.
 - Keep player-level, equipment and other convenience changes for future diagnostic fixtures separate from the candidate production patch, matched between A and B where relevant.
 
