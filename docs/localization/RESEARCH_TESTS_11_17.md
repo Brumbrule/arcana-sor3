@@ -30,3 +30,7 @@ Run each builder from the repository root using Python 3. For each row, pass the
 - Test17: bounded 65C816 opcode-model checks passed for 432 name/color/separator/selection scenarios, 576 source/destination swaps and 24 discards; actual emulator render and use remain pending. See [field item notes](prototypes/field-items/README.md).
 - No additional persistent WRAM capacity, stock or price rule changes are intended. Test17 uses the existing 24-item acquisition cap and six pages of four entries.
 - Keep the original fixed item name table until all other consumers (especially battle and chest text) are separately audited.
+
+### Test17b — field category preview
+
+User confirmed that the native Items list is visible before confirming with A, while Test17 failed to show it. Fixed the missed low-bank alias pointer at `$8193B8` from `$08CB30` to `$08C911`, keeping the bank and unchanged event instructions. All six field item render sites now point to the same script. Bounded name/color/guard, swap and discard suite passes again. Test17b modifies only two pointer bytes plus checksum, introduces no storage or runtime overhead, and awaits emulator verification. See `prototypes/field-items/README.md` for the targeted tests and SHA-256.
