@@ -1,5 +1,7 @@
 # Test20 — battle spell selection (research)
 
+> **Test20b follow-up:** the original Test20 arrow enum stated below was incorrect, as verified in the live test. The actual native mapping is 0 both, 1 right only, 2 left only, 3 neither. The follow-up also restores the text origin and adds conditional gray separators. See [Test20b visual polish and validation](POLISH_TEST20B.md). This README otherwise records the historical Test20 experiment.
+
 Starts from the emulator-tested Test19b (private SHA-256 `863c4dbccb7fcfb712a3b0720f617d4ec30f29945dc51b2be901129c4928824e`). Test19b's normal encounter thresholds and test-stat fixture are retained. The field magic list and cast-announcement path are unchanged.
 
 ## Design
