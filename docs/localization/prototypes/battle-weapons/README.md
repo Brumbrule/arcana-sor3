@@ -73,4 +73,28 @@ is committed.
    remain ineligible. Repeat with Teefa if practical, then open Items or
    Magic and check no stale rendering. No encounter-rate changes.
 
-Status: bounded automated checks passed; live validation pending.
+
+### Live feedback (2026-12-23)
+
+The tester reported the Weapons panel looked good and asked about consistency
+with the field panel. The recording at ~10 s shows the three scrolling
+equipment names and stationary statistics. The shared compact field
+Status/Equipment statistics panel likewise has no dashed row separators
+(the separators belong to the separate, two-line paginated inventory list).
+Keep the shared compact layout unchanged.
+
+At ~20 s the event reads "Rooks raised the Armageddon II!" and at ~24 s
+"Sylph recovered 61 HP." This is not a spell-selection regression: the
+equipment name and the activated spell are different. In the unmodified
+USA ROM, SoR 3.1b9, Test21 and Test22, equipment ID 15 maps to spell ID
+`$1E` at `$85:E2C7+15`. In SoR this spell is Healing Water All (category 2,
+group targeting, base power 60); Armageddon is the separate offensive
+spell ID `$17` (category 0, group targeting, base power 200).
+The original SoR source explicitly sets equipment 15 to `!HPResA`.
+Leave all gameplay associations untouched. The displayed battle activation
+announcement still uses the short legacy equipment name rather than the
+diagnostic long name visible in Weapons, so the activation-message
+localization path remains a separate follow-up.
+
+Status: initial live visual feedback positive; healing behavior explained
+by existing data. Full live coverage is not yet asserted.
