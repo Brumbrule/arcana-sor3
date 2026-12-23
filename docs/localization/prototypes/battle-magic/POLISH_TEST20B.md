@@ -66,3 +66,26 @@ combat menu after exiting Magic; cast a long spell and inspect announcement
 and damage/defeat messages, then check field Magic. If any remaining line
 break is awkward, capture the complete message and identify the word
 boundary before introducing a message-specific wrapping change.
+
+### Emulator feedback — 2026-12-23
+
+Arnaud accepted the Test20b presentation (“Ca m'a l'air parfait”) after
+recording 1m44s in RASnes9X 1.2. Sampled video frames confirm:
+
+- 00:20 and 01:25: final pages have a left arrow only; the single-entry
+  final Sylph page does not display a divider.
+- 00:51–00:53: intermediate Sylph pages display both arrows and gray
+  dashed separators; the names remain readable in their two-line slots.
+- 01:16: the main Rooks battle command menu displays Attack, Weapons and
+  Arcana at the same left origin, with the other columns aligned.
+- 01:17 / 01:18: Rooks's first magic page displays the right arrow only;
+  intermediate pages show both arrows. The gray divider stays between rows.
+- 00:57–00:59: Sylph successfully casts a long name, with the announcement
+  wrapping at the word boundary and the damage text aligned at the left.
+- 01:32–01:39: Rooks casts Summon Fire Spirit; combat effects and the defeat
+  message render normally. Encounters and progression continue in the video.
+
+Status: accepted by the user for the observed combat Magic scenarios.
+The recording is not an exhaustive regression run: a one-page-only list,
+field Magic and all cancellation paths were not independently established
+from the sampled frames. No private video or ROM is included in this commit.
