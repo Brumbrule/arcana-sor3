@@ -80,4 +80,10 @@ original message script is committed.
    full-capacity and all actor/cancel paths can be covered in final
    normal-progression regression.
 
-Status: automated checks passed; live validation pending.
+Status: automated checks passed; see emulator feedback below.
+
+### Emulator feedback — 2026-12-23
+
+Tester reports **RAS** (no issue observed) on Test21 in RASnes9x. Review of sampled frames from the supplied 56-second recording confirms multi-page Items display with two-line item names, gray dashed divider, red selection marker and lateral navigation arrows (including a page with only the left arrow); a full-name item-use announcement for the purified silver vial followed by recovery of Rooks; and return to the battle command flow. No visible text overlap in the sampled frames. This is acceptance of the tested path, not exhaustive coverage of every inventory state or field-use path. The recording is retained privately, not committed.
+
+Status: Test21 accepted for the exercised battle Items path; remaining edge cases deferred to final regression. Next incremental stage: battle Weapons, preceded by ROM space/allocation review.
