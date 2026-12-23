@@ -75,6 +75,24 @@ rather than distributing any original ROM content.
    messages. Check that the normal menu returns correctly.
 4. Briefly check ordinary Magic and Items usage for regressions.
 
-Status: automated checks passed; live verification pending. Research
-branch only; no ROM, native artwork, private saves, or original message
-script committed.
+### Live feedback (2026-12-23)
+
+Tester reported that everything appeared perfect after two RASnes9X
+recordings (53.9 s and 36.9 s). Spot checks of the recordings show:
+
+- First recording, 00:17: Teefa's long diagnostic weapon activation
+  name wraps onto two lines and ends with the original exclamation.
+  00:20: normal damage and defeat result; 00:30: dungeon view restored.
+- First recording, 00:38–00:42: Rooks's compact equipment menu scrolls;
+  the activation announcement displays his complete diagnostic weapon
+  name across two lines with the exclamation after the final letter.
+  His native healing result remains visible (63 HP recovered).
+- Second recording, 00:10–00:20: Teefa's long equipment list, complete
+  two-line activation announcement for diagnostic equipment ID 096,
+  native accuracy-increase result and normal battle menu return.
+
+Status: automated checks passed; live spot checks and tester feedback
+passed for the recorded equipment activation cases. Accepted as the
+research baseline; this is not exhaustive emulator or campaign coverage.
+Research branch only; no ROM, native artwork, private saves, recordings,
+or original message script committed.
