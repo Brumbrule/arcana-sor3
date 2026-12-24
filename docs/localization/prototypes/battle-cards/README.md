@@ -99,8 +99,66 @@ and changed ROMs.
 4. Check Magic, Items and Weapons briefly. Nonbattle card names are
    intentionally unchanged in this build.
 
-**Status: automated checks passed, live validation pending.** Test23 is
-still the most recent emulator-accepted baseline. Resume with Test24 live
-verification, then evaluate the remaining three confirmed noncombat
-consumers and the event candidate. Research branch only; no ROM, native
+**Historical status at initial Test24 delivery:** automated checks passed;
+live validation was pending. See the Test24b section below for the current
+checkpoint and the remaining three confirmed noncombat consumers/event candidate. Research branch only; no ROM, native
 artwork, saves, video or original message script committed.
+
+## Test24b — cursor synchronization (24 December 2026)
+
+Live Test24 report: user accepted the rest of the combat card prototype,
+but reported the red selection triangle appeared too early. The supplied
+video shows it repositioning over the outgoing battle command text before
+the replacement card list becomes visible (approximately 6.50–6.65 s).
+This is the only requested correction. Test24b is a narrowly scoped
+follow-up, not a change to card effects, stock, names, arrows, encounters,
+or the text engine's global speeds.
+
+At `$85:F978`, initial list entry and cancel return now enter a local
+frame-yielding event routine before native cursor positioning and reveal.
+At `$85:F996`, the native page-navigation result 2 dispatches through the
+same readiness logic, but only hides the cursor if text is still pending.
+Result 1 (vertical movement/no input) remains unchanged. At `$85:F9BC`,
+the amount chooser checks readiness before revealing its native cursor;
+when no redraw is pending the original one-tick input cadence is retained.
+
+A seven-byte 65816 leaf at `$85:FE00` reads the text channel zero countdown
+`$10B1` and pending tile extent `$111F`. The native text terminator clears
+the first; the native tile-transfer routine clears the second when the
+last data is queued. The event scripts yield one game tick per poll, and
+one extra tick after readiness to allow the final transfer to become
+visible. A 30-poll watchdog returns control if readiness never arrives;
+this intentionally avoids an indefinite menu freeze even if a future
+renderer changes its completion behavior. If the watchdog expires, the
+cursor may precede the text again rather than trapping the player.
+The event loop uses a balanced native three-byte stack record; no new
+persistent RAM is allocated. Native cursor positioning, arrow scripts,
+selection, count and use logic remain byte-for-byte unchanged.
+
+Reference: bank 00 `$0090FA/$00911E/$009772` (bounded event loops),
+`$00A68C/$00A858` (text channel start/end), `$00BFB7–$00C01E` (tile extent
+and transfer), and bank 05 `$05F95F–$05F9CA` (Arcana events).
+
+ROM allocation: **88 bytes** (7 CPU code, 81 event script), plus existing
+slot replacements and header checksum. Total Test24 family allocation
+337 bytes; still 2 MiB. No new persistent RAM; not a performance claim.
+
+```sh
+python docs/localization/prototypes/battle-cards/build_battle_cards_cursor.py PRIVATE_TEST24.sfc PRIVATE_TEST24b.sfc
+python docs/localization/prototypes/battle-cards/test_battle_cards_cursor.py PRIVATE_TEST24.sfc
+```
+
+Output SHA-256:
+`db1944a40fedf86e58408bce19a247db3b3310ddc5b6061b5ac5ec539cdf42f9`.
+
+PASS: 3,888 bounded event executions over synthetic parser and transfer
+completion schedules (including stalled flags) verify cursor visibility,
+quantity and page continuations, bounded recovery, balanced loop stack,
+native unchanged code, exact ROM diff and header checksum. Browser-local
+patch generator matches the Python output and rejects altered/truncated
+inputs. These are not full emulator or VRAM timing tests.
+
+**Pause checkpoint: Test24 accepted except cursor timing; Test24b
+awaits live visual validation.** Check initial Arcana open, both page
+transitions, vertical movement, quantity prompt and cancel return; do not
+start additional noncombat card consumers until the user resumes.
