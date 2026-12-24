@@ -158,7 +158,11 @@ native unchanged code, exact ROM diff and header checksum. Browser-local
 patch generator matches the Python output and rejects altered/truncated
 inputs. These are not full emulator or VRAM timing tests.
 
-**Pause checkpoint: Test24 accepted except cursor timing; Test24b
-awaits live visual validation.** Check initial Arcana open, both page
-transitions, vertical movement, quantity prompt and cancel return; do not
-start additional noncombat card consumers until the user resumes.
+**Pause checkpoint — Test24b accepted (24 December 2026).** User confirmed
+that the cursor correction is good in RASnes9X after supplying a Test24b
+recording. This supersedes the pending live-validation status above;
+Test24b is the current user-accepted baseline. No code change in this
+validation commit. Next: evaluate the three remaining confirmed noncombat
+card-name consumers (inventory, acquisition messages, shop) and investigate
+the additional event candidate, one consumer at a time after the user's
+pause. The recording and private ROM are not included in the repository.
