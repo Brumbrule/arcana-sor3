@@ -15,7 +15,7 @@ Test23 bytes and the reference disassembly (low-bank aliases):
 | Battle Arcana list | `$85:F6CD` | Test24 pointed catalogue |
 | Elemental card-use announcement | `$85:F665` | Test24 same catalogue |
 | Inventory Cards preview/list | `$87:96F0`, `$87:970A` | [Test25](../field-cards/README.md), live validation pending |
-| Card name in chest acquisition and other callers | `$87:A933`, `$87:A942` | Untouched, future work |
+| Card name in chest acquisition and other callers | `$87:A933`, `$87:A942` | [Test26](../card-acquisition/README.md), live test pending |
 | Card shop list | `$83:E001`, `$83:E00D` | Untouched, future work |
 
 An additional byte-pattern candidate in the event stream at `$81:D9E3`
