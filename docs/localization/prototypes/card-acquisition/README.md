@@ -69,7 +69,7 @@ External sound/tracker/parser entry points are stubbed; actual renderer
 and tracker persistence require live testing. HTML local generator
 matches both Python outputs byte for byte and rejects wrong hash/size.
 
-## Optional early-chest diagnostic scenario (live test pending)
+## Optional early-chest diagnostic scenario
 
 This separate variant changes only three existing test chest content
 fields, to exercise success and full-inventory refusal in Balnea 1F.
@@ -85,10 +85,32 @@ avoid using cards during the route. Open in this order:
 | (23,30) south | ID 4 — Carte de feu vif | refusal, no stock change |
 | same third chest after reducing a full fire stack by one | ID 4 | successful refill, no repeat award |
 
-Chest tracker, refusal eligibility and actual redrawing still require
-user confirmation. If the stock differs, ensure all eight slots are
+The live validation below confirms the refusal, retry and message rendering;
+final quantity and persistent chest tracker behavior remain to be checked. If the stock differs, ensure all eight slots are
 occupied and the fire stacks are full before the third chest. Verify
 ordinary item/GP chest if convenient. No change to encounter tables.
 Do not use the test ROMs for RetroAchievements. The shop still uses
 the legacy catalogue; migrate separately before removing legacy data.
 No ROMs, videos, original graphics or saves are committed.
+
+## Live validation — 2026-12-25 (diagnostic chests)
+
+User recording (Test26, Balnea 1F, 1:55) confirms:
+- First chest: full amulet name rendered on one line (around 0:05).
+- Both acquisitions: inventory shows the original six stacks of 9 and
+  two additional stacks of 1 (amulet and wind, around 1:40).
+- Third chest: the full-stock refusal displays correctly on four lines
+  (around 1:26), without clipping; the subsequent inventory remains
+  full until the player discards one fire card.
+- After reducing the fire stack to 8, the player opens the third chest
+  again and the success message shows the full fire card name
+  (around 1:48), without the refusal. Successful retry is confirmed
+  at the message level.
+- No visual corruption or freeze observed in these paths.
+
+The recording does not show the final inventory count after the successful
+retry, a further acquisition attempt after success, or a save/reload.
+Thus exact post-retry quantity and persistent one-time award remain
+unverified in live play (the instruction-level tests cover the native
+insertion and success-only tracker call contract). No additional ROM
+changes in this validation commit.
