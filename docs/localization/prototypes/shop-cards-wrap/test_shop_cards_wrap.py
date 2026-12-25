@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """Bounded instruction-level checks for the new loader and native navigation.
 This is not a full SNES emulator or test of actual VRAM rendering/timing.
+The optional relocated direct page is used by Test27c regression checks;
+Test27b originally tested D=0 only, which masked the observed final-page bug.
 """
 from build_shop_cards_wrap import *
 from test_shop_cards import CPU as Base, purchase, GP, INV, PAGE, SELECTION, ROW
 import itertools
 
 class CPU(Base):
-    def __init__(self,*args,**kwargs):
+    def __init__(self,*args,dp=0,**kwargs):
         super().__init__(*args,**kwargs)
+        self.dp=dp
         self.m8=False;self.product=self.dividend=self.quot=self.rem=0;self.div=False;self.high={}
     def nz16(self,v):
         v&=65535;self.z=v==0;self.n=bool(v&0x8000);return v
@@ -41,33 +44,34 @@ class CPU(Base):
             elif op==0xa0:self.y=self.nz16(f(2))
             elif op==0xae:self.x=self.nz16(rd(f(2)))
             elif op==0xac:self.y=self.nz16(rd(f(2)))
-            elif op==0xa5:self.seta(rd(f(1),m))
+            elif op==0xa5:self.seta(rd(self.dp+f(1),m))
             elif op==0xad:self.seta(rd(f(2),m))
             elif op==0xbd:self.seta(rd(f(2)+self.x,m))
-            elif op==0xb1:self.seta(rd((rd(f(1))+self.y)&65535,m))
+            elif op==0xb1:self.seta(rd((rd(self.dp+f(1))+self.y)&65535,m))
             elif op==0xbf:self.seta(self.long(f(3)+self.x,m))
             elif op in (0x69,0x65,0x6d,0xe9,0xe5):
-                v=rd(f(1),m) if op in (0x65,0xe5) else rd(f(2),m) if op==0x6d else f(m)
+                v=rd(self.dp+f(1),m) if op in (0x65,0xe5) else rd(f(2),m) if op==0x6d else f(m)
                 s=A-v-int(not self.c) if op in (0xe9,0xe5) else A+v+int(self.c)
                 self.c=s>=0 if op in (0xe9,0xe5) else s>mask;self.seta(s)
             elif op==0x18:self.c=False
             elif op==0x38:self.c=True
             elif op==0x29:self.seta(A&f(m))
-            elif op==0x05:self.seta(A|rd(f(1),m))
+            elif op==0x05:self.seta(A|rd(self.dp+f(1),m))
             elif op==0x0d:self.seta(A|rd(f(2),m))
             elif op==0x2c:self.z=not(A&rd(f(2),m))
             elif op==0x89:self.z=not(A&f(m))
             elif op in (0xc9,0xc5,0xcd,0xe4):
-                v=f(m) if op==0xc9 else rd(f(2) if op==0xcd else f(1),2 if op==0xe4 else m)
+                v=f(m) if op==0xc9 else rd(f(2) if op==0xcd else self.dp+f(1),2 if op==0xe4 else m)
                 a=self.x if op==0xe4 else A;self.c=a>=v;self.z=a==v
                 self.n=bool((a-v)&(0x8000 if op==0xe4 or m==2 else 0x80))
-            elif op==0x85:wr(f(1),A,m)
+            elif op==0x85:wr(self.dp+f(1),A,m)
             elif op==0x8d:wr(f(2),A,m)
             elif op==0x9d:wr(f(2)+self.x,A,m)
             elif op==0x99:wr(f(2)+self.y,A,m)
             elif op==0x9c:wr(f(2),0,m)
             elif op in (0xce,0xee):
                 p=f(2);wr(p,self.nz16(rd(p)+(1 if op==0xee else -1)))
+            elif op==0xea:pass
             elif op==0xe8:self.x=self.nz16(self.x+1)
             elif op==0xc8:self.y=self.nz16(self.y+1)
             elif op==0x88:self.y=self.nz16(self.y-1)
@@ -97,9 +101,9 @@ class CPU(Base):
                 if p in (0x809B07,0x809AF8):
                     # Model the native argument readers byte for byte: their
                     # pointer convention is PC of the last consumed byte.
-                    pos=self.rw(0x10)+1;n=2 if p==0x809B07 else 1
+                    pos=self.rw(self.dp+0x10)+1;n=2 if p==0x809B07 else 1
                     self.seta(int.from_bytes(self.event[pos:pos+n],'little'))
-                    self.wr(0x10,pos+n-1);continue
+                    self.wr(self.dp+0x10,pos+n-1);continue
                 if p in (0x809C47,0x009C47):continue # native SFX side effect outside model
                 assert p==f_lookup;self.calls.append(p);self.s.append(('long',self.pc));self.pc=p
             elif op==0x20:
@@ -122,7 +126,7 @@ f_lookup=f.FAR_LOOKUP
 def check_page(c,page):
     count=min(2,7-page*2);expected=IDS[page*2:page*2+count];layout=names(c.rom)
     assert c.db==0x80 and not c.m8 and not c.s
-    assert c.rw(0)==(CHOICES&65535)+4*page and c.rw(0x1883)==7
+    assert c.rw(c.dp)==(CHOICES&65535)+4*page and c.rw(0x1883)==7
     ptr=int.from_bytes(c.ram[SCRIPT_PTR:SCRIPT_PTR+3],'little')
     assert ptr==(ROOT4 if count==2 else ROOT3)
     expected_reads=[]
@@ -135,17 +139,17 @@ def check_page(c,page):
         nameptr=0x850000|word(c.rom,b.TABLE+2*ident)
         expected_reads += [(CHOICES+4*page+2*i,2),(PRICES+2*ident,2),(SPLITS+2*ident,2),(b.TABLE+2*ident,2)]+[(nameptr+j,1) for j in range(len(n)+1)]
     assert c.reads==expected_reads,(c.reads,expected_reads)
-    allowed=set(range(4))|{0x29,0x2a,0x39,0x3a,0x1883,0x1884}|set(range(SCRIPT_PTR,SCRIPT_PTR+4))
+    allowed=set(range(c.dp,c.dp+4))|{0x29,0x2a,0x39,0x3a,0x1883,0x1884}|set(range(SCRIPT_PTR,SCRIPT_PTR+4))
     for i,ident in enumerate(expected):
         n=layout[ident][0];allowed|=set(range(BUF+STRIDE*i,BUF+STRIDE*i+len(n)+1))|{QTY+2*i,QTY+2*i+1}
     return allowed
 
-def page_run(rom,idx,entry,alias,offset):
+def page_run(rom,idx,entry,alias,offset,dp=0):
     p=idx//2
     target=idx
     if entry==PREV:target=idx-1
     elif entry==NEXT:target=idx+1
-    c=CPU(rom,[0x901]*8,65535,idx,4*p,idx%2,offset)
+    c=CPU(rom,[0x901]*8,65535,idx,4*p,idx%2,offset,dp=dp)
     before=bytes(c.ram);c.run(entry-alias)
     allowed=check_page(c,target//2)
     if entry!=ENTRY:allowed|={PAGE+offset,PAGE+offset+1,SELECTION,SELECTION+1,ROW,ROW+1}
@@ -153,10 +157,10 @@ def page_run(rom,idx,entry,alias,offset):
     assert c.writes==allowed,(c.writes-allowed,allowed-c.writes)
     assert all(a==bb or i in allowed for i,(a,bb) in enumerate(zip(before,c.ram)))
 
-def move(rom,idx,button,alias):
+def move(rom,idx,button,alias,dp=0):
     # Execute the real generic checker including multiply/divide and cursor
     # table reads. Prime exactly the fields emitted by the native setup.
-    c=CPU(rom,[0]*8,selection=idx,page=4*(idx//2),row=idx%2)
+    c=CPU(rom,[0]*8,selection=idx,page=4*(idx//2),row=idx%2,dp=dp)
     cfg=read(rom,CURSOR,11)
     assert cfg[:5]==bytes([1,2,4,7,0])
     for p,v in [(0x1883,7),(0x1887,cfg[0]),(0x1889,cfg[1]),(0x1891,cfg[2]),(0x188b,0),(0x188f,0),(0x31,0),(0x29,button)]:c.wr(p,v)
