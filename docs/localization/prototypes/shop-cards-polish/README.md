@@ -85,3 +85,37 @@ if convenient also try a failure/refusal. Further legacy-catalogue
 recovery remains deferred until the shop is signed off.
 
 No original ROMs, saves, videos or graphical assets are committed.
+
+## Test27c live validation / Test27d alignment (26 Dec 2026)
+
+The 51.3 s recording confirms the gray divider on pages 1–3, the
+single Blood card with 100 GP and no ghost price or divider on page
+4, return to earlier pages, correct descriptions and successful
+purchases (50,000 GP to 49,480 GP). No further pagination or
+purchase failure was observed; failure/refusal was not demonstrated.
+The remaining issue is horizontal alignment. At 12 s the first
+dash is partially clipped on the left and the final dash ends about
+four native pixels before the right edge. Comparing the Test27b
+frame (X=3) with Test27c (X=0), the first dash is correctly visible
+at X=3. So Test27d retains the twelve gray dashes and restores X=3
+to shift the marks right by three pixels, matching the native red
+underline width. The actual engine's visible origin differs from
+the nominal 72-pixel text advance.
+
+Test27d is a single coordinate byte ($88:E03B: 00 -> 03), plus
+the header checksum. No new ROM bytes, code, RAM, or other UI
+changes. Exact Test27c input and verified Test27d output:
+
+```sh
+python docs/localization/prototypes/shop-cards-polish/build_shop_cards_alignment.py PRIVATE_TEST27c.sfc PRIVATE_TEST27d.sfc
+```
+
+SHA-256:
+`8f5a0db6d858ce4fe0eec682e289381590ce6df5b6575e050b7de723e6015bb9`.
+
+The builder checks the exact two roots, verifies unchanged final
+page, validates the ROM checksum, and restricts all changes to that
+one coordinate and the checksum field. The local HTML generator
+matches the builder byte-for-byte, rejects modified and truncated
+input and preserves its source. Real hardware/emulator rendering of
+this last adjustment remains to be verified before closing the shop.
