@@ -113,3 +113,14 @@ parser single return slot, newline and pointer controls, [bank 00
 source](https://github.com/SarahShinespark/arcana-disassembly/blob/e9f82636f06fca1aa90efd061892843ab9864b0c/bank_00.asm).
 
 No original ROMs, saves, videos or graphical assets are committed.
+
+## Live result and follow-up (26 Dec 2026)
+
+Test27b live: names wrap correctly, descriptions and page navigation
+work, and purchases debit the expected amount. The separator is yellow
+and too short; the final page displays it and an extra 49,066 GP price.
+Reproduced the exact ghost price by using the actual D=$1E00 rather than
+D=0 assumed in this prototype's original test model. See
+[Test27c correction and regression tests](../shop-cards-polish/README.md).
+Test27b is superseded, not signed off. The test harness has gained an
+optional relocated direct page for the new regression checks.
