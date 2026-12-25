@@ -88,4 +88,28 @@ full-system SNES testing or a guarantee of screen rendering/timing.
   unaffected. For this test use a new game or disposable compatible save,
   not a state attached to the prior fixture ROM. Not for RetroAchievements.
 
+## Live observation — 25 Dec 2026 (Test27)
+
+Partial pass; **not ready for sign-off**. In the 71.9-second emulator
+recording, both native pages (4 + 3 entries) are reachable and returning
+to page 1 works. Visible prices and selection descriptions agree with
+the intended cards on both pages. Five 10-GP purchases are consistent
+with the recorded balance of 50,000 → 49,960 → 49,950 GP. At ~51 s the
+field inventory displays Wind ×2, Earth ×1, Water ×1, with empty slots;
+shop exit and re-entry are also visible.
+
+Rendering defect: the far-pointer names are clipped by the actual
+visible shop column on both pages (e.g. "Carte des ve", "Carte de ter",
+"Carte de bru", "Amulette d'a", "Carte du san"). The prices and
+underline stay in their native column. The previous width estimate was
+not sufficient to establish actual visible rendering; the pixel/VRAM
+window boundaries and text placement must be measured and the layout
+corrected before acceptance, while preserving the original presentation.
+The field inventory displays the corresponding complete names.
+
+The live recording starts with empty card slots, so the full-inventory
+refusal, full-stack allocation, and discard/refill scenario remain
+pending in the emulator; the instruction-level test results above
+remain valid. Do not reclaim the legacy card catalogue at this stage.
+
 No ROMs, original game graphics, saves or videos are committed.
