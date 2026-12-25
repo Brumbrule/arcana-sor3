@@ -1,0 +1,87 @@
+# Test27c — healer separator polish and real direct-page regression
+
+Private isolated delta requiring exact Test27b:
+`ff56cec77c775f655f10c89885168cc722ebf8b8e3b9b3985b797c091159635b`.
+
+## Live Test27b observation, 26 Dec 2026
+
+The emulator recording (21.7 s) shows full wrapped names, native
+descriptions, correct page navigation and a working purchase. The
+balance decreases from 50,000 GP to 49,900 after buying Blood, then
+to 49,880 after further purchases. Three display defects remain:
+the divider is yellow, shorter than the black column, and persists
+on the final page. At about 8 s, the final page shows Blood (100 GP)
+and a spurious 49,066 GP second price. This is not a debit.
+
+## Root cause and correction
+
+The game initializes the 65C816 D register to $1E00 (bank 00,
+$8112–8115). Test27b wrote the stock pointer with direct-page STA $00,
+then reloaded it from *absolute* address $0000 (LDA $0000). The
+instruction-level harness had assumed D=0 and thereby masked the
+fault. On real D=$1E00 the last-page test fails and an invalid eighth
+stock word is read, producing the exact ghost price 49,066 GP.
+
+Change three bytes at $83:F930 from AD 00 00 to A5 00 EA (LDA dp $00,
+NOP), preserving following branch offsets. Test27c selects ROOT3
+only on the final page, reads exactly one record and leaves the
+second name/price scratch untouched. The parser already has separate
+flat one- and two-record roots; no new rendering engine is needed.
+Extend the previous CPU test model to optionally relocate direct page
+and test **both D=0 and D=$1E00**, including actual page transitions and
+parser handoff. Reproduce the original ghost price before running the
+new build; also test unrelated absolute RAM $0000 containing the final
+page marker while the actual page is 1.
+
+## Visual polish
+
+- Replace the old 11 dash glyphs at X=3 with twelve at X=0, measured
+  72 pixels across the original 9-tile column. The Y=47 position,
+  text/price baselines, red underline and portrait are unchanged.
+- Text color opcode 06 0E selects a palette entry, not a hard-coded
+  gray color. Reuse the native gray palette event already used for
+  equipment / consumable lists: source $0D:9590 = $4631, destination
+  $0424. White is restored in the text script after the separator.
+- Scope the gray palette to the card purchase list: apply on entry
+  $83:C040; restore the native yellow ($0D:958E = $03FF) for the exit
+  $83:C097 and before both failure dialogs $83:C0EC/$83:C10E. Use
+  existing palette loader $00:A140 and same-bank native event jumps,
+  executing all displaced commands/operands before continuing.
+  Successful purchases remain in the card list, so no reset there.
+- No changes to the common palette data, other shops, purchase or
+  description routines, catalogue, stock, price, cursor or encounter
+  rules. 79 additional ROM bytes for four event wrappers in verified
+  FF space starting $83:F9F0; separator growth fits within its
+  original root range. 2 MiB image, no new persistent WRAM or VRAM.
+
+## Reproduce / verification
+
+```sh
+python docs/localization/prototypes/shop-cards-polish/build_shop_cards_polish.py PRIVATE_TEST27b.sfc PRIVATE_TEST27c.sfc
+python docs/localization/prototypes/shop-cards-polish/test_shop_cards_polish.py PRIVATE_TEST27b.sfc
+```
+
+Output SHA-256:
+`6de68ee09bbfabe01297bd2f51489f4ba2e1d31a3a88bd77479e1e2873d50c2d`.
+
+PASS 7,136 focused checks: 640 loader/transition runs (both DP bases,
+both bank aliases, 16 native cursor offsets), 56 directional checks,
+48 parser root handoffs, eight palette event paths, 14 native
+descriptions and 6,370 native purchase checks (3,402 success, 2,548
+insufficient funds, 420 full). Also independently reproduced the old
+ghost price and tested the false last-page marker in absolute RAM.
+Check canonical names, exact read/write trace, no invisible row read,
+cursor/selection, script shape, palette source/destination, and exact
+ROM diff/checksum. The HTML patcher produces the same output byte for
+byte, rejects modified/truncated input, never changes the source.
+These are bounded models, not full-system timing or VRAM verification.
+
+## Live validation pending
+
+Browse first three pages, check gray divider full column width; visit
+page 4, confirm Blood alone at 100 GP and no separator/ghost price.
+Return to page 3 to confirm divider returns. Buy, cancel, re-enter;
+if convenient also try a failure/refusal. Further legacy-catalogue
+recovery remains deferred until the shop is signed off.
+
+No original ROMs, saves, videos or graphical assets are committed.
