@@ -86,7 +86,7 @@ avoid using cards during the route. Open in this order:
 | same third chest after reducing a full fire stack by one | ID 4 | successful refill, no repeat award |
 
 The live validation below confirms the refusal, retry and message rendering;
-final quantity and persistent chest tracker behavior remain to be checked. If the stock differs, ensure all eight slots are
+the user subsequently confirmed the final quantity and empty chest. If the stock differs, ensure all eight slots are
 occupied and the fire stacks are full before the third chest. Verify
 ordinary item/GP chest if convenient. No change to encounter tables.
 Do not use the test ROMs for RetroAchievements. The shop still uses
@@ -109,8 +109,7 @@ User recording (Test26, Balnea 1F, 1:55) confirms:
 - No visual corruption or freeze observed in these paths.
 
 The recording does not show the final inventory count after the successful
-retry, a further acquisition attempt after success, or a save/reload.
-Thus exact post-retry quantity and persistent one-time award remain
-unverified in live play (the instruction-level tests cover the native
-insertion and success-only tracker call contract). No additional ROM
-changes in this validation commit.
+retry. The user subsequently confirmed that the fire stack returned to 9
+and the chest is empty after successful acquisition. The live chest scenario
+is accepted; persistence across save/reload was not separately demonstrated.
+No additional ROM changes in this validation commit. Test27 migrates the shop.
