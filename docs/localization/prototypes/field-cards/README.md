@@ -100,9 +100,8 @@ Reviewed a 69-second user recording in RASnes9X 1.2. Observed passes:
 These observations support the tested paths, not exhaustive live
 certification. The recording does not establish a discard cancellation,
 Items/Cards round trip, post-battle wind stock, seventh special-card
-entry, or every cursor animation frame. Final user sign-off pending.
+entry, or every cursor animation frame. User accepted Test25 and authorized proceeding to Test26 on 2026-12-25. The unobserved cases above remain unverified.
 
-Card acquisition and shop card names intentionally retain the legacy
-catalogue until migrated separately. Do not remove the fixed catalogue
+Card acquisition migrated separately in [Test26](../card-acquisition/README.md), pending live validation. Shop names still use the legacy catalogue. Do not remove the fixed catalogue
 or release the fixture as a production build. Not for RetroAchievements.
 No ROM, native message text, graphics or saves are committed.
