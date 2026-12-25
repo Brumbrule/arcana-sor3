@@ -70,7 +70,7 @@ safety of the loader, not UI fit or validity of corrupt saves. Local HTML
 builder matches output byte-for-byte; incorrect-size and altered ROMs
 rejected. Full SNES rendering, interaction and timing need live testing.
 
-## Live test (pending)
+## Live-test checklist
 
 - Open Inventory and highlight Cards without A: list visible immediately.
 - Confirm Cards, check labels/quantities/description, cursor reaches final
@@ -78,6 +78,29 @@ rejected. Full SNES rendering, interaction and timing need live testing.
 - With a disposable copy of a save, move two distinct card stacks and
   discard one unit (cancel and confirm); verify actual ID and quantity.
 - Briefly check battle Arcana (Test24b cursor timing remains unchanged).
+
+### Live video evidence — 2026-12-25 (Test25)
+
+Reviewed a 69-second user recording in RASnes9X 1.2. Observed passes:
+
+- 00:03–00:04: the Cards preview is populated before confirming the
+  category; six translated names and aligned counters, two native empty
+  rows showing x0. 00:05–00:10: selected row and matching descriptions,
+  including the last occupied row; no visible overflow.
+- 00:15–00:23: reorder changes the order of the water and fog stacks;
+  names and descriptions follow the selected cards. 00:25–00:31: discard
+  decreases the water stack from 9 to 8, other visible stacks retain 9;
+  selection and descriptions continue functioning, then the menu exits.
+- 00:45–00:50: battle list reflects the reordered stacks, and fog enables
+  escape. 01:00: fog stack reads 8 in the next battle (was 9).
+- 01:01–01:09: quantity-selection menu, use of three wind cards, damage
+  to two enemies and normal victory/reward sequence. No visible regression
+  in the sampled battle card menu or execution path.
+
+These observations support the tested paths, not exhaustive live
+certification. The recording does not establish a discard cancellation,
+Items/Cards round trip, post-battle wind stock, seventh special-card
+entry, or every cursor animation frame. Final user sign-off pending.
 
 Card acquisition and shop card names intentionally retain the legacy
 catalogue until migrated separately. Do not remove the fixed catalogue
