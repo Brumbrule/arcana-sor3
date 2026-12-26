@@ -91,3 +91,15 @@ Watch for empty names, wrong selection or effects, freezes, or other
 regressions. Keep Test30. The areas remain reserved until further
 review and live regression. Do not equate diagnostic success with
 a proof of complete reachability or permission to write new data.
+
+### Live observations — 26 December 2026
+
+Tester reported no dungeon issue in Test31 CoffresObjets. Video showed
+equipment menus, entry into Balnia Temple, chest opening and the long
+honey name in inventory; money remained at 45,232 GP on entry and
+after chest recovery. Successful trades of items and equipment were
+also observed; old Money text remained clipped above the correct
+updated amount on both success paths. Comparison of their scripts
+shows the issue predates the catalogue diagnostic. Correct separately
+with Test31b (shop-trade-footer), leaving catalogue neutralization
+unchanged. This is sampled live coverage, not proof of all paths.
