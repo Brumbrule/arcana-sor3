@@ -114,7 +114,7 @@ Test29b CoffresObjets, recording 13:02:15 (153 seconds):
   successful second chest opening at approximately 2:21; the item is visible on the final
   inventory page at about 2:30. This verifies refusal, retry, and
   insertion on real hardware emulation.
-- A third opening of the collected chest is not shown in this recording.
+- A third opening of the collected chest was subsequently confirmed by the user on Test29b with a screenshot showing the empty-chest message. The refusal → free slot → acquisition → empty-chest sequence is now emulator-validated.
 
 The user elected to continue with Test29b; Test29c is optional and
 has not been emulator-validated. The previously reported blinking
