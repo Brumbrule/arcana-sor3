@@ -61,3 +61,15 @@ and correct balance; return to main and optionally repeat one Trade.
 Especially check redraw timing because the common entry now clears
 the upper text buffer. Tests are bounded, not full PPU or game
 emulation. No ROM distributed.
+
+### Live validation — 26 December 2026, 21:45 CET
+
+Test31c CoffresObjets recording: equipment offer of 50 GP, refusal
+(balance unchanged at 49,655 GP), subsequent acceptance (49,705 GP),
+consumable offer of 7 GP, return without sale (49,705 GP), and subsequent
+acceptance (49,712 GP). The sampled Money footers were clean during
+offers and after returns; purchases and exit were also observed.
+No visible recurrence of the original residue. Sale correction passes
+these live scenarios. Trade was previously validated in Test31b;
+no new successful Trade was observed in this recording. Keep Test31c
+as the next diagnostic baseline; live coverage is not exhaustive.
