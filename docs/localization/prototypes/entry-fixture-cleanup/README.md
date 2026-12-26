@@ -99,3 +99,27 @@ ROM/RAM allocation and no reclaimed space.
 python build_entry_fixture_boost.py PRIVATE_TEST29B.sfc PRIVATE_TEST29C.sfc
 python test_entry_fixture_boost.py PRIVATE_TEST29B.sfc PRIVATE_TEST29B_ITEMS.sfc
 ```
+
+## Emulator follow-up — 2026-12-26
+
+Test29b CoffresObjets, recording 13:02:15 (153 seconds):
+
+- 46,470 GP after purchases, before leaving Galia; 46,483 GP after
+  the first dungeon fight. No automatic 50,000 GP reset. The purchased
+  consumables remain present after entering the dungeon.
+- Chest 4 (Miel de résistance renforcée), full-inventory refusal at approximately
+  2:03–2:06. The two-line item name, closing quote, period, and final
+  refusal fit the battle/message panel.
+- Discard action in the field item list at approximately 2:15;
+  successful second chest opening at approximately 2:21; the item is visible on the final
+  inventory page at about 2:30. This verifies refusal, retry, and
+  insertion on real hardware emulation.
+- A third opening of the collected chest is not shown in this recording.
+
+The user elected to continue with Test29b; Test29c is optional and
+has not been emulator-validated. The previously reported blinking
+underline issue appears in the earlier Test29 CoffresObjets recording
+(11:41:03), in the item and weapon shop purchase lists (shorter,
+indented red blinking underline compared with the full-width static
+underline). This visual issue remains pending; no ROM changes were
+made in this follow-up.
