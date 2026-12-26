@@ -119,3 +119,54 @@ one coordinate and the checksum field. The local HTML generator
 matches the builder byte-for-byte, rejects modified and truncated
 input and preserves its source. Real hardware/emulator rendering of
 this last adjustment remains to be verified before closing the shop.
+
+## Test27d live validation / Test27e Money footer (26 Dec 2026)
+
+The 25.5 s recording and tester confirm the final divider alignment.
+The fourth page still contains only Blood, 100 GP, without a divider.
+The tester noticed the currency touches the decorative background.
+The shared footer text already has identical y=$78 for Money and
+the number; the healer alone among the migrated shops retained the
+native 16-pixel black footer. Reuse the Test16g 24-pixel descriptor
+($83:F900) at healer menu $83:BEEA. Use a private 13-tile-high card
+list descriptor $83:FA40 so that a decorative row remains between
+the list and black footer. Both text positions stay unchanged;
+the lowest price fits within the shortened list. Use the existing
+merchant restore descriptor on return from Mending and Cards.
+
+While checking the restore descriptor, found a latent cross-prototype
+regression: Test27b's loader at $83:F920 overwrote the $FF terminator
+of the 17-byte Test16g restore transfer descriptor $83:F910.
+An FF byte was assumed to be free space when it was actually a
+required sentinel. The original eight merchant callers were still
+pointing to the damaged descriptor. No user report of a return-path
+failure yet, but an unterminated descriptor is invalid. Test27e
+restores the terminator and shifts the otherwise byte-identical
+117-byte Test27c-corrected loader by one byte to $83:F921, updating
+its sole JML reference at $83:DFE8. Relative branches and all external
+calls/operands stay unchanged. No catalogue relocation or data
+changes. Only seven additional allocated bytes for the private list
+rectangle; the ROM remains 2 MiB, no additional persistent memory,
+same DMA transfer length (960 bytes).
+
+The new test runs ten geometry cycles (main, Cards, paging/purchase,
+cancel, Mending, return), asserts all eight existing merchant restore
+callers and the restored sentinel, 640 loader/transition runs,
+56 directional inputs, 48 root handoffs, eight palette paths,
+14 descriptions and 6,370 native purchase executions
+(3,402 success, 2,548 insufficient funds, 420 full). All pass.
+The HTML generator is verified against the Python build, rejects
+altered/truncated inputs and leaves the source unchanged.
+
+```sh
+python docs/localization/prototypes/shop-cards-polish/build_shop_cards_footer.py PRIVATE_TEST27d.sfc PRIVATE_TEST27e.sfc
+python docs/localization/prototypes/shop-cards-polish/test_shop_cards_footer.py PRIVATE_TEST27d.sfc
+```
+
+Output SHA-256:
+`0dbe5f6f50182897b154bd7008041f23100f3110eb8b0247c32e2ce46493d753`.
+
+Live check still required: healer main, all pages, buy/cancel,
+Mending/cancel and a normal merchant buy/return path. These tests are
+bounded models, not VRAM or full-system emulation. The previous
+separator is signed off; the remaining footer/restore is pending.
