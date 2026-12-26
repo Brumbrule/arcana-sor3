@@ -17,8 +17,7 @@ white text setup, so this palette switch is unnecessary.
   geometry, last page and Money footer are unchanged.
 
 No allocation, extra persistent RAM, or new event command. 20 actual
-byte differences (including checksum) for each input. A complete
-frame-level check in the emulator remains necessary.
+byte differences (including checksum) for each input. The reported full-stock failure is now verified in the emulator (see below).
 
 | Input | Output SHA-256 |
 | --- | --- |
@@ -37,3 +36,22 @@ remains diagnostic-only; continue development from the clean branch.
 Reproduce the full inventory refusal, verify gray throughout the message
 and on return/exit, and verify that the final single-card page has no
 divider. If practical, check insufficient GP as well. No ROM distributed.
+
+### Live verification — 2026-12-26
+
+Test28c chest-fixture capture (17.359 s): successful Earth card purchases
+reduce GP from 49,520 to 49,280. Full-card-stock refusal then preserves
+49,280 GP, displays its white message, and retains the gray divider until
+list dismissal. Returning to the shop root and reopening/cancelling the
+card list restores the backdrop and Money footer correctly.
+
+A frame-by-frame RGB strip check of the displayed separator (304 × 20
+pixels at x=660, y=305 in the recording) detected gray while the list was
+visible, with no yellow separator pixels in 1,043 samples at 60 fps.
+The same color test on the earlier Test28b refusal detected approximately
+250 yellow pixels in a divider row, confirming the positive control.
+
+**Full-stock refusal and return/cancel validated in emulator.** The
+insufficient-funds path passed the automated purchase and event checks;
+its visual behavior and the final one-card page were not exercised in
+this clip. No further code changes are required for the reported defect.
