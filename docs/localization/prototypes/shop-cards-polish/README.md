@@ -214,3 +214,17 @@ Live check pending: leave healer (including after Mending), confirm
 the whole table decor is restored at “Thank you”; if convenient
 confirm merchant close and both sell categories. No other merchant
 live footage was provided in the Test27e clip.
+
+## Test27f live validation (26 Dec 2026)
+
+The 13.5 s emulator recording shows normal entry, the expanded Money
+footer before and during card browsing, pages 1–3, correct separation
+and descriptions, return to the menu, and the complete table decor
+restored at “Thank you” (about 8.5–10 s). The remaining black stripe
+is no longer present; exit to the town completes normally. The balance
+stays at 50,000 GP in this clip (no purchase demonstrated on Test27f;
+successful purchases were observed on Test27e). This signs off the
+reported healer footer cleanup. The Mending path and both categories
+of regular merchant sale/exit were not shown in this clip; the bounded
+descriptor tests pass but additional live regression footage would
+still be useful. No further healer patch required based on this video.
