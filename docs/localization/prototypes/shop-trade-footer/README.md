@@ -57,3 +57,15 @@ and verify the old amount no longer appears above Money, the correct
 new amount is present and the merchant can continue. Check the
 transition back into Trade; refusal and cancellation should behave
 as before. No full ROM distributed or committed.
+
+### Live observations — 26 December 2026
+
+Tester confirmed Trade OK in Test31b CoffresObjets; video showed
+successful equipment and consumable exchanges with a clean Money
+footer and correct updates. Sell still showed remnants of the
+preceding list behind the Money footer at offer and after sale.
+This is a distinct, pre-existing path using the same old one-line
+script. Test31c reuses the already allocated clear-and-Money script
+for sale offer, sale success and common weapon/item merchant main
+entry. See ../shop-sale-footer/README.md. Trade live pass recorded;
+Sell correction awaits live confirmation.
