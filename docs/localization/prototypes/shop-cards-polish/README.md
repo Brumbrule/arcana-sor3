@@ -170,3 +170,47 @@ Live check still required: healer main, all pages, buy/cancel,
 Mending/cancel and a normal merchant buy/return path. These tests are
 bounded models, not VRAM or full-system emulation. The previous
 separator is signed off; the remaining footer/restore is pending.
+
+## Test27e live validation / Test27f footer cleanup (26 Dec 2026)
+
+The 42.25 s video validates the expanded footer, previous divider,
+single-card fourth page, purchase debit (50,000 to 49,480 GP), and
+return from Cards and Mending. At the final “Thank you” message
+(approximately 33–36 s) the text and lower 16 pixels disappear but
+the newly blackened row remains as an eight-native-pixel horizontal
+stripe across the table. The footer exit, distinct from the main
+menu return redraw, still calls the native two-row restore
+descriptor $83:E79D (128 bytes from $7F:03C0 to $0620).
+It is not a timing fault: the old transfer restores only rows 17–18,
+leaving row 16 black until the next complete scene redraw.
+
+Test27f uses a private nine-byte descriptor at $83:FA48 restoring
+all three rows (192 bytes from $7F:0380 to $0600); source and
+destination follow the existing full backdrop mapping. The old
+descriptor is preserved for the eight native two-row users.
+Redirect the healer exit $83:BF11, the enlarged regular merchant
+exit $83:C17B, and the two regular merchant sell-list entrances
+$83:C734 and $83:C8B7 that deliberately remove Money. No changes
+to timing, text coordinates, Money footprint, separator, prices,
+cursor, prior loader relocation, or purchase logic. Nine additional
+ROM bytes, no new persistent WRAM, same 2 MiB size.
+
+The bounded geometry test reproduces exactly 32 residual black
+tiles on each of the four legacy cleanup paths, and validates 40
+three-row and 80 native two-row cleanup cycles using the actual
+event pointer and transfer source-to-destination mapping. All pass.
+The HTML generator matches the Python output byte-for-byte, rejects
+incorrect/truncated input, and leaves its source unchanged.
+
+```sh
+python docs/localization/prototypes/shop-cards-polish/build_shop_footer_cleanup.py PRIVATE_TEST27e.sfc PRIVATE_TEST27f.sfc
+python docs/localization/prototypes/shop-cards-polish/test_shop_footer_cleanup.py PRIVATE_TEST27e.sfc
+```
+
+Output SHA-256:
+`32850090fe24aedf2f13ef5e2e46f530abcb8d7a2507f3f69cc6518d2b5dab63`.
+
+Live check pending: leave healer (including after Mending), confirm
+the whole table decor is restored at “Thank you”; if convenient
+confirm merchant close and both sell categories. No other merchant
+live footage was provided in the Test27e clip.
