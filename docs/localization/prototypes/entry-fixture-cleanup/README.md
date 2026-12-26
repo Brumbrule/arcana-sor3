@@ -59,3 +59,43 @@ Start fresh or use a compatible save before both dungeon entry and chest
 opening. Fill 24 item slots (not cards/equipment), note GP and contents,
 enter the dungeon, verify preservation, then execute the Test29 chest
 refusal/retry/empty-chest test. No ROM distributed.
+
+## Test29c — restore combat strength without resetting purchases
+
+The user reported that normal combat after Test29b was too slow for
+chest diagnostics. Re-enable the existing Galia/initial-party wrapper
+at `$83:E254`, but replace only the beginning of its reserved setup
+at `$83:F040` with a 428-byte debug routine. Its RTS prevents all old
+inventory-reset code from running; the remaining reserved bytes are
+untouched and not reclaimed.
+
+Restore the earlier diagnostic stat values (level 60, attributes 255,
+HP/MP fields 999, EXP threshold 65535) and the earlier diagnostic spell
+lists. The wrapper still requires the initial party and Galia exit.
+All equipped IDs and purchased consumables, equipment, card counts and
+GP are strictly outside the write allowlist. No changes to the encounter
+rate, acquisition messages, chest contents, or pending highlight issue.
+This is a test-only facility, not release gameplay or permanent code for
+unlimited inventory. The user must exit Galia into the dungeon again
+to apply it to a compatible save.
+
+Validation per variant: 150 guarded, complete WRAM comparisons with
+0–24 occupied consumable slots and differing GP/stock; exactly 134
+permitted word addresses on matching party, no writes otherwise; 300
+full/refill item-dispatch cases; size, checksum, hash and malformed
+input rejection. Both HTML-generated outputs match the Python outputs.
+The bounded model is not a full SNES emulator; combat strength and the
+native continuation still need in-game verification.
+
+| Exact output | SHA-256 |
+| --- | --- |
+| Test29c | `1eb754b3916e86cc1669459c78a2bfca7bb14e457b4eeb23a56e14c0ad537848` |
+| Test29c CoffresObjets | `c1d73f0444089030340a80b9c5a49341fbc43f7899c7c7d0f0c2683730133082` |
+
+379 actual changed bytes per output, including checksum; no additional
+ROM/RAM allocation and no reclaimed space.
+
+```sh
+python build_entry_fixture_boost.py PRIVATE_TEST29B.sfc PRIVATE_TEST29C.sfc
+python test_entry_fixture_boost.py PRIVATE_TEST29B.sfc PRIVATE_TEST29B_ITEMS.sfc
+```
