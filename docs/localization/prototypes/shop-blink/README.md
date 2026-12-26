@@ -70,3 +70,11 @@ In-game test: for Items and Weapons, check both rows before and during
 payment selection, cancel, change pages, and complete a purchase.
 If reachable, check an item-trade refusal. The blink must have the same
 extent/position as the steady underline, without changing its timing.
+
+## Live validation — 2026-12-26
+
+The user's 17:40:28 recording shows equipment and item buy lists, the
+payment-selection step and return to normal navigation. The user explicitly
+confirmed the purchase procedure works; the completed purchase itself was
+not recorded. No item-trade refusal was demonstrated in this recording,
+so that particular visual case remains covered by the bounded tests only.
