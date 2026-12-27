@@ -86,7 +86,7 @@ execution or validation of all story/party-join events.
 | Normal | 46d033c57ab15d39b3e53d015cc9f1ad6b41ca0a3ee4057d51a8b78ef0c3acca |
 | CoffresObjets | 088b593b764cba773483dcfb70b87eb38e03d288002205309dd63c82da6dc9a2 |
 
-## Live test (pending)
+## Live test protocol
 
 Continue from a compatible ordinary save using the matching Test32b
 variant. Check the names and descriptions of all three already learned
@@ -96,3 +96,32 @@ learning display test; otherwise observe the next natural acquisition
 without restarting unnecessarily. Keep the unmodified Test32 baseline
 for immediate comparison if any name is blank or truncated.
 Do not allocate the zero-filled bytes until subsequent review.
+
+## Live validation — 2026-12-27 (CoffresObjets)
+
+User-supplied 5m44s emulator recording, reviewed at four-second intervals
+and one-second intervals around spell transitions. Times below are
+approximate recording offsets. The party progresses naturally from level 1
+in Balnia Temple 1F, so native learning is exercised, not merely a prelearned
+spell list.
+
+| Time | Observed result |
+| --- | --- |
+| 1:45–1:49 | Rooks reaches level 2; Sylph learns `Barrière protectrice du vent`, full name in yellow on two lines. |
+| 1:55–2:05 | Sylph's combat spell list and completed cast announcement show the full name; MP 31 -> 27; Rooks and Teefa receive the Wind attribute. |
+| 3:36–3:39 | Teefa reaches level 2 and learns `Soin de lumière bienfaisante`, full name in yellow on two lines. |
+| 3:42–3:49 | Teefa's field spell name and description (`Recovers some HP.`, MP16) appear; cast on Sylph succeeds, Teefa MP 35 -> 19, Sylph HP 97 -> 111. |
+| 5:09–5:13 | Rooks reaches level 3 and learns `Soin de lumière régénératrice`, full name in yellow on two lines. |
+| 5:15–5:24 | Rooks' field name and description (`Significantly recovers your HP.`, MP24) appear; self-cast succeeds, MP 30 -> 6, HP 136 -> 177. |
+| 5:34–5:44 | Rooks' combat list shows the full name; repeated selection with 6 MP is refused (`Not enough MP!`), MP unchanged, command menu accessible afterward. |
+
+No blank/truncated spell names or lockup observed in these scenarios.
+The heal announcements display 81 and 181 HP respectively, whereas the
+visible HP increases are 14 and 41. This may be the nominal heal amount
+before the cap; the recording alone does not establish baseline behavior.
+No change to the healing routines was made by Test32b. Sylph's field
+description, the other spell IDs, later party members/story paths, and
+Normal-variant emulator behavior were not independently observed in
+this recording. Test32b is accepted for the exercised paths; the
+2,141-byte combined candidate total remains reserved, pending review
+before reuse. No ROM or recording is published here.
