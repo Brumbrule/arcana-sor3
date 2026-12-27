@@ -102,3 +102,17 @@ line breaks, punctuation, and the return to exploration; find the learned
 spell in Magic and test it. If feasible, observe another actor's learning.
 After this is validated, Test32b can neutralize candidate IDs 1–77 without
 touching reserved records, with separate regression tests before any reuse.
+
+### Live validation — 27 December 2026, 09:53 CET
+
+Test32 CoffresObjets recording (102.9 s): Rooks reaches level 2. At
+approximately 84–88 s, Sylph's learned-spell announcement renders the
+complete canonical ID 67 name across two lines, in the native yellow
+palette with punctuation and no visible overflow. Exploration resumes;
+at approximately 94–102 s the same full two-line name is displayed in
+Sylph's field Magic list, with its description and MP cost of 4. The
+spell is grayed out in the field menu; no successful cast is visible in
+this recording. This is a live pass of the shared learning display path
+for a long wrapped name. Rooks level 3, party-join synchronization and
+full multi-name renderer cases are not observed. The legacy catalogue
+remains intact pending the separate neutralization diagnostic.
