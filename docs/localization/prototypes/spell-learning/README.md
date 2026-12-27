@@ -116,3 +116,24 @@ this recording. This is a live pass of the shared learning display path
 for a long wrapped name. Rooks level 3, party-join synchronization and
 full multi-name renderer cases are not observed. The legacy catalogue
 remains intact pending the separate neutralization diagnostic.
+
+### Additional live validation — 27 December 2026, 09:56 CET
+
+Second CoffresObjets recording (172.4 s): Teefa reaches level 2 at
+~115.5 s, and her ID 32 learned name is fully rendered in yellow on two
+lines at ~117.5 s. At ~126–130 s the field Magic menu shows the complete
+name and MP16; casting on Rooks reduces Teefa's current MP from 35 to 19,
+and Rooks' HP rises from 121 to 163. Rooks reaches level 3 and learns
+ID 33: the full two-line yellow learned name with punctuation is visible
+at ~158.3 s. Field Magic shows its description and MP24 at ~164.5 s.
+Its complete two-line cast announcement is visible at ~166.5–167.5 s;
+Rooks' MP drops from 30 to 6, Teefa's HP rises from 82 to 131, and the
+normal recovery message is displayed. The actual HP increase is capped
+at her maximum, irrespective of the reported nominal recovery amount.
+No visible text clipping or progression error on these observed paths.
+Together with Sylph's prior live test, the targeted learning change
+passes for the three initial characters; field casting is confirmed for
+both new healing spells. Party-join synchronization, special legacy IDs
+and hypothetical multi-name renderer cases are still not observed live.
+Proceed with the separate Test32b legacy-table neutralization diagnostic
+while retaining record zero, special IDs and flags.
