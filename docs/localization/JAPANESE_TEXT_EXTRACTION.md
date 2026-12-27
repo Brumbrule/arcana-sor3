@@ -1,7 +1,7 @@
-# Japanese source-text extraction — initial inventory
+# Japanese source-text extraction — initial inventory and graphical follow-up
 
 **Date:** 27 December 2026  
-**Status:** static research and translator's working inventory; not a ROM patch or an exhaustive script dump.  
+**Status:** static research and translator's working inventory; two passes completed, 1,374 records across 27 worksheets; not a ROM patch or an exhaustive script dump.  
 **Scope:** original Japanese Card Master, not the English Arcana ROM and not Seal of Rimsala 3.1b9.
 
 ## 1. Purpose
@@ -71,7 +71,7 @@ Each worksheet contains one category; each populated data row represents an extr
 
 Columns C–D are provenance, not guaranteed allocation bounds. A fixed-width record normally includes its padding and terminator in the span; variable-length script spans use the extraction boundaries and may exclude terminators or surrounding commands. The difference between C and D is **not** a translation-length budget. A reinsertable format will need exact original bytes, control operands and resolved references.
 
-### Verified inventory (24 worksheets)
+### First-pass verified inventory (24 worksheets; revised total in section 8)
 
 | Worksheet (French name) | Extracted records |
 |---|---:|
@@ -174,7 +174,7 @@ The original Japanese table widths differ from the English/SoR source layouts (e
 - **Verified:** source image identity, size and checksum; no ROM changes; successful workbook generation, reopening, matching rows and counts; 24 worksheets and 1,292 extracted records.
 - **Not verified:** full interpreter opcode semantics, pointer reachability, runtime order, speaker attribution for all dialogue, correspondence between name and description IDs, and exhaustive in-game coverage.
 - The 120 equipment names and 100 description records, or 7 card names and 8 description records, must not be joined by row position alone. Verify pointer/ID mapping and reserved slots.
-- Some apparent text may be unused. Conversely, graphical text, credits, title-screen graphics, compressed or differently encoded strings and isolated or highly fragmented scripts may remain unextracted. Review these separately.
+- Some apparent text may be unused. The second pass in section 8 covers the graphical credit and title families. Other compressed or differently encoded strings and isolated or highly fragmented scripts may remain unextracted. Review these separately.
 - No emulator tests were performed for this original-ROM extraction; the emulator results elsewhere in this branch apply to the SoR experiments only.
 - The readable text column omits some control codes and cannot be used to reconstruct the ROM byte for byte. The original image remains the reference for source bytes.
 
@@ -186,5 +186,66 @@ The original Japanese table widths differ from the English/SoR source layouts (e
 4. Build a deterministic extraction/export tool using the validated grammar, with synthetic fixtures and a round-trip test for unchanged text. Keep game-ROM input local and excluded from Git.
 5. Only after the ID/pointer map and grammar are confirmed, connect translations to the variable-length catalogues and script format. Enforce the font/encoding, pixel width, page layout and physical ROM allocation budgets separately from the editable workbook.
 6. Test every migrated text consumer in an emulator, including battle, menus, shops, spell descriptions, story, prologue and endings; audit title and credits separately and preserve original attribution.
+
+## 8. Second pass — graphical and separately encoded text (27 December 2026)
+
+The first pass did not identify graphical text. This follow-up expands the **same private workbook** without replacing the original 24 worksheets. The Japanese ROM identity and checksum in section 2 are unchanged.
+
+### Revised workbook inventory
+
+| Additional worksheet | Records |
+|---|---:|
+| Crédits | 47 (46 ordered credit entries including repeats, plus the ending card) |
+| Crédits - non utilisés | 26 graphic blocks not referenced by the observed credits animation sequence |
+| Écran titre et logo | 9 (publisher logo, game title/subtitle, 2 menu choices, 3 save-file labels and copyright attribution) |
+| **New records** | **82** |
+| **Revised total, including the original 1,292** | **1,374 across 27 worksheets** |
+
+The 26 blocks are not assumed to be unreachable throughout the entire program. They are kept apart because their IDs do not occur in the observed normal credits sequence. They include alternative layouts and duplicates, including a credit for a message coordinator omitted from the original scrolling sequence. Names, spelling peculiarities and attribution are retained; they are not translation substitutions. Duplicate referenced entries and shared graphics data have intentionally repeated source spans. The count is of worksheet records, not unique strings.
+
+### Credits: verify the Japanese image, not the SoR offsets
+
+The existing [SoR credits implementation](../../Code/unfuck_credits_sor_v3.asm) was used as a structural lead only. The original Japanese data, sequence and pointer table were read directly from the input ROM. The Japanese sequence is shorter than SoR's expanded sequence and is shifted relative to the English reference's code addresses.
+
+| Japanese ROM file span | Interpretation |
+|---|---|
+| `0x00BCA9..0x00BCD7` | 46 animation IDs in original display order; 42 distinct IDs |
+| `0x0B5883..0x0B6F17` | 69 graphical records, including final screen and alternate blocks |
+| `0x0B6F17..0x0B6FA1` | 69 little-endian 16-bit pointers in bank $16, one for each ID $00–$44 |
+| `0x0B6FA1..0x0B7B02` | Compressed 8,192-byte 4bpp credits glyph tiles (sprite font) |
+
+Each graphic record combines five-byte elements: flag, signed horizontal position, vertical position, tile index, attributes. Flag 0 continues, 2 terminates. The tile IDs are not bytes of ordinary Japanese text. Decode the glyphs from the actual decompressed sprites, sorting by vertical row then signed horizontal X for the left-to-right reading order. Restore inter-word spaces from coordinate gaps and known glyph widths. Some tile IDs represent more than one printed character. The punctuation ligature at tile $6A in a pseudonym remains a provisional transcription and is explicitly flagged in the workbook. Preserve the original pixels and attributes for any future implementation rather than assuming this readable sheet is lossless.
+
+The final graphic record has ID $44 and is drawn separately from the 46 credit entries. Of the 69 total records, 42 are unique sequence IDs, one is that separate ending record and 26 are absent from this sequence. In the worksheet, repeated IDs appear in sequence order and retain the same source offsets; the unreferenced blocks are ordered by ID and preserve multi-line text in one source row per block.
+
+### Publisher logo, title screen and hidden save-file labels
+
+The Japanese title scene points to the transfer list at raw offset `0x0B9669` (CPU $17:9669), not the English reference's $17:9D87. Implemented the compression format from the interpreter structure (reference disassembly [bank_00.asm](https://github.com/SarahShinespark/arcana-disassembly/blob/main/bank_00.asm), decompressor at $00:8766) and checked the Japanese streams directly.
+
+Compressed commands use the high three bits for the operation and low five bits plus one for the count; $E0–$FE introduce the extended count and command, and $FF stops the stream. The operation families are literal, repeated byte, repeated word, incrementing byte, forward copy, bit-reversed copy and backward copy. Back-references are big-endian offsets into the already decompressed block. The title DMA list consists of eight-byte records (transfer kind, little-endian output length, 24-bit source, 16-bit VRAM/CGRAM destination), followed by $FF. The $16 transfer is a non-ROM CGRAM read; it is not decoded as a graphic source.
+
+| Compressed ROM range | Output bytes | Destination / interpretation |
+|---|---:|---|
+| `0x0B91C7..0x0B9596` | 8,192 | Publisher logo graphics, VRAM $1000 |
+| `0x0B9596..0x0B9669` | 2,048 | Publisher logo tile map, VRAM $0000 |
+| `0x0B96B2..0x0B96FA` | 96 | Title sprite palette, CGRAM $80 |
+| `0x0B96FA..0x0B9786` | 1,024 | BG2 map low bytes, VRAM $0400 |
+| `0x0B9786..0x0B97BA` | 1,024 | BG2 map high bytes, VRAM $0400 |
+| `0x0B97BA..0x0BA71A` | 8,192 | BG1 title and UI graphics, VRAM $1000 |
+| `0x0BA71A..0x0BA932` | 2,048 | BG1 tile map, VRAM $0000 |
+| `0x0BA932..0x0BA96F` | 256 | Title BG palette, CGRAM $00 |
+| `0x0BA96F..0x0BB11C` | 8,192 | BG2 graphic background, VRAM $3000 |
+| `0x0BB11C..0x0BB623` | 2,048 | Title sprite tiles, VRAM $6000 |
+
+For static visual inspection, reconstruct the SNES 4bpp tiles with their palette, tile indices and flips. The title's BG1 data contain the title lettering, subtitle, menu labels, save-file labels, and copyright. Three save-file labels are hidden by black palette entries 65, 81 and 97 in the initial screen. Restoring those entries to the white highlight color reveals the three labels in the original tile map; no ROM bytes were changed. The publisher-logo text is in a separate graphic transfer list at `0x0B91B6`. The two relevant file-span groups are shared assets, not per-string storage or reinsertion budgets.
+
+### Additional checks and limits
+
+- Checked original bytes outside the first workbook's spans for contiguous runs of four or more Shift-JIS kana pairs, mixed valid Japanese runs (at least five characters including two kana), and longer printable ASCII word-like sequences. Reviewed hits in context; no additional unambiguous readable record from these particular heuristics was added.
+- Decoded and inspected the background graphics used by chapter splashes (`0x0BE14C..0x0BE670` tile map and `0x0BE670..0x0BF9E8` tiles); the illustrated frame contained no extra readable lettering. The chapter text records remain in their original worksheet.
+- Checked the unique Mode-7 graphic card layouts referenced during the credits (11 transfer table variants, including the blank card). The card images inspected have illustrations but no additional identifiable text. The game-over routine's observed text initialization starts with control/layout bytes, not a separately identified literal game-over title.
+- Decoded all eight title compressed transfers, both logo transfers, the credit font and chapter backdrop against their declared byte counts, and verified the credited-record count and pointer boundaries. Inspected static reconstructed images locally. No copyrighted images, font data, game text, ROM or worksheet are published in Git.
+- Reopened the updated workbook, checked the 1,292 original records against the previous workbook and the 82 new records against the extracted transcriptions. Existing French translation cells and original categories were preserved. The new source spans are graphic block locations, not character-level patch sites.
+- Not emulator-validated: palette switching and scrolling timing on real hardware, the full reachability of alternate credit blocks, the exact interpretation of special glyph $6A, and exhaustive identification of all remaining graphical HUD, other compressed graphics, short isolated text, or indirect references. This is a more complete inventory, not a claim that the entire ROM has been exhausted.
 
 Related research: [TEXT_ENGINE_AUDIT.md](TEXT_ENGINE_AUDIT.md), [MAINTAINER_REVIEW.md](MAINTAINER_REVIEW.md), [MEMORY_MAP.md](MEMORY_MAP.md), [TEST_PLAN.md](TEST_PLAN.md).
