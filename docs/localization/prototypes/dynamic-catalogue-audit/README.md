@@ -1,6 +1,6 @@
 # Test32b dynamic catalogue read audit
 
-**Status: instrumentation prepared and mock-tested; real-emulator trace pending.**
+**Status: first real-emulator trace passed for observed paths (3/3 positive controls, zero candidate hits); extended coverage pending.** See [Session 01 results](session-01-results.md).
 No ROM changes, allocation or free-space release. This follows the [static catalogue audit](../combined-catalogue-audit/README.md). The three candidate ranges remain reserved (2,141 bytes total, zero reclaimed).
 
 ## Démarrage rapide (pour Arnaud)
