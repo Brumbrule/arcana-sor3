@@ -88,3 +88,7 @@ Passed both exact hash identities, wrong-hash and incorrect-mapping rejection, 1
 - Extend coverage to battle/nonbattle casts, late-game spells, special records 0 and 78–81, spell effects used via equipment, card combinations, inventory/shops/chests and retained flags. Use copied compatible saves or separately scoped fixtures only when necessary.
 - Reconcile with the static reference inventory and unclassified data, including computed addressing and possible instruction-operand fetches. A clean first session does not close these paths.
 - Keep the 2,141 bytes reserved until per-range release evidence is approved. No Test33 ROM is issued by this commit.
+
+## Follow-up — Test33
+
+Arnaud reported no visual issue with the Session 02 tests. A [residual reference review](../release-review/README.md) found an unobserved out-of-range Trade branch bypassing the canonical lookup; Test33 corrects it, without allocating from the old pools. A focused new Mesen script accepts the exact Test33 hashes and records the corrected Trade path. Live check remains pending.

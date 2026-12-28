@@ -55,3 +55,7 @@ Historical instruction/data context was checked against [Sarah's disassembly](ht
 3. Investigate any actual read. Only after reviewing surviving paths and unresolved data contexts should a narrowly scoped allocation proposal mark individual spans reclaimed, with bounds, ownership and regression evidence. A zero-hit trace is coverage-limited evidence, not proof of all possible game states.
 
 No new playable build was generated; existing functional tests remain applicable only to the paths actually exercised. No additional early-game manual retest is required solely for this static audit.
+
+## Subsequent residual reference review — Test33
+
+The [review](../release-review/README.md) covers the original 355 far-value rows and adds retired-reader entry scans. It identifies an actual alternate Trade entry at $83:D872, repaired by a one-byte branch change in both Test33 variants. The first 88-byte card span is eligible only for a guarded trial; 2,053 bytes remain held. No candidate bytes allocated or production-reclaimed. See the [ledger](../release-review/ledger.json) for the current gate.

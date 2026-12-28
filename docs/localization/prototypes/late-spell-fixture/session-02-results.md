@@ -47,3 +47,7 @@ First spell control: frame 4,808, bus $89:F316, physical ROM offset $04F316, CPU
 - Propose a narrowly bounded release only when remaining references have been dispositioned and independent regression evidence is sufficient. Until then all three spans remain reserved.
 
 **Ledger: 2,141 bytes reserved, 0 bytes reclaimed, 0 bytes allocated.**
+
+### Tester follow-up
+
+Arnaud confirmed no visual defect in the tested scenarios (28 December 2026). This complements the logged dispatch evidence; it does not validate unobserved routes. Proceed to [residual reference review and Test33](../release-review/README.md).

@@ -1,0 +1,922 @@
+{
+  "variant": "normal",
+  "sha256": "46d033c57ab15d39b3e53d015cc9f1ad6b41ca0a3ee4057d51a8b78ef0c3acca",
+  "counts_by_catalogue": {
+    "cards": {
+      "non_pointer_instruction_boundary": 5,
+      "historical_label_payload_likely": 21,
+      "literal_db_context_open": 5,
+      "bounded_raster_payload": 15,
+      "legacy_operand_redirected": 2
+    },
+    "items": {
+      "non_pointer_instruction_boundary": 24,
+      "historical_data_context_open": 13,
+      "historical_label_payload_likely": 84,
+      "legacy_operand_redirected": 6,
+      "event_command_review": 1,
+      "modified_data_context_open": 1,
+      "literal_db_context_open": 5
+    },
+    "spells": {
+      "non_pointer_instruction_boundary": 12,
+      "historical_data_context_open": 17,
+      "historical_label_payload_likely": 132,
+      "word_sequence_review": 3,
+      "event_command_review": 1,
+      "modified_data_context_open": 2,
+      "literal_db_context_open": 6
+    }
+  },
+  "old_base_sites": {
+    "cards": [
+      {
+        "source_cpu": "81D9E3",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "83AE9B",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "83B003",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "83B16B",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "84F825",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "84F92D",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "86D35F",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "879714",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "87A943",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "8B8EC6",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "8DA534",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "8DA77B",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "8FE7F1",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "90EA61",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9288BC",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "93CADE",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "93DB1D",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "93E09A",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "96D19D",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "96D4F1",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "97BE9C",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "99A60E",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9A9286",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9BA5F5",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9CC3D4",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9CF154",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9FEFFE",
+        "kind": "other_exact_base_word_needs_context"
+      }
+    ],
+    "items": [
+      {
+        "source_cpu": "83D3EE",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "83D740",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "83D889",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "83DB47",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "83DD21",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "8789A3",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "8789AC",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "87A17A",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "87A183",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "87A96D",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "87BE65",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "9D84FA",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9DD2EB",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9DDB5B",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9F903E",
+        "kind": "other_exact_base_word_needs_context"
+      }
+    ],
+    "spells": [
+      {
+        "source_cpu": "878169",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "8788CE",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "8788D7",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "87A1FE",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "87A207",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "87C306",
+        "kind": "known_legacy_operand"
+      },
+      {
+        "source_cpu": "8E9BFC",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "94BB7C",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "97AF45",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "97D3D3",
+        "kind": "other_exact_base_word_needs_context"
+      },
+      {
+        "source_cpu": "9ADE04",
+        "kind": "other_exact_base_word_needs_context"
+      }
+    ]
+  },
+  "same_bank_record_words": {
+    "cards": [],
+    "items": [
+      {
+        "source_cpu": "85EBB2",
+        "record_word": "EF12"
+      },
+      {
+        "source_cpu": "85EBB4",
+        "record_word": "EF12"
+      },
+      {
+        "source_cpu": "85EBCA",
+        "record_word": "EF12"
+      }
+    ],
+    "spells": [
+      {
+        "source_cpu": "8584D4",
+        "record_word": "E684"
+      },
+      {
+        "source_cpu": "859E23",
+        "record_word": "E810"
+      },
+      {
+        "source_cpu": "859EB4",
+        "record_word": "E810"
+      },
+      {
+        "source_cpu": "859F3B",
+        "record_word": "E810"
+      },
+      {
+        "source_cpu": "85CF80",
+        "record_word": "E600"
+      },
+      {
+        "source_cpu": "85CF88",
+        "record_word": "E600"
+      },
+      {
+        "source_cpu": "85E00A",
+        "record_word": "E600"
+      },
+      {
+        "source_cpu": "85E062",
+        "record_word": "E600"
+      },
+      {
+        "source_cpu": "85F01D",
+        "record_word": "E600"
+      }
+    ]
+  },
+  "card_tail_raw_references": [
+    {
+      "kind": "far raw",
+      "source_cpu": "819589",
+      "target_cpu": "879725",
+      "review": "script word then opcode; bank $81, line 3630"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "819590",
+      "target_cpu": "879725",
+      "review": "script word then opcode; bank $81, line 3634"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "819693",
+      "target_cpu": "879725",
+      "review": "script word then opcode; bank $81, line 3805"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "8ED8A6",
+      "target_cpu": "87A956",
+      "review": "historical db at bank $0E line 22653"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "91E472",
+      "target_cpu": "87A955",
+      "review": "historical db at bank $11 line 25717"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "92C22E",
+      "target_cpu": "879713",
+      "review": "historical db at bank $12 line 16946"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "94E5C7",
+      "target_cpu": "87A956",
+      "review": "historical db at bank $14 line 25618"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "97FA8E",
+      "target_cpu": "879717",
+      "review": "historical db at bank $17 line 29124"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "9897A9",
+      "target_cpu": "87971B",
+      "review": "task word then opcode; bank $98, line 4172"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "9AAD84",
+      "target_cpu": "87A943",
+      "review": "historical db at bank $1A line 11659"
+    },
+    {
+      "kind": "far raw",
+      "source_cpu": "9AAE6F",
+      "target_cpu": "87A953",
+      "review": "historical db at bank $1A line 11894"
+    },
+    {
+      "kind": "near raw",
+      "source_cpu": "8783D6",
+      "target_cpu": "879712",
+      "review": "palette pointer resolved to $8D:9712 by MVN"
+    },
+    {
+      "kind": "near raw",
+      "source_cpu": "87853A",
+      "target_cpu": "87A951",
+      "review": "branch displacement plus next opcode; ref line 722"
+    },
+    {
+      "kind": "near raw",
+      "source_cpu": "878696",
+      "target_cpu": "87A951",
+      "review": "branch displacement plus next opcode; ref line 895"
+    },
+    {
+      "kind": "near raw",
+      "source_cpu": "879202",
+      "target_cpu": "87A944",
+      "review": "branch displacement plus next opcode; ref line 2655"
+    },
+    {
+      "kind": "near raw",
+      "source_cpu": "8798AD",
+      "target_cpu": "879723",
+      "review": "spell description pointer resolved to $88:9723"
+    },
+    {
+      "kind": "near raw",
+      "source_cpu": "879A09",
+      "target_cpu": "87A942",
+      "review": "equipment description pointer resolved to $88:A942"
+    },
+    {
+      "kind": "near raw",
+      "source_cpu": "87F50D",
+      "target_cpu": "87A948",
+      "review": "PHA followed by LDA immediate, not a pointer"
+    }
+  ],
+  "incoming_transfer_shaped": [
+    {
+      "catalogue": "items",
+      "kind": "far",
+      "source_cpu": "8BE100",
+      "target_cpu": "87A97E",
+      "review": "opcode-shaped bytes in historical data; no demonstrated call"
+    },
+    {
+      "catalogue": "items",
+      "kind": "far",
+      "source_cpu": "97E884",
+      "target_cpu": "878948",
+      "review": "opcode-shaped bytes in historical data; no demonstrated call"
+    },
+    {
+      "catalogue": "cards",
+      "kind": "relative",
+      "source_cpu": "8796AF",
+      "target_cpu": "879721",
+      "review": "historical db, not BVC (bank_07 line 3272)"
+    },
+    {
+      "catalogue": "cards",
+      "kind": "relative",
+      "source_cpu": "87A9A8",
+      "target_cpu": "87A953",
+      "review": "second byte of JSR operand, not BCS (bank_07 line 5801)"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "83D438",
+      "target_cpu": "83D3E5",
+      "review": "PEA operand, not BRA"
+    },
+    {
+      "catalogue": "items",
+      "kind": "near",
+      "source_cpu": "83F69C",
+      "target_cpu": "83D3F7",
+      "review": "actual JMP rejoins after deprecated item pointer calculation"
+    },
+    {
+      "catalogue": "items",
+      "kind": "near",
+      "source_cpu": "83F8BA",
+      "target_cpu": "83D74B",
+      "review": "actual JMP rejoins after deprecated item pointer calculation"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "83D872",
+      "target_cpu": "83D87B",
+      "review": "actual BRA skips current JMP and enters old pointer path; fix required"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "83DB9C",
+      "target_cpu": "83DB4A",
+      "review": "last byte of long parser call, not BRA"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "8789C4",
+      "target_cpu": "878983",
+      "review": "LDX operand, not BPL"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "8789CD",
+      "target_cpu": "87898C",
+      "review": "LDX operand, not BPL"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "8789FE",
+      "target_cpu": "8789BD",
+      "review": "LDX operand, not BPL"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "87A1BC",
+      "target_cpu": "87A167",
+      "review": "BEQ displacement, not BPL"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "87DDFC",
+      "target_cpu": "87A182",
+      "review": "opcode-shaped bytes in event/data area; not closed"
+    },
+    {
+      "catalogue": "items",
+      "kind": "near",
+      "source_cpu": "87A78A",
+      "target_cpu": "87A96B",
+      "review": "REP immediate, not JSR (bank_07 line 5537)"
+    },
+    {
+      "catalogue": "items",
+      "kind": "relative",
+      "source_cpu": "87A9AD",
+      "target_cpu": "87A958",
+      "review": "JSR operand, not BCS"
+    },
+    {
+      "catalogue": "spells",
+      "kind": "relative",
+      "source_cpu": "8788F3",
+      "target_cpu": "8788B2",
+      "review": "LDX operand, not BPL"
+    },
+    {
+      "catalogue": "spells",
+      "kind": "relative",
+      "source_cpu": "878904",
+      "target_cpu": "8788C3",
+      "review": "LDX operand, not BPL"
+    },
+    {
+      "catalogue": "spells",
+      "kind": "relative",
+      "source_cpu": "87DDB4",
+      "target_cpu": "8788B7",
+      "review": "opcode-shaped bytes in event/data area; not closed"
+    },
+    {
+      "catalogue": "spells",
+      "kind": "relative",
+      "source_cpu": "87A22B",
+      "target_cpu": "87A1EA",
+      "review": "LDX operand, not BPL"
+    },
+    {
+      "catalogue": "spells",
+      "kind": "relative",
+      "source_cpu": "87A240",
+      "target_cpu": "87A1FF",
+      "review": "LDX operand, not BPL"
+    },
+    {
+      "catalogue": "spells",
+      "kind": "relative",
+      "source_cpu": "87A246",
+      "target_cpu": "87A1F2",
+      "review": "JSR operand, not BCS"
+    },
+    {
+      "catalogue": "spells",
+      "kind": "near",
+      "source_cpu": "87FAF5",
+      "target_cpu": "878161",
+      "review": "actual JMP, native learning fallback (IDs 78\u201381)"
+    },
+    {
+      "catalogue": "spells",
+      "kind": "near",
+      "source_cpu": "87FD78",
+      "target_cpu": "87C2FE",
+      "review": "actual JMP, native cast fallback (valid IDs 0, 78\u201381)"
+    }
+  ],
+  "valid_spell_fallback_dispatch_model": {
+    "0": [
+      "canonical",
+      "native"
+    ],
+    "1": [
+      "canonical",
+      "canonical"
+    ],
+    "2": [
+      "canonical",
+      "canonical"
+    ],
+    "3": [
+      "canonical",
+      "canonical"
+    ],
+    "4": [
+      "canonical",
+      "canonical"
+    ],
+    "5": [
+      "canonical",
+      "canonical"
+    ],
+    "6": [
+      "canonical",
+      "canonical"
+    ],
+    "7": [
+      "canonical",
+      "canonical"
+    ],
+    "8": [
+      "canonical",
+      "canonical"
+    ],
+    "9": [
+      "canonical",
+      "canonical"
+    ],
+    "10": [
+      "canonical",
+      "canonical"
+    ],
+    "11": [
+      "canonical",
+      "canonical"
+    ],
+    "12": [
+      "canonical",
+      "canonical"
+    ],
+    "13": [
+      "canonical",
+      "canonical"
+    ],
+    "14": [
+      "canonical",
+      "canonical"
+    ],
+    "15": [
+      "canonical",
+      "canonical"
+    ],
+    "16": [
+      "canonical",
+      "canonical"
+    ],
+    "17": [
+      "canonical",
+      "canonical"
+    ],
+    "18": [
+      "canonical",
+      "canonical"
+    ],
+    "19": [
+      "canonical",
+      "canonical"
+    ],
+    "20": [
+      "canonical",
+      "canonical"
+    ],
+    "21": [
+      "canonical",
+      "canonical"
+    ],
+    "22": [
+      "canonical",
+      "canonical"
+    ],
+    "23": [
+      "canonical",
+      "canonical"
+    ],
+    "24": [
+      "canonical",
+      "canonical"
+    ],
+    "25": [
+      "canonical",
+      "canonical"
+    ],
+    "26": [
+      "canonical",
+      "canonical"
+    ],
+    "27": [
+      "canonical",
+      "canonical"
+    ],
+    "28": [
+      "canonical",
+      "canonical"
+    ],
+    "29": [
+      "canonical",
+      "canonical"
+    ],
+    "30": [
+      "canonical",
+      "canonical"
+    ],
+    "31": [
+      "canonical",
+      "canonical"
+    ],
+    "32": [
+      "canonical",
+      "canonical"
+    ],
+    "33": [
+      "canonical",
+      "canonical"
+    ],
+    "34": [
+      "canonical",
+      "canonical"
+    ],
+    "35": [
+      "canonical",
+      "canonical"
+    ],
+    "36": [
+      "canonical",
+      "canonical"
+    ],
+    "37": [
+      "canonical",
+      "canonical"
+    ],
+    "38": [
+      "canonical",
+      "canonical"
+    ],
+    "39": [
+      "canonical",
+      "canonical"
+    ],
+    "40": [
+      "canonical",
+      "canonical"
+    ],
+    "41": [
+      "canonical",
+      "canonical"
+    ],
+    "42": [
+      "canonical",
+      "canonical"
+    ],
+    "43": [
+      "canonical",
+      "canonical"
+    ],
+    "44": [
+      "canonical",
+      "canonical"
+    ],
+    "45": [
+      "canonical",
+      "canonical"
+    ],
+    "46": [
+      "canonical",
+      "canonical"
+    ],
+    "47": [
+      "canonical",
+      "canonical"
+    ],
+    "48": [
+      "canonical",
+      "canonical"
+    ],
+    "49": [
+      "canonical",
+      "canonical"
+    ],
+    "50": [
+      "canonical",
+      "canonical"
+    ],
+    "51": [
+      "canonical",
+      "canonical"
+    ],
+    "52": [
+      "canonical",
+      "canonical"
+    ],
+    "53": [
+      "canonical",
+      "canonical"
+    ],
+    "54": [
+      "canonical",
+      "canonical"
+    ],
+    "55": [
+      "canonical",
+      "canonical"
+    ],
+    "56": [
+      "canonical",
+      "canonical"
+    ],
+    "57": [
+      "canonical",
+      "canonical"
+    ],
+    "58": [
+      "canonical",
+      "canonical"
+    ],
+    "59": [
+      "canonical",
+      "canonical"
+    ],
+    "60": [
+      "canonical",
+      "canonical"
+    ],
+    "61": [
+      "canonical",
+      "canonical"
+    ],
+    "62": [
+      "canonical",
+      "canonical"
+    ],
+    "63": [
+      "canonical",
+      "canonical"
+    ],
+    "64": [
+      "canonical",
+      "canonical"
+    ],
+    "65": [
+      "canonical",
+      "canonical"
+    ],
+    "66": [
+      "canonical",
+      "canonical"
+    ],
+    "67": [
+      "canonical",
+      "canonical"
+    ],
+    "68": [
+      "canonical",
+      "canonical"
+    ],
+    "69": [
+      "canonical",
+      "canonical"
+    ],
+    "70": [
+      "canonical",
+      "canonical"
+    ],
+    "71": [
+      "canonical",
+      "canonical"
+    ],
+    "72": [
+      "canonical",
+      "canonical"
+    ],
+    "73": [
+      "canonical",
+      "canonical"
+    ],
+    "74": [
+      "canonical",
+      "canonical"
+    ],
+    "75": [
+      "canonical",
+      "canonical"
+    ],
+    "76": [
+      "canonical",
+      "canonical"
+    ],
+    "77": [
+      "canonical",
+      "canonical"
+    ],
+    "78": [
+      "native",
+      "native"
+    ],
+    "79": [
+      "native",
+      "native"
+    ],
+    "80": [
+      "native",
+      "native"
+    ],
+    "81": [
+      "native",
+      "native"
+    ]
+  },
+  "ledger": {
+    "guarded_trial_eligible": 88,
+    "held_for_more_review": 2053,
+    "production_reclaimed": 0,
+    "allocated": 0
+  }
+}

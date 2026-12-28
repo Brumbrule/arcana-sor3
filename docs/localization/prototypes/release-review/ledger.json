@@ -1,0 +1,15 @@
+{
+  "scope": "exact Test32b and Test33 research line, not production release",
+  "rom_size_bytes": 2097152,
+  "candidate_bytes": 2141,
+  "guarded_trial_eligible_bytes": 88,
+  "held_for_more_review_bytes": 2053,
+  "production_reclaimed_bytes": 0,
+  "allocated_bytes": 0,
+  "spans": [
+    {"name":"old_cards","first":"85F038","last":"85F08F","size":88,"state":"guarded_trial_eligible","owner":null,"allocated":false,"terminator":"85F090"},
+    {"name":"old_items","first":"85EE9A","last":"85F000","size":359,"state":"held","owner":null,"allocated":false,"terminator":"85F001"},
+    {"name":"old_spells","first":"85E356","last":"85E9F3","size":1694,"state":"held","owner":null,"allocated":false,"preserve":["85E340-85E355","85E9F4-85EA4B","85EA4C-85EA9D"]}
+  ],
+  "test33_change":"83D873 branch displacement 07 to 04; checksum updated"
+}

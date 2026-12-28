@@ -50,3 +50,7 @@ Evidence: [labels.asm](https://github.com/SarahShinespark/arcana-disassembly/blo
 ## Rendering
 
 The weapon mini-window script uses opcode $10 to insert names from RAM and opcode $08 to set horizontal cursor position ($68 icons, $71/$72 values). A longer name can collide even if storage is safe. The game already has variable-width glyphs; e.g., i/l = 3, m/w = 8, W = 10 width units in the relocated table. Measure the actual available pixels, prefixes, icon positions and clipping for each context; a glyph-width sum is not yet a verified window budget. No globally safe maximum has been established.
+
+## Current research ledger — Test33, 28 December 2026
+
+The [residual review and Trade guard repair](prototypes/release-review/README.md) supersedes the earlier candidate disposition for controlled trials only. The three retired catalogue ranges still contain diagnostic zeros. $85:F038–F08F (88 bytes) is eligible for a separately guarded trial, with no owner or allocation yet. $85:EE9A–F000 (359 bytes) and $85:E356–E9F3 (1,694 bytes) remain held. Production reclaimed/allocated: zero. Preserve $85:F090, $85:F001, spell record 0, special records 78–81 and flags. Test33 fixes an old out-of-range Trade branch at $83:D873 without using any candidate bytes. Consult the [machine-readable ledger](prototypes/release-review/ledger.json) before any trial.
