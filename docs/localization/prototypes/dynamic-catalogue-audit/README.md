@@ -1,6 +1,6 @@
 # Test32b dynamic catalogue read audit
 
-**Status: first real-emulator trace passed for observed paths (3/3 positive controls, zero candidate hits); extended coverage pending.** See [Session 01 results](session-01-results.md).
+**Status: two coverage-limited real-emulator traces show zero candidate hits.** See [Session 01 results](session-01-results.md) (3/3 positive controls) and [Session 02 results](../late-spell-fixture/session-02-results.md) (separate diagnostic ROM, focused late-game spell and equipment dispatch coverage). Static reference disposition and release gates remain open.
 No ROM changes, allocation or free-space release. This follows the [static catalogue audit](../combined-catalogue-audit/README.md). The three candidate ranges remain reserved (2,141 bytes total, zero reclaimed).
 
 ## Démarrage rapide (pour Arnaud)
@@ -80,7 +80,7 @@ texlua test_audit_mesen_mock.lua audit_test32b_mesen.lua
 # or: lua test_audit_mesen_mock.lua audit_test32b_mesen.lua
 ```
 
-Passed both exact hash identities, wrong-hash and incorrect-mapping rejection, 12 callback registrations, inclusive-endpoint and mirror behavior in the simulated dispatcher, no write/return-value mutation, protected/current range separation, bounded details, accumulated totals, controls, and reset/load event logs. This is a mock of the Mesen callback contract using a real Lua runtime, not execution of SNES game code. The workspace has no installed SNES emulator; no live ROM trace or no-hit result is claimed.
+Passed both exact hash identities, wrong-hash and incorrect-mapping rejection, 12 callback registrations, inclusive-endpoint and mirror behavior in the simulated dispatcher, no write/return-value mutation, protected/current range separation, bounded details, accumulated totals, controls, and reset/load event logs. This is a mock of the Mesen callback contract using a real Lua runtime, not execution of SNES game code. The workspace has no installed SNES emulator; the two live traces were supplied by the user and are documented separately.
 
 ### Release gate after logs
 

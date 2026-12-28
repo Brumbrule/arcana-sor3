@@ -44,6 +44,10 @@ Historical instruction/data context was checked against [Sarah's disassembly](ht
 - Several raw values cross instruction boundaries (including branch bytes), are script opcodes followed by a same-bank jump, or combine adjacent words. New code from the Test15b/26 and later patch lineage was distinguished from historical graphics labels. The CSV deliberately retains review categories for these contexts rather than certifying every match as unreachable.
 - Unchanged reference data and a few modified graphics-related data locations remain review candidates. The original source label plus an unchanged byte window is not proof that the value is irrelevant. Indirect/computed addresses, reads via bank-register state and DMA are outside the scope of the raw scan.
 
+## Dynamic observations
+
+[Session 01](../dynamic-catalogue-audit/session-01-results.md) exercised all three new catalogues on exact Test32b without candidate hits. [Session 02](../late-spell-fixture/session-02-results.md) used the separately pinned LateAudit fixture, exercising battle/nonbattle casts, the highest canonical spell ID, and all four targeted gear-to-effect mappings without candidate hits. Each trace stands on its own exact ROM identity; the later trace is a spell-focused positive control, not a second all-catalogue test. No allocation or release has been approved.
+
 ## Release gate
 
 1. Keep all three spans reserved in the free-space ledger. Do not change the protected spell records, terminators, flags or adjacent occupied regions.
