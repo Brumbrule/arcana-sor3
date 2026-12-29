@@ -69,3 +69,6 @@ Intermittent underline clarification: after accepted Trade. [Targeted diagnostic
 [Spell residual review and Test34](prototypes/release-review/spell-residual-review/README.md), 29 December 2026: $87:FD50–FD7F guarded announcement helper (5 padding bytes consumed outside candidate regions); current candidate ledger unchanged, 447 trial-eligible, 1,694 held, zero allocated and zero production-reclaimed. Protected spell fallback records and flags remain reserved. Live validation pending.
 
 [Targeted Test34 live casts](prototypes/release-review/spell-residual-review/session-01-live-casts.md): 17 canonical paths, 9,604 new-spell reads, no candidate accesses, no invalid markers. 447 trial-eligible, 1,694 held, 0 allocated/reclaimed; visual confirmation and residual review pending.
+
+
+[Test35 — directory relocation](prototypes/release-review/spell-residual-review/relocation/README.md): credits stream terminator $89:F2D4 protected; canonical 78-pointer directory starts $89:F2D5, sentinel $89:F371, inclusive pool end $89:F8A2. Test34 live visual pass confirmed. One padding byte consumed outside candidate spans; 447 trial-eligible, 1,694 held, zero allocated and zero production-reclaimed. Test35 live validation pending.

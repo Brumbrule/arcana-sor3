@@ -49,3 +49,6 @@ Create Test34 locally from exact same Test33 variant; don't edit/load a differen
 
 
 **Live result:** [Session 01](session-01-live-casts.md) — 17/17 canonical cast announcements in item-chests Test34, zero old-region hits, zero invalid-ID markers. Targeted valid path passes; visual confirmation and residual review pending. No new allocations.
+
+
+**Subsequent result:** user confirmed no visual or behavioral anomaly in Test34. [Test35 relocation](relocation/README.md) independently repairs the credits terminator at $89:F2D4 (canonical directory now $89:F2D5), and closes 42 residual catalogue contexts. Test34 table address remains historical; the Test35 monitor follows the shifted directory. No candidate allocation; targeted Test35 live check pending.

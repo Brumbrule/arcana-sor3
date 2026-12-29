@@ -1,5 +1,5 @@
 {
-  "scope": "exact Test32b, Test33 and Test34 research line, not production release",
+  "scope": "exact Test32b through Test35 research line, not production release",
   "rom_size_bytes": 2097152,
   "candidate_bytes": 2141,
   "guarded_trial_eligible_bytes": 447,
@@ -41,7 +41,7 @@
         "85E9F4-85EA4B",
         "85EA4C-85EA9D"
       ],
-      "review_basis": "spell-residual-review/README.md: Test34 guarded cast helper, live validation pending"
+      "review_basis": "spell-residual-review/relocation/README.md: Test34 live confirmed, Test35 one-byte directory shift needs targeted live check; 9 catalogue historical-only contexts"
     }
   ],
   "test33_change": "83D873 branch displacement 07 to 04; checksum updated",
@@ -126,7 +126,7 @@
     "helper": "87FD50-87FD7F",
     "padding_consumed_bytes_outside_candidates": 5,
     "invalid_announcement_ids": "82–65535 resolve to canonical empty ID 0",
-    "status": "targeted valid-ID announcement live check passed on item-chests; visual confirmation and residual review pending",
+    "status": "targeted valid-ID announcement live check passed on item-chests; user reported no visual/behavioral anomalies",
     "allocation_disposition": "unchanged",
     "live_session": {
       "reference": "spell-residual-review/session-01-live-casts.md",
@@ -142,7 +142,19 @@
       "cast_canonical": 17,
       "cast_native": 0,
       "cast_invalid": 0,
-      "visual_confirmation": false
+      "visual_confirmation": true
     }
+  },
+  "test35_change": {
+    "reference": "spell-residual-review/relocation/README.md",
+    "old_canonical_start": "89F2D4",
+    "new_canonical_start": "89F2D5",
+    "new_canonical_end_inclusive": "89F8A2",
+    "credits_terminator": "89F2D4",
+    "padding_consumed_bytes_outside_candidates": 1,
+    "remaining_historical_catalogue_contexts": 9,
+    "residual_contexts_newly_classified": 42,
+    "status": "byte-exact credits stream restored; modeled checks passed; live verification pending",
+    "candidate_disposition": "unchanged"
   }
 }

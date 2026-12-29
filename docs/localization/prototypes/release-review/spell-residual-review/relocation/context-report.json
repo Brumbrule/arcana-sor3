@@ -1,0 +1,165 @@
+{
+  "streams": [
+    {
+      "start": 9469953,
+      "end": 9487757,
+      "output_count": 24576,
+      "commands": 2766,
+      "source_pointer": 8618064,
+      "bank_word": 8618132,
+      "kind": "paired_dungeon"
+    },
+    {
+      "start": 9666561,
+      "end": 9689803,
+      "output_count": 32768,
+      "commands": 3657,
+      "source_pointer": 8618068,
+      "bank_word": 8618136,
+      "kind": "paired_dungeon"
+    },
+    {
+      "start": 9538193,
+      "end": 9567144,
+      "output_count": 53760,
+      "commands": 4718,
+      "source_pointer": 8618072,
+      "bank_word": 8618140,
+      "kind": "paired_dungeon"
+    },
+    {
+      "start": 9602417,
+      "end": 9626463,
+      "output_count": 49152,
+      "commands": 5188,
+      "source_pointer": 8618096,
+      "bank_word": 8618164,
+      "kind": "paired_dungeon"
+    },
+    {
+      "start": 9567144,
+      "end": 9568252,
+      "output_count": 1936,
+      "commands": 213,
+      "source_pointer": 8618616,
+      "bank_word": 8618684,
+      "kind": "paired_dungeon"
+    },
+    {
+      "start": 9297878,
+      "end": 9299059,
+      "output_count": 2048,
+      "commands": 236,
+      "kind": "paired_spell_graphics"
+    },
+    {
+      "start": 10156099,
+      "end": 10157809,
+      "output_count": 2048,
+      "commands": 197,
+      "kind": "historical_sprite_framing"
+    },
+    {
+      "start": 9697440,
+      "end": 9697702,
+      "output_count": 1024,
+      "commands": 81,
+      "kind": "historical_map_framing"
+    },
+    {
+      "start": 9039911,
+      "end": 9040597,
+      "output_count": 1024,
+      "commands": 214,
+      "kind": "credits_descriptor_restored"
+    }
+  ],
+  "tile_blocks": [
+    {
+      "pointer": 10272989,
+      "start": 10256895,
+      "end": 10257095,
+      "match": 10257066
+    },
+    {
+      "pointer": 10272991,
+      "start": 10257095,
+      "end": 10257295,
+      "match": 10257266
+    },
+    {
+      "pointer": 10272993,
+      "start": 10257295,
+      "end": 10257495,
+      "match": 10257466
+    },
+    {
+      "pointer": 10272995,
+      "start": 10257495,
+      "end": 10257695,
+      "match": 10257666
+    },
+    {
+      "pointer": 10273093,
+      "start": 10258495,
+      "end": 10258695,
+      "match": 10258666
+    },
+    {
+      "pointer": 10272997,
+      "start": 10258695,
+      "end": 10258895,
+      "match": 10258866
+    },
+    {
+      "pointer": 10272999,
+      "start": 10258895,
+      "end": 10259095,
+      "match": 10259066
+    },
+    {
+      "pointer": 10273001,
+      "start": 10259345,
+      "end": 10259545,
+      "match": 10259516
+    },
+    {
+      "pointer": 10273003,
+      "start": 10259545,
+      "end": 10259745,
+      "match": 10259716
+    },
+    {
+      "pointer": 10273005,
+      "start": 10260345,
+      "end": 10260545,
+      "match": 10260516
+    },
+    {
+      "pointer": 10273007,
+      "start": 10260545,
+      "end": 10260745,
+      "match": 10260716
+    },
+    {
+      "pointer": 10273025,
+      "start": 10262630,
+      "end": 10262830,
+      "match": 10262801
+    },
+    {
+      "pointer": 10273027,
+      "start": 10262830,
+      "end": 10263030,
+      "match": 10263001
+    }
+  ],
+  "packet_header_crossing": {
+    "root": 10393783,
+    "payload_start": 10393787,
+    "payload_end": 10396886,
+    "match": 10393786
+  },
+  "candidate_91FF14": "inside verified paired dungeon stream 91FBA8-91FFFB",
+  "reclaimed": 0
+}
