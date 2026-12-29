@@ -83,7 +83,7 @@ Générer Test33 en ouvrant le HTML local et en sélectionnant la Test32b exacte
 |---|---:|---|
 | $85:F038–F08F | 88 | Eligible for guarded trial allocation only (no owner or write yet) |
 | $85:EE9A–F000 | 359 | Eligible for guarded trial only (follow-up audit; no owner or write); intermittent cursor defect not reproduced on focused retest |
-| $85:E356–E9F3 | 1,694 | Held: remaining data/entry and indirect path review |
+| $85:E356–E9F3 | 1,694 | Eligible for guarded trial only (Test35 targeted validation; residual historical-only contexts; no owner or write) |
 | Total | 2,141 | 0 production-reclaimed, 0 allocated |
 
 For any first actual trial, specify owner, size and addresses, verify exact input and unchanged neighbours, reject overlap, build separate reversible ROM, and run a matched watchpoint/regression pass. If any stale legacy read or unexpected execution occurs, withdraw the trial. A later safe allocator must not treat a zero fill or this provisional classification as an unconditional free-space declaration. The first 88 bytes were not consumed by Test33. No original ROM or private save distributed.
@@ -112,3 +112,8 @@ Trigger narrowed to after accepting an exchange. See [focused read-only trace](t
 
 
 **Test35 targeted runtime session, 30 December 2026:** [Session 01](spell-residual-review/relocation/session-01-live.md): 8,400 frames, 3,158 shifted canonical spell reads, 130 protected spell-flag reads, 5/5 canonical cast paths, no obsolete catalogue hits, mapping errors or invalid cast markers. One of three controls active as expected in the focused spell session. Visual confirmation pending; credits not rendered in this test. 447 trial-eligible bytes, 1,694 held; zero allocation or production reclamation.
+
+
+## Test35 confirmation and guarded trial disposition — 30 December 2026
+
+Tester expressly confirmed no visual or behavioral anomaly in the targeted Test35 session. Together with the preceding static and live evidence, this supports promoting the 1,694 retired spell-name bytes at $85:E356–E9F3 to **guarded trial eligibility only**. All three retired catalogue ranges are now eligible for separately supervised trials (2,141 bytes total: 88 cards + 359 items + 1,694 spells). No bytes are allocated or production-reclaimed. Nine historical label-only spell catalogue contexts remain, so this is not exhaustive proof of all consumers; credits have not been newly observed visually. Before actual reuse, use an exact-hash, independently reversible experimental build, specify ownership and size, protect neighbouring terminators/special records/flags and retain the candidate read/exec audit. Stop and investigate any unexpected access or regression. No ROM modified by this signoff.

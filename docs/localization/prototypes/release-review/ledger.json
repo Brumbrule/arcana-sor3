@@ -2,8 +2,8 @@
   "scope": "exact Test32b through Test35 research line, not production release",
   "rom_size_bytes": 2097152,
   "candidate_bytes": 2141,
-  "guarded_trial_eligible_bytes": 447,
-  "held_for_more_review_bytes": 1694,
+  "guarded_trial_eligible_bytes": 2141,
+  "held_for_more_review_bytes": 0,
   "production_reclaimed_bytes": 0,
   "allocated_bytes": 0,
   "spans": [
@@ -33,7 +33,7 @@
       "first": "85E356",
       "last": "85E9F3",
       "size": 1694,
-      "state": "held",
+      "state": "guarded_trial_eligible",
       "owner": null,
       "allocated": false,
       "preserve": [
@@ -41,7 +41,8 @@
         "85E9F4-85EA4B",
         "85EA4C-85EA9D"
       ],
-      "review_basis": "spell-residual-review/relocation/session-01-live.md: shifted canonical path observed; Test35 visual confirmation and residual-risk signoff pending; 9 catalogue historical-only contexts"
+      "review_basis": "Test34 and Test35 targeted live passes and structural residual review; nine historical-only catalogue contexts remain; guarded trial only, no production release.",
+      "trial_basis": "spell-residual-review/relocation/session-01-live.md"
     }
   ],
   "test33_change": "83D873 branch displacement 07 to 04; checksum updated",
@@ -154,8 +155,8 @@
     "padding_consumed_bytes_outside_candidates": 1,
     "remaining_historical_catalogue_contexts": 9,
     "residual_contexts_newly_classified": 42,
-    "status": "byte-exact credits stream restored; modeled checks passed; shifted canonical spell path observed live; Test35 visual confirmation pending",
-    "candidate_disposition": "unchanged",
+    "status": "byte-exact credits stream restored; modeled checks passed; shifted canonical spell path observed live; user confirms no visual or behavioral anomaly in targeted Test35 session",
+    "candidate_disposition": "1694 old spell catalogue bytes eligible for separately guarded supervised trial only; no allocation or production reclamation",
     "live_session": {
       "reference": "spell-residual-review/relocation/session-01-live.md",
       "variant": "item-chests",
@@ -179,7 +180,14 @@
       "cast_native": 0,
       "cast_invalid": 0,
       "first_control_bus": "89F315",
-      "visual_confirmation": null
+      "visual_confirmation": true,
+      "visual_confirmation_date": "2026-12-30"
+    },
+    "trial_signoff": {
+      "scope": "guarded experimental trial only",
+      "basis": "42 of 51 residual contexts classified with stronger structural evidence; nine historical-only contexts remain, not independent consumer proof; Test34 and Test35 canonical paths live observed and tester reported no visual/behavioral anomaly",
+      "production_release": false,
+      "allocation_performed": false
     }
   }
 }
