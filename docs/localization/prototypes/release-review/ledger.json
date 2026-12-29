@@ -56,15 +56,29 @@
     "loads": 0,
     "active_controls": 1,
     "expected_controls": 3,
-    "visual_transaction_confirmation": "intermittent visual defect reported; transaction confirmation pending",
+    "visual_transaction_confirmation": "three successful consumable exchanges with no visual recurrence in focused session 04",
     "record": "session-03-trade.md",
     "visual_issue": {
-      "status": "open_not_reproduced",
+      "status": "open_not_reproduced_on_focused_retest",
       "symptom": "red selection underline blinked at bottom of screen",
       "trigger": "after accepted exchange; type and precise screen phase unknown",
       "cause": "unestablished",
       "monitor_coverage": "cursor position and drawing state not monitored",
       "diagnostic": "trade-cursor/audit_test33_trade_cursor.lua"
     }
+  },
+  "test33_cursor_followup": {
+    "record": "session-04-trade-cursor.md",
+    "variant": "item-chests",
+    "sha1": "4e5e685a3a69aab92e2136f5adc135912f9d3f09",
+    "attempts": 3,
+    "item_successes": 3,
+    "main_returns": 3,
+    "equipment_successes": 0,
+    "changed_samples": 27,
+    "suppressed": 0,
+    "errors": 0,
+    "visual_recurrence": false,
+    "patch_applied": false
   }
 }

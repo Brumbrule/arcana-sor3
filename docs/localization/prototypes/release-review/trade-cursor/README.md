@@ -25,3 +25,7 @@ Mock passes both hashes, 13 callbacks, aliases, unsuccessful attempt, success an
 ## Focused test (French)
 
 Conserver exactement Test33, désactiver l'ancien script de catalogue et charger seulement ce script. Valider un ou deux échanges de consommables et, si facile, un équipement. Observer l'annonce de succès, la pause puis le retour au menu. Si la ligne clignote en bas, ne rien presser avant une capture et éventuellement une sauvegarde instantanée. Envoyer la console TC_ et préciser ce qui s'affichait. Si le défaut ne réapparaît pas, le signaler et continuer; le test n'a pas besoin d'être répété indéfiniment.
+
+## Live follow-up
+
+[Session 04](../session-04-trade-cursor.md) confirms the monitor works in Mesen on exact Test33 CoffresObjets. Three item exchanges and complete main return traces; prior symptom not reproduced according to tester. No new patch, root cause unknown; retain the normal-state evidence for comparison if it recurs. No need for more repeated exchanges now.

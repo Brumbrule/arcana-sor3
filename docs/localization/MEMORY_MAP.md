@@ -58,3 +58,5 @@ The [residual review and Trade guard repair](prototypes/release-review/README.md
 Test33 focused runtime evidence received 29 December 2026: [Session 03](prototypes/release-review/session-03-trade.md), 7,500 frames, 4,252 item reads, 24 canonical Trade entry markers and zero candidate hits. No live out-of-bounds entry; intermittent red selection underline blinking at bottom reported once, not reproduced; visual validation open and transaction confirmation pending. All candidate dispositions unchanged.
 
 Intermittent underline clarification: after accepted Trade. [Targeted diagnostic](prototypes/release-review/trade-cursor/README.md) observes the transition on unchanged Test33. No allocation change.
+
+[Session 04](prototypes/release-review/session-04-trade-cursor.md): three successful item Trade returns with no visual recurrence and no reported trace errors. Prior intermittent issue remains documented, no fix claimed. All allocation dispositions unchanged.

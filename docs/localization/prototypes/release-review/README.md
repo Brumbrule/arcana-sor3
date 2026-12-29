@@ -80,7 +80,7 @@ Générer Test33 en ouvrant le HTML local et en sélectionnant la Test32b exacte
 | ROM inclusive | Bytes | Status |
 |---|---:|---|
 | $85:F038–F08F | 88 | Eligible for guarded trial allocation only (no owner or write yet) |
-| $85:EE9A–F000 | 359 | Held: remaining data/entry review; focused runtime check received, intermittent cursor defect open |
+| $85:EE9A–F000 | 359 | Held: remaining data/entry review; focused runtime check received, intermittent cursor defect not reproduced on focused retest |
 | $85:E356–E9F3 | 1,694 | Held: remaining data/entry and indirect path review |
 | Total | 2,141 | 0 production-reclaimed, 0 allocated |
 
@@ -89,3 +89,5 @@ For any first actual trial, specify owner, size and addresses, verify exact inpu
 ### Trade cursor follow-up
 
 Trigger narrowed to after accepting an exchange. See [focused read-only trace](trade-cursor/README.md), for existing Test33 without ROM changes. Visual issue remains open.
+
+[Session 04](session-04-trade-cursor.md) completes the focused live follow-up: 3 item exchanges, 3 main-menu returns, zero trace errors and no visual recurrence per tester. This is not a confirmed fix. Continue remaining item/spell data-context work; allocation ledger unchanged.
