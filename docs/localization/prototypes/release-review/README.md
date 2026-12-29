@@ -73,14 +73,14 @@ Générer Test33 en ouvrant le HTML local et en sélectionnant la Test32b exacte
 
 ## Session 03 — focused Test33 runtime evidence (29 December 2026)
 
-[Session 03](session-03-trade.md) records the exact CoffresObjets ROM: 7,500 frames, 4,252 canonical item reads, 24 Trade lookup entries, zero out-of-bounds marker, zero candidate hits or mapping errors. One of three controls active, as intended. No runtime coverage of the abnormal branch; bounded model coverage stands. Visual/transaction confirmation pending. Remaining item data/entry review is still required; no allocation status changes.
+[Session 03](session-03-trade.md) records the exact CoffresObjets ROM: 7,500 frames, 4,252 canonical item reads, 24 Trade lookup entries, zero out-of-bounds marker, zero candidate hits or mapping errors. One of three controls active, as intended. No runtime coverage of the abnormal branch; bounded model coverage stands. Tester subsequently reported an intermittent red selection underline blinking at the bottom; not reproduced. Visual validation remains open (transaction confirmation separately pending). No causal link to the guard is established. Remaining item data/entry review is still required; no allocation status changes.
 
 ## Ledger
 
 | ROM inclusive | Bytes | Status |
 |---|---:|---|
 | $85:F038–F08F | 88 | Eligible for guarded trial allocation only (no owner or write yet) |
-| $85:EE9A–F000 | 359 | Held: remaining data/entry review; focused runtime check received, visual/transaction confirmation pending |
+| $85:EE9A–F000 | 359 | Held: remaining data/entry review; focused runtime check received, intermittent cursor defect open |
 | $85:E356–E9F3 | 1,694 | Held: remaining data/entry and indirect path review |
 | Total | 2,141 | 0 production-reclaimed, 0 allocated |
 

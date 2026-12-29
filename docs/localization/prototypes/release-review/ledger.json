@@ -56,7 +56,14 @@
     "loads": 0,
     "active_controls": 1,
     "expected_controls": 3,
-    "visual_transaction_confirmation": "pending",
-    "record": "session-03-trade.md"
+    "visual_transaction_confirmation": "intermittent visual defect reported; transaction confirmation pending",
+    "record": "session-03-trade.md",
+    "visual_issue": {
+      "status": "open_not_reproduced",
+      "symptom": "red selection underline blinked at bottom of screen",
+      "trigger": "unknown",
+      "cause": "unestablished",
+      "monitor_coverage": "cursor position and drawing state not monitored"
+    }
   }
 }
