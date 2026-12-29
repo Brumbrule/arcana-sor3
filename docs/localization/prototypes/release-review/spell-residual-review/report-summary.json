@@ -1,0 +1,170 @@
+{
+  "catalogue_counts": {
+    "prior_non_pointer_instruction_boundary": 12,
+    "prior_descriptor": 29,
+    "apu_packet_payload": 20,
+    "prior_word_sequence_review": 3,
+    "prior_framed_historical_range": 7,
+    "new_historical_framing": 23,
+    "prior_event_command_review": 1,
+    "prior_direct_call": 3,
+    "new_descriptor_shape": 24,
+    "prior_historical_label_payload_likely": 50,
+    "prior_historical_data_context_open": 1
+  },
+  "exact_base_words": [
+    {
+      "source": 8880489,
+      "status": "known_retained_reader_operand",
+      "reference": null
+    },
+    {
+      "source": 8882382,
+      "status": "known_retained_reader_operand",
+      "reference": null
+    },
+    {
+      "source": 8882391,
+      "status": "known_retained_reader_operand",
+      "reference": null
+    },
+    {
+      "source": 8888830,
+      "status": "known_retained_reader_operand",
+      "reference": null
+    },
+    {
+      "source": 8888839,
+      "status": "known_retained_reader_operand",
+      "reference": null
+    },
+    {
+      "source": 8897286,
+      "status": "known_retained_reader_operand",
+      "reference": null
+    },
+    {
+      "source": 9346044,
+      "status": "event_decompressor",
+      "reference": 9345497
+    },
+    {
+      "source": 9747324,
+      "status": "prior_descriptor",
+      "reference": 9745582
+    },
+    {
+      "source": 9940805,
+      "status": "prior_descriptor",
+      "reference": 9940752
+    },
+    {
+      "source": 9950163,
+      "status": "new_descriptor_shape",
+      "reference": 9949150
+    },
+    {
+      "source": 10149380,
+      "status": "new_descriptor_shape",
+      "reference": 10148677
+    }
+  ],
+  "same_bank_record_words": [
+    {
+      "source": 8750292,
+      "word": 59012,
+      "status": "crossing_event_pointer_words"
+    },
+    {
+      "source": 8756771,
+      "word": 59408,
+      "status": "bounded_event_block"
+    },
+    {
+      "source": 8756916,
+      "word": 59408,
+      "status": "bounded_event_block"
+    },
+    {
+      "source": 8757051,
+      "word": 59408,
+      "status": "bounded_event_block"
+    },
+    {
+      "source": 8769408,
+      "word": 58880,
+      "status": "unaligned_experience_table"
+    },
+    {
+      "source": 8769416,
+      "word": 58880,
+      "status": "unaligned_experience_table"
+    },
+    {
+      "source": 8773642,
+      "word": 58880,
+      "status": "unaligned_weapon_table"
+    },
+    {
+      "source": 8773730,
+      "word": 58880,
+      "status": "unaligned_historical_armor_table"
+    },
+    {
+      "source": 8777757,
+      "word": 58880,
+      "status": "unaligned_numeric_progression"
+    }
+  ],
+  "tail_counts": {
+    "far": {
+      "historical_instruction_or_data_context_unverified": 13,
+      "new_descriptor_shape": 31,
+      "new_historical_framing": 27,
+      "prior_descriptor": 24,
+      "historical_label_only": 34,
+      "prior_framed_historical_range": 1,
+      "apu_packet_payload": 4
+    },
+    "near": {
+      "historical_instruction_or_data_context_unverified": 76,
+      "prior_descriptor": 60,
+      "new_descriptor_shape": 27,
+      "historical_label_only": 27,
+      "live_native_fallback": 2
+    }
+  },
+  "retained_windows": [
+    [
+      8882287,
+      8882413
+    ],
+    [
+      8888806,
+      8888861
+    ],
+    [
+      8880481,
+      8880502
+    ],
+    [
+      8897278,
+      8897310
+    ]
+  ],
+  "descriptor_count": 41,
+  "historical_framing_count": 41,
+  "variants": [
+    {
+      "variant": "normal",
+      "sha256": "7638d28b0ac0481d1ae20592edf8450dba6af9df906014b4e80c4fac496364e3",
+      "test34_sha256": "a9572673679983940958616566497fc582a026b9e9983076bd08fcd0440d9eb0"
+    },
+    {
+      "variant": "item-chests",
+      "sha256": "56826ba80c09e41d39718a3cfa8ba57ed35c2dbb9b2672048b8d5a7e9e139f80",
+      "test34_sha256": "46df4e35784b90c5a830800f97967526146812028aef0ad2a1b897eddc11e391"
+    }
+  ],
+  "same_inventories": true
+}

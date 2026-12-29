@@ -101,3 +101,6 @@ Trigger narrowed to after accepting an exchange. See [focused read-only trace](t
 ### Item residual follow-up — 29 December 2026
 
 [Follow-up audit](item-residual-followup/README.md) supersedes the earlier item disposition. Both Test33 variants passed: all four formerly open item base-word contexts fall inside verified audio transfer packets, and the final open shop-data match is within a directly called compressed stream. A further 29 item catalogue matches and all 258 previously pending raw tail matches received reviewed contexts; 21 far matches remain historical payload-label-only, not consumer proof. **The 359-byte range is now eligible for a separately guarded supervised trial, not production release.** Total trial-eligible 447 bytes; 1,694 spell bytes held; 0 allocated/reclaimed. No ROM modification or trial patch. The earlier intermittent visual defect remains not reproduced, no fix claimed.
+
+
+[Spell residual review and Test34](spell-residual-review/README.md), 29 December 2026: guarded cast-announcement invalid-ID path; 447 bytes trial-eligible, 1,694 held; live validation pending. No candidate bytes allocated or production-reclaimed.

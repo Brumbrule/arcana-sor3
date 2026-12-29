@@ -1,5 +1,5 @@
 {
-  "scope": "exact Test32b and Test33 research line, not production release",
+  "scope": "exact Test32b, Test33 and Test34 research line, not production release",
   "rom_size_bytes": 2097152,
   "candidate_bytes": 2141,
   "guarded_trial_eligible_bytes": 447,
@@ -40,7 +40,8 @@
         "85E340-85E355",
         "85E9F4-85EA4B",
         "85EA4C-85EA9D"
-      ]
+      ],
+      "review_basis": "spell-residual-review/README.md: Test34 guarded cast helper, live validation pending"
     }
   ],
   "test33_change": "83D873 branch displacement 07 to 04; checksum updated",
@@ -120,5 +121,12 @@
     "allocation_change": false,
     "production_reclaimed_bytes": 0,
     "patch_applied": false
+  },
+  "test34_change": {
+    "helper": "87FD50-87FD7F",
+    "padding_consumed_bytes_outside_candidates": 5,
+    "invalid_announcement_ids": "82–65535 resolve to canonical empty ID 0",
+    "status": "modeled and locally built; live emulation pending",
+    "allocation_disposition": "unchanged"
   }
 }
