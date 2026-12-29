@@ -91,3 +91,7 @@ For any first actual trial, specify owner, size and addresses, verify exact inpu
 Trigger narrowed to after accepting an exchange. See [focused read-only trace](trade-cursor/README.md), for existing Test33 without ROM changes. Visual issue remains open.
 
 [Session 04](session-04-trade-cursor.md) completes the focused live follow-up: 3 item exchanges, 3 main-menu returns, zero trace errors and no visual recurrence per tester. This is not a confirmed fix. Continue remaining item/spell data-context work; allocation ledger unchanged.
+
+### Item residual review — 29 December 2026
+
+[Static review and reproducible audit](item-residual-review/README.md): both exact Test33 variants passed. 25 descriptor-bounded compressed streams account for 32 of 134 item-name raw references, including 12 of 13 open historical contexts. Three same-bank words are unaligned numeric-table matches; two item and one spell transfer-shaped patterns lie in compressed graphics. Expanded old-reader raw inventory distinguishes the live spell handler at $87:89C2 from the preceding inspected window; no code-tail space is declared free. Other base words, data contexts and indirect entries remain pending. No new ROM or allocation; the 359-byte range remains held.

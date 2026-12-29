@@ -80,5 +80,29 @@
     "errors": 0,
     "visual_recurrence": false,
     "patch_applied": false
+  },
+  "item_residual_review": {
+    "record": "item-residual-review/README.md",
+    "report": "item-residual-review/report.json",
+    "variants_verified": 2,
+    "descriptor_bounded_streams": 25,
+    "raw_item_catalogue_hits": 134,
+    "bounded_catalogue_hits": 32,
+    "historical_open_contexts_bounded": 12,
+    "historical_open_contexts_total": 13,
+    "numeric_crossings": 3,
+    "compressed_transfer_patterns": {
+      "items": 2,
+      "spells": 1
+    },
+    "expanded_raw_tail": {
+      "far": 65,
+      "near": 205,
+      "pending_far": 59,
+      "pending_near": 199
+    },
+    "live_spell_handler": "8789C2",
+    "refined_end_exclusive": "8789C2",
+    "allocation_change": false
   }
 }

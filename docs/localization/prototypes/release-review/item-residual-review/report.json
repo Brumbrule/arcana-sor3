@@ -1,0 +1,2032 @@
+{
+  "streams": [
+    {
+      "descriptor": "81BCB3",
+      "start": "81C270",
+      "end_exclusive": "81DAFD",
+      "compressed_bytes": 6285,
+      "output_count": 16384,
+      "commands": 1357
+    },
+    {
+      "descriptor": "81BCC3",
+      "start": "81E143",
+      "end_exclusive": "81E3E6",
+      "compressed_bytes": 675,
+      "output_count": 2048,
+      "commands": 38
+    },
+    {
+      "descriptor": "81BE20",
+      "start": "87DBCC",
+      "end_exclusive": "87DE8D",
+      "compressed_bytes": 705,
+      "output_count": 1024,
+      "commands": 195
+    },
+    {
+      "descriptor": "81BEA4",
+      "start": "89D180",
+      "end_exclusive": "89D432",
+      "compressed_bytes": 690,
+      "output_count": 1024,
+      "commands": 210
+    },
+    {
+      "descriptor": "8D8001",
+      "start": "8D833F",
+      "end_exclusive": "8D91A6",
+      "compressed_bytes": 3687,
+      "output_count": 8192,
+      "commands": 813
+    },
+    {
+      "descriptor": "83ED4B",
+      "start": "918001",
+      "end_exclusive": "91862D",
+      "compressed_bytes": 1580,
+      "output_count": 1600,
+      "commands": 62
+    },
+    {
+      "descriptor": "94804A",
+      "start": "9488A8",
+      "end_exclusive": "948D7D",
+      "compressed_bytes": 1237,
+      "output_count": 2048,
+      "commands": 225
+    },
+    {
+      "descriptor": "948188",
+      "start": "94C7B2",
+      "end_exclusive": "94DA7A",
+      "compressed_bytes": 4808,
+      "output_count": 6144,
+      "commands": 432
+    },
+    {
+      "descriptor": "9481F3",
+      "start": "95C560",
+      "end_exclusive": "95CA1A",
+      "compressed_bytes": 1210,
+      "output_count": 2048,
+      "commands": 230
+    },
+    {
+      "descriptor": "9481FB",
+      "start": "95CA1A",
+      "end_exclusive": "95D7B6",
+      "compressed_bytes": 3484,
+      "output_count": 6144,
+      "commands": 604
+    },
+    {
+      "descriptor": "94825F",
+      "start": "95D928",
+      "end_exclusive": "95E0A1",
+      "compressed_bytes": 1913,
+      "output_count": 4096,
+      "commands": 296
+    },
+    {
+      "descriptor": "948268",
+      "start": "95E0A1",
+      "end_exclusive": "95E988",
+      "compressed_bytes": 2279,
+      "output_count": 4096,
+      "commands": 511
+    },
+    {
+      "descriptor": "948382",
+      "start": "96B551",
+      "end_exclusive": "96B8EC",
+      "compressed_bytes": 923,
+      "output_count": 2048,
+      "commands": 138
+    },
+    {
+      "descriptor": "94843A",
+      "start": "96D628",
+      "end_exclusive": "96D883",
+      "compressed_bytes": 603,
+      "output_count": 2048,
+      "commands": 107
+    },
+    {
+      "descriptor": "97924F",
+      "start": "979334",
+      "end_exclusive": "979D42",
+      "compressed_bytes": 2574,
+      "output_count": 8192,
+      "commands": 694
+    },
+    {
+      "descriptor": "979D9F",
+      "start": "979E18",
+      "end_exclusive": "979EA4",
+      "compressed_bytes": 140,
+      "output_count": 1024,
+      "commands": 51
+    },
+    {
+      "descriptor": "979D97",
+      "start": "97AF10",
+      "end_exclusive": "97B6BD",
+      "compressed_bytes": 1965,
+      "output_count": 8192,
+      "commands": 430
+    },
+    {
+      "descriptor": "97BBC4",
+      "start": "97BBF6",
+      "end_exclusive": "97C96E",
+      "compressed_bytes": 3448,
+      "output_count": 6144,
+      "commands": 590
+    },
+    {
+      "descriptor": "97E620",
+      "start": "97E629",
+      "end_exclusive": "97EB4D",
+      "compressed_bytes": 1316,
+      "output_count": 2048,
+      "commands": 68
+    },
+    {
+      "descriptor": "97E618",
+      "start": "97EB4D",
+      "end_exclusive": "97FEC5",
+      "compressed_bytes": 4984,
+      "output_count": 8192,
+      "commands": 823
+    },
+    {
+      "descriptor": "9884E9",
+      "start": "98864F",
+      "end_exclusive": "988A55",
+      "compressed_bytes": 1030,
+      "output_count": 2048,
+      "commands": 115
+    },
+    {
+      "descriptor": "94838A",
+      "start": "99D8EA",
+      "end_exclusive": "99E38F",
+      "compressed_bytes": 2725,
+      "output_count": 4096,
+      "commands": 441
+    },
+    {
+      "descriptor": "94812B",
+      "start": "9AD460",
+      "end_exclusive": "9ADB43",
+      "compressed_bytes": 1763,
+      "output_count": 2048,
+      "commands": 203
+    },
+    {
+      "descriptor": "9483BB",
+      "start": "9AE79F",
+      "end_exclusive": "9AF18A",
+      "compressed_bytes": 2539,
+      "output_count": 4096,
+      "commands": 373
+    },
+    {
+      "descriptor": "94820C",
+      "start": "9B9C58",
+      "end_exclusive": "9BB0EA",
+      "compressed_bytes": 5266,
+      "output_count": 8192,
+      "commands": 868
+    }
+  ],
+  "catalogue_hits": 134,
+  "bounded_catalogue_hits": [
+    {
+      "source": "81CDF9",
+      "stream": "81C270",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "81E39B",
+      "stream": "81E143",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "89D391",
+      "stream": "89D180",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "8D8634",
+      "stream": "8D833F",
+      "prior_state": "modified_data_context_open"
+    },
+    {
+      "source": "9185CC",
+      "stream": "918001",
+      "prior_state": "literal_db_context_open"
+    },
+    {
+      "source": "948932",
+      "stream": "9488A8",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "94D0E1",
+      "stream": "94C7B2",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "95C959",
+      "stream": "95C560",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95CEF8",
+      "stream": "95CA1A",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95D07B",
+      "stream": "95CA1A",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95D6EA",
+      "stream": "95CA1A",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95D9D3",
+      "stream": "95D928",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95DA9A",
+      "stream": "95D928",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95DC3F",
+      "stream": "95D928",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95DC41",
+      "stream": "95D928",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95DDDA",
+      "stream": "95D928",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "95E868",
+      "stream": "95E0A1",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "96B78F",
+      "stream": "96B551",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "96D6A8",
+      "stream": "96D628",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "979976",
+      "stream": "979334",
+      "prior_state": "historical_data_context_open"
+    },
+    {
+      "source": "979E42",
+      "stream": "979E18",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "979E82",
+      "stream": "979E18",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "97B653",
+      "stream": "97AF10",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "97BCC5",
+      "stream": "97BBF6",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "97F504",
+      "stream": "97EB4D",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "988954",
+      "stream": "98864F",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "99DA9B",
+      "stream": "99D8EA",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "99E0A8",
+      "stream": "99D8EA",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "99E32A",
+      "stream": "99D8EA",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "9AD621",
+      "stream": "9AD460",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "9AEB01",
+      "stream": "9AE79F",
+      "prior_state": "historical_label_payload_likely"
+    },
+    {
+      "source": "9BA2AF",
+      "stream": "9B9C58",
+      "prior_state": "historical_label_payload_likely"
+    }
+  ],
+  "transfer_contexts": [
+    {
+      "source": "87DDFC",
+      "stream": "87DBCC"
+    },
+    {
+      "source": "97E884",
+      "stream": "97E629"
+    },
+    {
+      "source": "87DDB4",
+      "stream": "87DBCC"
+    }
+  ],
+  "numeric_crossings": [
+    "85EBB2",
+    "85EBB4",
+    "85EBCA"
+  ],
+  "event_command_context": "83F7D0",
+  "remaining_unresolved_base_words": [
+    "9D84FA",
+    "9DD2EB",
+    "9DDB5B",
+    "9F903E"
+  ],
+  "far_tail_raw": [
+    {
+      "source": "809739",
+      "target": "8789A3",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "80A426",
+      "target": "8789BB",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "80D5E7",
+      "target": "8789A2",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "80DCA2",
+      "target": "87896F",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "80DFBD",
+      "target": "878970",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "82D3F8",
+      "target": "83DD24",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "83BE55",
+      "target": "87BE71",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "848E97",
+      "target": "8789C0",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "85886F",
+      "target": "878993",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "859BAC",
+      "target": "8789C2",
+      "status": "outside_refined_window_live_handler_boundary",
+      "stream": null
+    },
+    {
+      "source": "868EB3",
+      "target": "83DD14",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879FEE",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A016",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1C9",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8B87E8",
+      "target": "87A194",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8BAB25",
+      "target": "87A97C",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8BD2F1",
+      "target": "87A97E",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8BE101",
+      "target": "87A97E",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8D8ADC",
+      "target": "8789A8",
+      "status": "bounded_compressed_payload",
+      "stream": "8D833F"
+    },
+    {
+      "source": "8DAA1B",
+      "target": "83DD23",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8E94F0",
+      "target": "83DB3C",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8EA77D",
+      "target": "83D743",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8EBF64",
+      "target": "83DB42",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8EC375",
+      "target": "83D888",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8EC78E",
+      "target": "83D888",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8FD08E",
+      "target": "83D3EF",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "90EE11",
+      "target": "87A185",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "90FC89",
+      "target": "87A185",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "918E85",
+      "target": "83D745",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "91A5A2",
+      "target": "83DD1B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "91DE4C",
+      "target": "83D741",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "91F25A",
+      "target": "878979",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "91FA84",
+      "target": "83DD1A",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "92BB2A",
+      "target": "83DB41",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "92BF5F",
+      "target": "83DD22",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "93B2BF",
+      "target": "878978",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "93D8DD",
+      "target": "83DD22",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "93D94F",
+      "target": "878954",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "94A397",
+      "target": "878980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "94B07E",
+      "target": "83D881",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "94B704",
+      "target": "878970",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "95918A",
+      "target": "83D882",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "95B6BF",
+      "target": "83D881",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "95DF68",
+      "target": "83D743",
+      "status": "bounded_compressed_payload",
+      "stream": "95D928"
+    },
+    {
+      "source": "95F74E",
+      "target": "83D888",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "96A97E",
+      "target": "87898E",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "96C217",
+      "target": "83D881",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "96CD51",
+      "target": "83D3F0",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "979B3F",
+      "target": "87896C",
+      "status": "bounded_compressed_payload",
+      "stream": "979334"
+    },
+    {
+      "source": "97B0DB",
+      "target": "878980",
+      "status": "bounded_compressed_payload",
+      "stream": "97AF10"
+    },
+    {
+      "source": "97E885",
+      "target": "878948",
+      "status": "bounded_compressed_payload",
+      "stream": "97E629"
+    },
+    {
+      "source": "99991E",
+      "target": "878944",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9A92F9",
+      "target": "83DD16",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9AA3D3",
+      "target": "83DB42",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9ABDE4",
+      "target": "8789AF",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9B97C2",
+      "target": "83DD23",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9BB60C",
+      "target": "87A97F",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9BBE6C",
+      "target": "83D888",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9BC601",
+      "target": "8789BF",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9BC940",
+      "target": "878970",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9CDB9B",
+      "target": "8789B8",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9CDBA5",
+      "target": "8789BE",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9D8985",
+      "target": "83DD20",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9DE8BD",
+      "target": "83DD1E",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "9E8ADE",
+      "target": "83DD24",
+      "status": "pending_context",
+      "stream": null
+    }
+  ],
+  "near_tail_raw": [
+    {
+      "source": "8393B9",
+      "target": "83DD20",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "83BF56",
+      "target": "83DD1A",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "83C028",
+      "target": "83DD1A",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "83C0B4",
+      "target": "83DD1A",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "83DE77",
+      "target": "83DD18",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "83DEEF",
+      "target": "83D739",
+      "status": "separate_bank_text_pointer",
+      "stream": null
+    },
+    {
+      "source": "83DF09",
+      "target": "83DB40",
+      "status": "separate_bank_text_pointer",
+      "stream": null
+    },
+    {
+      "source": "83F69D",
+      "target": "83D3F7",
+      "status": "previously_verified_rejoin",
+      "stream": null
+    },
+    {
+      "source": "83F8BB",
+      "target": "83D74B",
+      "status": "previously_verified_rejoin",
+      "stream": null
+    },
+    {
+      "source": "87800F",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878037",
+      "target": "87A981",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87803E",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878081",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878167",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8781AE",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878214",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878254",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878259",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87825E",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878263",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878268",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87826D",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8782AE",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87831F",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87833B",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878382",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8783E0",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8783F9",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87848E",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878509",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878665",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878678",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8787C1",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8787D4",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8789F7",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878A1F",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878AC6",
+      "target": "87898B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878B45",
+      "target": "87898B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878C1C",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878C42",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878CA1",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878CD5",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878D5D",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878D78",
+      "target": "878979",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878DAB",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878DC7",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878DE2",
+      "target": "878979",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878E0C",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878E27",
+      "target": "878979",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "878E91",
+      "target": "87A16B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879188",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8791B7",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8791BB",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8791BF",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8791C3",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8791E4",
+      "target": "87A968",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879212",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8793D2",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8794A7",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879545",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87955E",
+      "target": "878947",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879563",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879578",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87959B",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8795B9",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "8795FF",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879822",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87991F",
+      "target": "87A166",
+      "status": "separate_bank_text_pointer",
+      "stream": null
+    },
+    {
+      "source": "879AC3",
+      "target": "87BE63",
+      "status": "separate_bank_text_pointer",
+      "stream": null
+    },
+    {
+      "source": "879C28",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879C74",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879C8C",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879CDF",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879E31",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879FC6",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "879FEE",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A016",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A0A5",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A0CF",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A0EB",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A116",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A419",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A47F",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A4B5",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A4F5",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A599",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A5D6",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A634",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A66D",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A78B",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A822",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A8AA",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A8AE",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A8FB",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A8FF",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A959",
+      "target": "87A95C",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87A9F4",
+      "target": "87A97D",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AA06",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AA83",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AABA",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AABE",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AAC2",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AAC6",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AACA",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AADB",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87ABA5",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87ABB5",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87ABC6",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87ABD7",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87ABE8",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AEEB",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AF34",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AF7E",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AF99",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AFD7",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87AFDB",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B030",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B034",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B078",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B07C",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B096",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B09A",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B0AB",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B0DC",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B10F",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B113",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B117",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1B1",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1B5",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1B9",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1BD",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1C1",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1C5",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1C9",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B1F4",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B22F",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B251",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B2EF",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B49C",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B4E6",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B504",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B522",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B56F",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B5C0",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B627",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B71E",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B779",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B77D",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B7C5",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87B7C9",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BAB4",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BABB",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BAF2",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BB30",
+      "target": "87A18D",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BC3D",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BD62",
+      "target": "87896B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BE07",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BE47",
+      "target": "878988",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BE63",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BE87",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BF28",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BF4F",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87BF80",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C2B8",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C304",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C407",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C4C9",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C59D",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C698",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C6E3",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C772",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C7F1",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C81D",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C8AF",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C8B3",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C948",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C970",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C97B",
+      "target": "87A95C",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87C988",
+      "target": "87A980",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87CC36",
+      "target": "87A183",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87CE55",
+      "target": "878984",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87D1AC",
+      "target": "8789A4",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87D909",
+      "target": "878984",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87DB32",
+      "target": "878961",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87DB3E",
+      "target": "87A962",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87DFC1",
+      "target": "87A962",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87E3A6",
+      "target": "878984",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87E73A",
+      "target": "8789AA",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87EE68",
+      "target": "878984",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87F0D5",
+      "target": "87A962",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87F49F",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87F5F1",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87F646",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87F6F5",
+      "target": "87A960",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FACF",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FAD5",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FAEF",
+      "target": "8789A9",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FC2F",
+      "target": "8789A9",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FD68",
+      "target": "8789A9",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FE5A",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FE60",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FE97",
+      "target": "878985",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FEB8",
+      "target": "8789A9",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FF37",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    },
+    {
+      "source": "87FF63",
+      "target": "87A96B",
+      "status": "pending_context",
+      "stream": null
+    }
+  ],
+  "original_window_end": "8789C3",
+  "refined_exclusive_end": "8789C2",
+  "item_candidate_state": "held",
+  "item_candidate_bytes": 359,
+  "allocated_bytes": 0,
+  "verified_variants": [
+    {
+      "variant": "normal",
+      "sha256": "7638d28b0ac0481d1ae20592edf8450dba6af9df906014b4e80c4fac496364e3"
+    },
+    {
+      "variant": "item-chests",
+      "sha256": "56826ba80c09e41d39718a3cfa8ba57ed35c2dbb9b2672048b8d5a7e9e139f80"
+    }
+  ]
+}
