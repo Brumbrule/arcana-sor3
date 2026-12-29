@@ -41,7 +41,7 @@
         "85E9F4-85EA4B",
         "85EA4C-85EA9D"
       ],
-      "review_basis": "spell-residual-review/relocation/README.md: Test34 live confirmed, Test35 one-byte directory shift needs targeted live check; 9 catalogue historical-only contexts"
+      "review_basis": "spell-residual-review/relocation/session-01-live.md: shifted canonical path observed; Test35 visual confirmation and residual-risk signoff pending; 9 catalogue historical-only contexts"
     }
   ],
   "test33_change": "83D873 branch displacement 07 to 04; checksum updated",
@@ -154,7 +154,32 @@
     "padding_consumed_bytes_outside_candidates": 1,
     "remaining_historical_catalogue_contexts": 9,
     "residual_contexts_newly_classified": 42,
-    "status": "byte-exact credits stream restored; modeled checks passed; live verification pending",
-    "candidate_disposition": "unchanged"
+    "status": "byte-exact credits stream restored; modeled checks passed; shifted canonical spell path observed live; Test35 visual confirmation pending",
+    "candidate_disposition": "unchanged",
+    "live_session": {
+      "reference": "spell-residual-review/relocation/session-01-live.md",
+      "variant": "item-chests",
+      "sha1": "be38ef5434e6e0ec68a66f815f4a6dca4c46b360",
+      "log_sha256": "f4c87a0c0b99c20f1e9b7e3d71ed796f80ba2c4434a7cbf71194e30076332e6b",
+      "samples": 29,
+      "frames": 8400,
+      "old_candidate_hits": 0,
+      "mapping_errors": 0,
+      "resets": 0,
+      "loads": 0,
+      "active_controls": 1,
+      "expected_controls": 3,
+      "new_spells_reads": 3158,
+      "protected_spell_flags_reads": 130,
+      "protected_spell_record_0_reads": 0,
+      "protected_spell_records_78_81_reads": 0,
+      "credits_terminator_reads": 0,
+      "cast_entry": 5,
+      "cast_canonical": 5,
+      "cast_native": 0,
+      "cast_invalid": 0,
+      "first_control_bus": "89F315",
+      "visual_confirmation": null
+    }
   }
 }

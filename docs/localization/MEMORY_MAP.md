@@ -72,3 +72,6 @@ Intermittent underline clarification: after accepted Trade. [Targeted diagnostic
 
 
 [Test35 — directory relocation](prototypes/release-review/spell-residual-review/relocation/README.md): credits stream terminator $89:F2D4 protected; canonical 78-pointer directory starts $89:F2D5, sentinel $89:F371, inclusive pool end $89:F8A2. Test34 live visual pass confirmed. One padding byte consumed outside candidate spans; 447 trial-eligible, 1,694 held, zero allocated and zero production-reclaimed. Test35 live validation pending.
+
+
+**Test35 targeted runtime session, 30 December 2026:** [Session 01](prototypes/release-review/spell-residual-review/relocation/session-01-live.md): 8,400 frames, 3,158 shifted canonical spell reads, 130 protected spell-flag reads, 5/5 canonical cast paths, no obsolete catalogue hits, mapping errors or invalid cast markers. One of three controls active as expected in the focused spell session. Visual confirmation pending; credits not rendered in this test. 447 trial-eligible bytes, 1,694 held; zero allocation or production reclamation.

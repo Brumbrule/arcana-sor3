@@ -109,3 +109,6 @@ Trigger narrowed to after accepting an exchange. See [focused read-only trace](t
 
 
 **Update:** Test34 user expressly reported no visual or behavioral anomaly. [Test35 directory relocation and residual review](spell-residual-review/relocation/README.md) repairs a confirmed adjacent credits-stream terminator overlap and verifies 42 previously historical/open contexts, including $91:FF14. One extra padding byte consumed outside candidates. 447 trial-eligible, 1,694 held, zero candidate allocation or production reclamation; Test35 live check pending.
+
+
+**Test35 targeted runtime session, 30 December 2026:** [Session 01](spell-residual-review/relocation/session-01-live.md): 8,400 frames, 3,158 shifted canonical spell reads, 130 protected spell-flag reads, 5/5 canonical cast paths, no obsolete catalogue hits, mapping errors or invalid cast markers. One of three controls active as expected in the focused spell session. Visual confirmation pending; credits not rendered in this test. 447 trial-eligible bytes, 1,694 held; zero allocation or production reclamation.

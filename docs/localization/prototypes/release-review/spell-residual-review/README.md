@@ -52,3 +52,6 @@ Create Test34 locally from exact same Test33 variant; don't edit/load a differen
 
 
 **Subsequent result:** user confirmed no visual or behavioral anomaly in Test34. [Test35 relocation](relocation/README.md) independently repairs the credits terminator at $89:F2D4 (canonical directory now $89:F2D5), and closes 42 residual catalogue contexts. Test34 table address remains historical; the Test35 monitor follows the shifted directory. No candidate allocation; targeted Test35 live check pending.
+
+
+**Test35 targeted runtime session, 30 December 2026:** [Session 01](relocation/session-01-live.md): 8,400 frames, 3,158 shifted canonical spell reads, 130 protected spell-flag reads, 5/5 canonical cast paths, no obsolete catalogue hits, mapping errors or invalid cast markers. One of three controls active as expected in the focused spell session. Visual confirmation pending; credits not rendered in this test. 447 trial-eligible bytes, 1,694 held; zero allocation or production reclamation.
