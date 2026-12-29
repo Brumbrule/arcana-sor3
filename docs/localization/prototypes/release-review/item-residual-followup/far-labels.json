@@ -1,0 +1,356 @@
+[
+  {
+    "source": "809739",
+    "first": "9739",
+    "label": "Tbl_Actor_Arrays",
+    "next": "9741"
+  },
+  {
+    "source": "80A426",
+    "first": "a31c",
+    "label": "PTR24_00A31C",
+    "next": "a45e"
+  },
+  {
+    "source": "80D5E7",
+    "first": "d49d",
+    "label": "SFX_00D49D",
+    "next": "ffb0"
+  },
+  {
+    "source": "80DCA2",
+    "first": "d49d",
+    "label": "SFX_00D49D",
+    "next": "ffb0"
+  },
+  {
+    "source": "80DFBD",
+    "first": "d49d",
+    "label": "SFX_00D49D",
+    "next": "ffb0"
+  },
+  {
+    "source": "82D3F8",
+    "first": "2c91f",
+    "label": "SFX_02C91F",
+    "next": "2da41"
+  },
+  {
+    "source": "83BE55",
+    "first": "3be4a",
+    "label": "DATA8_03BE4A",
+    "next": "3be5e"
+  },
+  {
+    "source": "848E97",
+    "first": "48001",
+    "label": "RLE_Town_Graphics",
+    "next": "4ac14"
+  },
+  {
+    "source": "85886F",
+    "first": "5886e",
+    "label": "DATA8_05886E",
+    "next": "588a4"
+  },
+  {
+    "source": "868EB3",
+    "first": "68001",
+    "label": "Bank_06_Stage_select",
+    "next": "6928e"
+  },
+  {
+    "source": "879FEE",
+    "first": "79fe6",
+    "label": "CODE_079FE6",
+    "next": "79fef"
+  },
+  {
+    "source": "87A016",
+    "first": "7a00e",
+    "label": "CODE_07A00E",
+    "next": "7a017"
+  },
+  {
+    "source": "87B1C9",
+    "first": "7b1c6",
+    "label": "Condition_6",
+    "next": "7b1ca"
+  },
+  {
+    "source": "8B87E8",
+    "first": "b8000",
+    "label": "Bank_0B_Kanji",
+    "next": "c8000"
+  },
+  {
+    "source": "8BAB25",
+    "first": "b8000",
+    "label": "Bank_0B_Kanji",
+    "next": "c8000"
+  },
+  {
+    "source": "8BD2F1",
+    "first": "b8000",
+    "label": "Bank_0B_Kanji",
+    "next": "c8000"
+  },
+  {
+    "source": "8BE101",
+    "first": "b8000",
+    "label": "Bank_0B_Kanji",
+    "next": "c8000"
+  },
+  {
+    "source": "8DAA1B",
+    "first": "d9712",
+    "label": "Palette_Spells_0C",
+    "next": "db410"
+  },
+  {
+    "source": "8E94F0",
+    "first": "e92f9",
+    "label": "Sprite_Skull_Card",
+    "next": "e95a3"
+  },
+  {
+    "source": "8EA77D",
+    "first": "ea4df",
+    "label": "Sprite_Battle_Dao",
+    "next": "ea8cd"
+  },
+  {
+    "source": "8EBF64",
+    "first": "ebea9",
+    "label": "Sprite_Attack_Efrite",
+    "next": "ec292"
+  },
+  {
+    "source": "8EC375",
+    "first": "ec292",
+    "label": "Sprite_Field_BadTeefa",
+    "next": "ec6ab"
+  },
+  {
+    "source": "8EC78E",
+    "first": "ec6ab",
+    "label": "Sprite_Field_GdTeefa",
+    "next": "ecac5"
+  },
+  {
+    "source": "8FD08E",
+    "first": "fd024",
+    "label": "Tbl_Tileset_Event11_SPELL_ANIMATIONS",
+    "next": "fd124"
+  },
+  {
+    "source": "90EE11",
+    "first": "10ea0f",
+    "label": "DATA8_10EA0F",
+    "next": "10f28d"
+  },
+  {
+    "source": "90FC89",
+    "first": "10f28d",
+    "label": "DATA8_10F28D",
+    "next": "10fd26"
+  },
+  {
+    "source": "918E85",
+    "first": "118a91",
+    "label": "Gfx_Forest_of_Doubt",
+    "next": "11fba7"
+  },
+  {
+    "source": "91A5A2",
+    "first": "118a91",
+    "label": "Gfx_Forest_of_Doubt",
+    "next": "11fba7"
+  },
+  {
+    "source": "91DE4C",
+    "first": "118a91",
+    "label": "Gfx_Forest_of_Doubt",
+    "next": "11fba7"
+  },
+  {
+    "source": "91F25A",
+    "first": "118a91",
+    "label": "Gfx_Forest_of_Doubt",
+    "next": "11fba7"
+  },
+  {
+    "source": "91FA84",
+    "first": "118a91",
+    "label": "Gfx_Forest_of_Doubt",
+    "next": "11fba7"
+  },
+  {
+    "source": "92BB2A",
+    "first": "128571",
+    "label": "Bintel_Castle_Gfx",
+    "next": "12e35e"
+  },
+  {
+    "source": "92BF5F",
+    "first": "128571",
+    "label": "Bintel_Castle_Gfx",
+    "next": "12e35e"
+  },
+  {
+    "source": "93B2BF",
+    "first": "138001",
+    "label": "Bank_13_Compressed_Gfx",
+    "next": "13daca"
+  },
+  {
+    "source": "93D8DD",
+    "first": "138001",
+    "label": "Bank_13_Compressed_Gfx",
+    "next": "13daca"
+  },
+  {
+    "source": "93D94F",
+    "first": "138001",
+    "label": "Bank_13_Compressed_Gfx",
+    "next": "13daca"
+  },
+  {
+    "source": "94A397",
+    "first": "149f17",
+    "label": "RLE_Crystal_Room1",
+    "next": "14ac2d"
+  },
+  {
+    "source": "94B07E",
+    "first": "14aea3",
+    "label": "RLE_Crystal_Room3",
+    "next": "14b4ae"
+  },
+  {
+    "source": "94B704",
+    "first": "14b4ae",
+    "label": "RLE_BG_Axs_House",
+    "next": "14c324"
+  },
+  {
+    "source": "95918A",
+    "first": "159046",
+    "label": "RLE_159046",
+    "next": "159be7"
+  },
+  {
+    "source": "95B6BF",
+    "first": "15b4f1",
+    "label": "RLE_Seven_McGuffins",
+    "next": "15b87a"
+  },
+  {
+    "source": "95F74E",
+    "first": "15f66b",
+    "label": "DATA8_15F66B",
+    "next": "168001"
+  },
+  {
+    "source": "96A97E",
+    "first": "16998e",
+    "label": "RLE_Seal_Tower_1",
+    "next": "16ab6c"
+  },
+  {
+    "source": "96C217",
+    "first": "16be83",
+    "label": "RLE_Three_McGuffins",
+    "next": "16c2e1"
+  },
+  {
+    "source": "96CD51",
+    "first": "16cbf1",
+    "label": "RLE_Seal_Lightning_2",
+    "next": "16cffd"
+  },
+  {
+    "source": "99991E",
+    "first": "19961c",
+    "label": "Gfx_Atk_Splash",
+    "next": "199935"
+  },
+  {
+    "source": "9A92F9",
+    "first": "1a85c7",
+    "label": "RLE_Enemy_Zerel",
+    "next": "1a936d"
+  },
+  {
+    "source": "9AA3D3",
+    "first": "1a9b65",
+    "label": "RLE_Enemy_Efrite",
+    "next": "1aab42"
+  },
+  {
+    "source": "9ABDE4",
+    "first": "1ab823",
+    "label": "RLE_Enemy_Skeleton",
+    "next": "1abf21"
+  },
+  {
+    "source": "9B97C2",
+    "first": "1b9005",
+    "label": "RLE_Enemy_Dragon",
+    "next": "1b9c56"
+  },
+  {
+    "source": "9BB60C",
+    "first": "1bb0ec",
+    "label": "RLE_NPC_Ariel",
+    "next": "1bbd87"
+  },
+  {
+    "source": "9BBE6C",
+    "first": "1bbd89",
+    "label": "RLE_NPC_Teefa",
+    "next": "1bcb82"
+  },
+  {
+    "source": "9BC601",
+    "first": "1bbd89",
+    "label": "RLE_NPC_Teefa",
+    "next": "1bcb82"
+  },
+  {
+    "source": "9BC940",
+    "first": "1bbd89",
+    "label": "RLE_NPC_Teefa",
+    "next": "1bcb82"
+  },
+  {
+    "source": "9CDB9B",
+    "first": "1cd56a",
+    "label": "RLE_Enemy_Rimsala2_1",
+    "next": "1cf297"
+  },
+  {
+    "source": "9CDBA5",
+    "first": "1cd56a",
+    "label": "RLE_Enemy_Rimsala2_1",
+    "next": "1cf297"
+  },
+  {
+    "source": "9D8985",
+    "first": "1cf297",
+    "label": "RLE_Enemy_Rimsala2_2",
+    "next": "1e8001"
+  },
+  {
+    "source": "9DE8BD",
+    "first": "1cf297",
+    "label": "RLE_Enemy_Rimsala2_2",
+    "next": "1e8001"
+  },
+  {
+    "source": "9E8ADE",
+    "first": "1e8001",
+    "label": "Bank_1E_Sound_Music",
+    "next": "1e97b0"
+  }
+]

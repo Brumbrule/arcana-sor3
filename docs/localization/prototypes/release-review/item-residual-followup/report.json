@@ -1,0 +1,2447 @@
+{
+  "base_words": [
+    {
+      "source": "9D84FA",
+      "status": "apu_packet_payload",
+      "packet": "9D8001"
+    },
+    {
+      "source": "9DD2EB",
+      "status": "apu_packet_payload",
+      "packet": "9D8001"
+    },
+    {
+      "source": "9DDB5B",
+      "status": "apu_packet_payload",
+      "packet": "9D8001"
+    },
+    {
+      "source": "9F903E",
+      "status": "apu_packet_payload",
+      "packet": "9F8A6F"
+    }
+  ],
+  "additional_catalogue_contexts": [
+    {
+      "source": "82C9C2",
+      "status": "apu_packet_payload",
+      "resource": "82C91F"
+    },
+    {
+      "source": "84A37E",
+      "status": "framed_historical_range_compressed_payload",
+      "resource": "848001"
+    },
+    {
+      "source": "84A735",
+      "status": "framed_historical_range_compressed_payload",
+      "resource": "848001"
+    },
+    {
+      "source": "868DE5",
+      "status": "direct_call_compressed_payload",
+      "resource": "868001"
+    },
+    {
+      "source": "9ABBDB",
+      "status": "framed_historical_range_compressed_payload",
+      "resource": "9AB823"
+    },
+    {
+      "source": "9ABDEA",
+      "status": "framed_historical_range_compressed_payload",
+      "resource": "9AB823"
+    },
+    {
+      "source": "9ABE56",
+      "status": "framed_historical_range_compressed_payload",
+      "resource": "9AB823"
+    },
+    {
+      "source": "9DA16B",
+      "status": "apu_packet_payload",
+      "resource": "9D8001"
+    },
+    {
+      "source": "9DA1D7",
+      "status": "apu_packet_payload",
+      "resource": "9D8001"
+    },
+    {
+      "source": "9DAF2F",
+      "status": "apu_packet_payload",
+      "resource": "9D8001"
+    },
+    {
+      "source": "9DB656",
+      "status": "apu_packet_payload",
+      "resource": "9D8001"
+    },
+    {
+      "source": "9E851B",
+      "status": "apu_packet_payload",
+      "resource": "9E8001"
+    },
+    {
+      "source": "9E9191",
+      "status": "apu_packet_payload",
+      "resource": "9E8001"
+    },
+    {
+      "source": "9EA72F",
+      "status": "apu_packet_payload",
+      "resource": "9EA4D8"
+    },
+    {
+      "source": "9EA918",
+      "status": "apu_packet_payload",
+      "resource": "9EA4D8"
+    },
+    {
+      "source": "9ECDCF",
+      "status": "apu_packet_payload",
+      "resource": "9ECC55"
+    },
+    {
+      "source": "9ECE16",
+      "status": "apu_packet_payload",
+      "resource": "9ECC55"
+    },
+    {
+      "source": "9EF422",
+      "status": "apu_packet_payload",
+      "resource": "9EF3DB"
+    },
+    {
+      "source": "9FA8EE",
+      "status": "apu_packet_payload",
+      "resource": "9FA7F3"
+    },
+    {
+      "source": "9FAAB6",
+      "status": "apu_packet_payload",
+      "resource": "9FA7F3"
+    },
+    {
+      "source": "9FBE5F",
+      "status": "apu_packet_payload",
+      "resource": "9FBA47"
+    },
+    {
+      "source": "9FBE76",
+      "status": "apu_packet_payload",
+      "resource": "9FBA47"
+    },
+    {
+      "source": "9FBF50",
+      "status": "apu_packet_payload",
+      "resource": "9FBA47"
+    },
+    {
+      "source": "9FC5B3",
+      "status": "apu_packet_payload",
+      "resource": "9FC42D"
+    },
+    {
+      "source": "9FC5F3",
+      "status": "apu_packet_payload",
+      "resource": "9FC42D"
+    },
+    {
+      "source": "9FC834",
+      "status": "apu_packet_payload",
+      "resource": "9FC42D"
+    },
+    {
+      "source": "9FD6E1",
+      "status": "apu_packet_payload",
+      "resource": "9FD620"
+    },
+    {
+      "source": "9FD6EF",
+      "status": "apu_packet_payload",
+      "resource": "9FD620"
+    },
+    {
+      "source": "9FEC55",
+      "status": "direct_call_compressed_payload",
+      "resource": "9FD7D9"
+    }
+  ],
+  "window_contexts": [
+    {
+      "kind": "near",
+      "source": "8393B9",
+      "target": "83DD20",
+      "status": "non_control_operand",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "83BF56",
+      "target": "83DD1A",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "83C028",
+      "target": "83DD1A",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "83C0B4",
+      "target": "83DD1A",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "83DE77",
+      "target": "83DD18",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87800F",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878037",
+      "target": "87A981",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87803E",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878081",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878167",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8781AE",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878214",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878254",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878259",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87825E",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878263",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878268",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87826D",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8782AE",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87831F",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87833B",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878382",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8783E0",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8783F9",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87848E",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878509",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878665",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878678",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8787C1",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8787D4",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8789F7",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878A1F",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878AC6",
+      "target": "87898B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878B45",
+      "target": "87898B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878C1C",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878C42",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878CA1",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878CD5",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878D5D",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878D78",
+      "target": "878979",
+      "status": "different_bank_long_call",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878DAB",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878DC7",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878DE2",
+      "target": "878979",
+      "status": "different_bank_long_call",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878E0C",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878E27",
+      "target": "878979",
+      "status": "different_bank_long_call",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "878E91",
+      "target": "87A16B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879188",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8791B7",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8791BB",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8791BF",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8791C3",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8791E4",
+      "target": "87A968",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879212",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8793D2",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8794A7",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879545",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87955E",
+      "target": "878947",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879563",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879578",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87959B",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8795B9",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "8795FF",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879822",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879C28",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879C74",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879C8C",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879CDF",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879E31",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879FC6",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "879FEE",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A016",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A0A5",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A0CF",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A0EB",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A116",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A419",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A47F",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A4B5",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A4F5",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A599",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A5D6",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A634",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A66D",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A78B",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A822",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A8AA",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A8AE",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A8FB",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A8FF",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A959",
+      "target": "87A95C",
+      "status": "previously_known_internal_wrapper_call",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87A9F4",
+      "target": "87A97D",
+      "status": "non_control_operand",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AA06",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AA83",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AABA",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AABE",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AAC2",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AAC6",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AACA",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AADB",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87ABA5",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87ABB5",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87ABC6",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87ABD7",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87ABE8",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AEEB",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AF34",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AF7E",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AF99",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AFD7",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87AFDB",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B030",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B034",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B078",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B07C",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B096",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B09A",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B0AB",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B0DC",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B10F",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B113",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B117",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B1B1",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B1B5",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B1B9",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B1BD",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B1C1",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B1C5",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B1C9",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B1F4",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B22F",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B251",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B2EF",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B49C",
+      "target": "87A960",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B4E6",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B504",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B522",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B56F",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B5C0",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B627",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B71E",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B779",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B77D",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B7C5",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87B7C9",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BAB4",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BABB",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BAF2",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BB30",
+      "target": "87A18D",
+      "status": "non_control_operand",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BC3D",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BD62",
+      "target": "87896B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BE07",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BE47",
+      "target": "878988",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BE63",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BE87",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BF28",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BF4F",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87BF80",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C2B8",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C304",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C407",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C4C9",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C59D",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C698",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C6E3",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C772",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C7F1",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C81D",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C8AF",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C8B3",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C948",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C970",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C97B",
+      "target": "87A95C",
+      "status": "different_long_jump",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87C988",
+      "target": "87A980",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87CC36",
+      "target": "87A183",
+      "status": "descriptor_compressed_payload",
+      "reference": "87C9B5"
+    },
+    {
+      "kind": "near",
+      "source": "87CE55",
+      "target": "878984",
+      "status": "descriptor_compressed_payload",
+      "reference": "87CC57"
+    },
+    {
+      "kind": "near",
+      "source": "87D1AC",
+      "target": "8789A4",
+      "status": "descriptor_compressed_payload",
+      "reference": "87D0F2"
+    },
+    {
+      "kind": "near",
+      "source": "87D909",
+      "target": "878984",
+      "status": "descriptor_compressed_payload",
+      "reference": "87D69A"
+    },
+    {
+      "kind": "near",
+      "source": "87DB32",
+      "target": "878961",
+      "status": "descriptor_compressed_payload",
+      "reference": "87D91F"
+    },
+    {
+      "kind": "near",
+      "source": "87DB3E",
+      "target": "87A962",
+      "status": "descriptor_compressed_payload",
+      "reference": "87D91F"
+    },
+    {
+      "kind": "near",
+      "source": "87DFC1",
+      "target": "87A962",
+      "status": "descriptor_compressed_payload",
+      "reference": "87DE8D"
+    },
+    {
+      "kind": "near",
+      "source": "87E3A6",
+      "target": "878984",
+      "status": "descriptor_compressed_payload",
+      "reference": "87E147"
+    },
+    {
+      "kind": "near",
+      "source": "87E73A",
+      "target": "8789AA",
+      "status": "descriptor_compressed_payload",
+      "reference": "87E68A"
+    },
+    {
+      "kind": "near",
+      "source": "87EE68",
+      "target": "878984",
+      "status": "descriptor_compressed_payload",
+      "reference": "87EC2C"
+    },
+    {
+      "kind": "near",
+      "source": "87F0D5",
+      "target": "87A962",
+      "status": "descriptor_compressed_payload",
+      "reference": "87EE7E"
+    },
+    {
+      "kind": "near",
+      "source": "87F49F",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87F5F1",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87F646",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87F6F5",
+      "target": "87A960",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FACF",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FAD5",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FAEF",
+      "target": "8789A9",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FC2F",
+      "target": "8789A9",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FD68",
+      "target": "8789A9",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FE5A",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FE60",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FE97",
+      "target": "878985",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FEB8",
+      "target": "8789A9",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FF37",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "near",
+      "source": "87FF63",
+      "target": "87A96B",
+      "status": "current_instruction_context",
+      "reference": null
+    },
+    {
+      "kind": "far",
+      "source": "809739",
+      "target": "8789A3",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "far",
+      "source": "80A426",
+      "target": "8789BB",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "far",
+      "source": "80D5E7",
+      "target": "8789A2",
+      "status": "apu_packet_payload",
+      "reference": "80D49D"
+    },
+    {
+      "kind": "far",
+      "source": "80DCA2",
+      "target": "87896F",
+      "status": "apu_packet_payload",
+      "reference": "80D49D"
+    },
+    {
+      "kind": "far",
+      "source": "80DFBD",
+      "target": "878970",
+      "status": "apu_packet_payload",
+      "reference": "80D49D"
+    },
+    {
+      "kind": "far",
+      "source": "82D3F8",
+      "target": "83DD24",
+      "status": "apu_packet_payload",
+      "reference": "82C91F"
+    },
+    {
+      "kind": "far",
+      "source": "83BE55",
+      "target": "87BE71",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "far",
+      "source": "848E97",
+      "target": "8789C0",
+      "status": "framed_historical_range_compressed_payload",
+      "reference": "848001"
+    },
+    {
+      "kind": "far",
+      "source": "85886F",
+      "target": "878993",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "far",
+      "source": "868EB3",
+      "target": "83DD14",
+      "status": "direct_call_compressed_payload",
+      "reference": "868001"
+    },
+    {
+      "kind": "far",
+      "source": "879FEE",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "far",
+      "source": "87A016",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "far",
+      "source": "87B1C9",
+      "target": "87A96B",
+      "status": "adjacent_data_or_instruction_fields",
+      "reference": null
+    },
+    {
+      "kind": "far",
+      "source": "8B87E8",
+      "target": "87A194",
+      "status": "historical_payload_label_only",
+      "reference": "Bank_0B_Kanji"
+    },
+    {
+      "kind": "far",
+      "source": "8BAB25",
+      "target": "87A97C",
+      "status": "historical_payload_label_only",
+      "reference": "Bank_0B_Kanji"
+    },
+    {
+      "kind": "far",
+      "source": "8BD2F1",
+      "target": "87A97E",
+      "status": "historical_payload_label_only",
+      "reference": "Bank_0B_Kanji"
+    },
+    {
+      "kind": "far",
+      "source": "8BE101",
+      "target": "87A97E",
+      "status": "historical_payload_label_only",
+      "reference": "Bank_0B_Kanji"
+    },
+    {
+      "kind": "far",
+      "source": "8DAA1B",
+      "target": "83DD23",
+      "status": "historical_payload_label_only",
+      "reference": "Palette_Spells_0C"
+    },
+    {
+      "kind": "far",
+      "source": "8E94F0",
+      "target": "83DB3C",
+      "status": "historical_payload_label_only",
+      "reference": "Sprite_Skull_Card"
+    },
+    {
+      "kind": "far",
+      "source": "8EA77D",
+      "target": "83D743",
+      "status": "historical_payload_label_only",
+      "reference": "Sprite_Battle_Dao"
+    },
+    {
+      "kind": "far",
+      "source": "8EBF64",
+      "target": "83DB42",
+      "status": "historical_payload_label_only",
+      "reference": "Sprite_Attack_Efrite"
+    },
+    {
+      "kind": "far",
+      "source": "8EC375",
+      "target": "83D888",
+      "status": "historical_payload_label_only",
+      "reference": "Sprite_Field_BadTeefa"
+    },
+    {
+      "kind": "far",
+      "source": "8EC78E",
+      "target": "83D888",
+      "status": "historical_payload_label_only",
+      "reference": "Sprite_Field_GdTeefa"
+    },
+    {
+      "kind": "far",
+      "source": "8FD08E",
+      "target": "83D3EF",
+      "status": "historical_payload_label_only",
+      "reference": "Tbl_Tileset_Event11_SPELL_ANIMATIONS"
+    },
+    {
+      "kind": "far",
+      "source": "90EE11",
+      "target": "87A185",
+      "status": "framed_historical_range_compressed_payload",
+      "reference": "90EA0F"
+    },
+    {
+      "kind": "far",
+      "source": "90FC89",
+      "target": "87A185",
+      "status": "framed_historical_range_compressed_payload",
+      "reference": "90F28D"
+    },
+    {
+      "kind": "far",
+      "source": "918E85",
+      "target": "83D745",
+      "status": "historical_payload_label_only",
+      "reference": "Gfx_Forest_of_Doubt"
+    },
+    {
+      "kind": "far",
+      "source": "91A5A2",
+      "target": "83DD1B",
+      "status": "historical_payload_label_only",
+      "reference": "Gfx_Forest_of_Doubt"
+    },
+    {
+      "kind": "far",
+      "source": "91DE4C",
+      "target": "83D741",
+      "status": "historical_payload_label_only",
+      "reference": "Gfx_Forest_of_Doubt"
+    },
+    {
+      "kind": "far",
+      "source": "91F25A",
+      "target": "878979",
+      "status": "historical_payload_label_only",
+      "reference": "Gfx_Forest_of_Doubt"
+    },
+    {
+      "kind": "far",
+      "source": "91FA84",
+      "target": "83DD1A",
+      "status": "historical_payload_label_only",
+      "reference": "Gfx_Forest_of_Doubt"
+    },
+    {
+      "kind": "far",
+      "source": "92BB2A",
+      "target": "83DB41",
+      "status": "historical_payload_label_only",
+      "reference": "Bintel_Castle_Gfx"
+    },
+    {
+      "kind": "far",
+      "source": "92BF5F",
+      "target": "83DD22",
+      "status": "historical_payload_label_only",
+      "reference": "Bintel_Castle_Gfx"
+    },
+    {
+      "kind": "far",
+      "source": "93B2BF",
+      "target": "878978",
+      "status": "historical_payload_label_only",
+      "reference": "Bank_13_Compressed_Gfx"
+    },
+    {
+      "kind": "far",
+      "source": "93D8DD",
+      "target": "83DD22",
+      "status": "historical_payload_label_only",
+      "reference": "Bank_13_Compressed_Gfx"
+    },
+    {
+      "kind": "far",
+      "source": "93D94F",
+      "target": "878954",
+      "status": "historical_payload_label_only",
+      "reference": "Bank_13_Compressed_Gfx"
+    },
+    {
+      "kind": "far",
+      "source": "94A397",
+      "target": "878980",
+      "status": "descriptor_compressed_payload",
+      "reference": "949F17"
+    },
+    {
+      "kind": "far",
+      "source": "94B07E",
+      "target": "83D881",
+      "status": "descriptor_compressed_payload",
+      "reference": "94AEA3"
+    },
+    {
+      "kind": "far",
+      "source": "94B704",
+      "target": "878970",
+      "status": "descriptor_compressed_payload",
+      "reference": "94B4AE"
+    },
+    {
+      "kind": "far",
+      "source": "95918A",
+      "target": "83D882",
+      "status": "descriptor_compressed_payload",
+      "reference": "959046"
+    },
+    {
+      "kind": "far",
+      "source": "95B6BF",
+      "target": "83D881",
+      "status": "descriptor_compressed_payload",
+      "reference": "95B4F1"
+    },
+    {
+      "kind": "far",
+      "source": "95F74E",
+      "target": "83D888",
+      "status": "descriptor_compressed_payload",
+      "reference": "95F66B"
+    },
+    {
+      "kind": "far",
+      "source": "96A97E",
+      "target": "87898E",
+      "status": "descriptor_compressed_payload",
+      "reference": "96998E"
+    },
+    {
+      "kind": "far",
+      "source": "96C217",
+      "target": "83D881",
+      "status": "descriptor_compressed_payload",
+      "reference": "96BE83"
+    },
+    {
+      "kind": "far",
+      "source": "96CD51",
+      "target": "83D3F0",
+      "status": "descriptor_compressed_payload",
+      "reference": "96CBF1"
+    },
+    {
+      "kind": "far",
+      "source": "99991E",
+      "target": "878944",
+      "status": "framed_historical_range_compressed_payload",
+      "reference": "99961C"
+    },
+    {
+      "kind": "far",
+      "source": "9A92F9",
+      "target": "83DD16",
+      "status": "descriptor_compressed_payload",
+      "reference": "9A85C7"
+    },
+    {
+      "kind": "far",
+      "source": "9AA3D3",
+      "target": "83DB42",
+      "status": "framed_historical_range_compressed_payload",
+      "reference": "9A9B65"
+    },
+    {
+      "kind": "far",
+      "source": "9ABDE4",
+      "target": "8789AF",
+      "status": "framed_historical_range_compressed_payload",
+      "reference": "9AB823"
+    },
+    {
+      "kind": "far",
+      "source": "9B97C2",
+      "target": "83DD23",
+      "status": "framed_historical_range_compressed_payload",
+      "reference": "9B9005"
+    },
+    {
+      "kind": "far",
+      "source": "9BB60C",
+      "target": "87A97F",
+      "status": "descriptor_compressed_payload",
+      "reference": "9BB0EC"
+    },
+    {
+      "kind": "far",
+      "source": "9BBE6C",
+      "target": "83D888",
+      "status": "descriptor_compressed_payload",
+      "reference": "9BBD89"
+    },
+    {
+      "kind": "far",
+      "source": "9BC601",
+      "target": "8789BF",
+      "status": "descriptor_compressed_payload",
+      "reference": "9BBD89"
+    },
+    {
+      "kind": "far",
+      "source": "9BC940",
+      "target": "878970",
+      "status": "descriptor_compressed_payload",
+      "reference": "9BBD89"
+    },
+    {
+      "kind": "far",
+      "source": "9CDB9B",
+      "target": "8789B8",
+      "status": "descriptor_compressed_payload",
+      "reference": "9CD56A"
+    },
+    {
+      "kind": "far",
+      "source": "9CDBA5",
+      "target": "8789BE",
+      "status": "descriptor_compressed_payload",
+      "reference": "9CD56A"
+    },
+    {
+      "kind": "far",
+      "source": "9D8985",
+      "target": "83DD20",
+      "status": "apu_packet_payload",
+      "reference": "9D8001"
+    },
+    {
+      "kind": "far",
+      "source": "9DE8BD",
+      "target": "83DD1E",
+      "status": "apu_packet_payload",
+      "reference": "9D8001"
+    },
+    {
+      "kind": "far",
+      "source": "9E8ADE",
+      "target": "83DD24",
+      "status": "apu_packet_payload",
+      "reference": "9E8001"
+    }
+  ],
+  "graphics": [
+    {
+      "start": "87C9B5",
+      "end": "87CC57",
+      "kind": "descriptor",
+      "reference": [
+        "81BE6B"
+      ],
+      "input_bytes": 674,
+      "output_count": 1024,
+      "commands": 196
+    },
+    {
+      "start": "87CC57",
+      "end": "87CE6B",
+      "kind": "descriptor",
+      "reference": [
+        "81BE73"
+      ],
+      "input_bytes": 532,
+      "output_count": 1024,
+      "commands": 164
+    },
+    {
+      "start": "87D0F2",
+      "end": "87D3D6",
+      "kind": "descriptor",
+      "reference": [
+        "81BE83"
+      ],
+      "input_bytes": 740,
+      "output_count": 1024,
+      "commands": 203
+    },
+    {
+      "start": "87D69A",
+      "end": "87D91F",
+      "kind": "descriptor",
+      "reference": [
+        "81BE10"
+      ],
+      "input_bytes": 645,
+      "output_count": 1024,
+      "commands": 181
+    },
+    {
+      "start": "87D91F",
+      "end": "87DBCC",
+      "kind": "descriptor",
+      "reference": [
+        "81BE18"
+      ],
+      "input_bytes": 685,
+      "output_count": 1024,
+      "commands": 210
+    },
+    {
+      "start": "87DE8D",
+      "end": "87E147",
+      "kind": "descriptor",
+      "reference": [
+        "81BE29"
+      ],
+      "input_bytes": 698,
+      "output_count": 1024,
+      "commands": 201
+    },
+    {
+      "start": "87E147",
+      "end": "87E3BC",
+      "kind": "descriptor",
+      "reference": [
+        "81BE31"
+      ],
+      "input_bytes": 629,
+      "output_count": 1024,
+      "commands": 176
+    },
+    {
+      "start": "87E68A",
+      "end": "87E95C",
+      "kind": "descriptor",
+      "reference": [
+        "81BE41"
+      ],
+      "input_bytes": 722,
+      "output_count": 1024,
+      "commands": 212
+    },
+    {
+      "start": "87EC2C",
+      "end": "87EE7E",
+      "kind": "descriptor",
+      "reference": [
+        "81BE52"
+      ],
+      "input_bytes": 594,
+      "output_count": 1024,
+      "commands": 167
+    },
+    {
+      "start": "87EE7E",
+      "end": "87F171",
+      "kind": "descriptor",
+      "reference": [
+        "81BE5A"
+      ],
+      "input_bytes": 755,
+      "output_count": 1024,
+      "commands": 220
+    },
+    {
+      "start": "949F17",
+      "end": "94AC2D",
+      "kind": "descriptor",
+      "reference": [
+        "948012"
+      ],
+      "input_bytes": 3350,
+      "output_count": 4096,
+      "commands": 319
+    },
+    {
+      "start": "94AEA3",
+      "end": "94B4AE",
+      "kind": "descriptor",
+      "reference": [
+        "948022"
+      ],
+      "input_bytes": 1547,
+      "output_count": 2048,
+      "commands": 270
+    },
+    {
+      "start": "94B4AE",
+      "end": "94C324",
+      "kind": "descriptor",
+      "reference": [
+        "948077",
+        "94815E"
+      ],
+      "input_bytes": 3702,
+      "output_count": 6144,
+      "commands": 504
+    },
+    {
+      "start": "959046",
+      "end": "959BE7",
+      "kind": "descriptor",
+      "reference": [
+        "9480D9"
+      ],
+      "input_bytes": 2977,
+      "output_count": 4096,
+      "commands": 416
+    },
+    {
+      "start": "95B4F1",
+      "end": "95B87B",
+      "kind": "descriptor",
+      "reference": [
+        "948134"
+      ],
+      "input_bytes": 906,
+      "output_count": 2048,
+      "commands": 223
+    },
+    {
+      "start": "95F66B",
+      "end": "95FC2E",
+      "kind": "descriptor",
+      "reference": [
+        "94834F"
+      ],
+      "input_bytes": 1475,
+      "output_count": 2048,
+      "commands": 198
+    },
+    {
+      "start": "96998E",
+      "end": "96AB6C",
+      "kind": "descriptor",
+      "reference": [
+        "948306",
+        "948422"
+      ],
+      "input_bytes": 4574,
+      "output_count": 6144,
+      "commands": 693
+    },
+    {
+      "start": "96BE83",
+      "end": "96C2E2",
+      "kind": "descriptor",
+      "reference": [
+        "9483F7"
+      ],
+      "input_bytes": 1119,
+      "output_count": 2048,
+      "commands": 219
+    },
+    {
+      "start": "96CBF1",
+      "end": "96CFFD",
+      "kind": "descriptor",
+      "reference": [
+        "948411"
+      ],
+      "input_bytes": 1036,
+      "output_count": 2048,
+      "commands": 190
+    },
+    {
+      "start": "9A85C7",
+      "end": "9A936D",
+      "kind": "descriptor",
+      "reference": [
+        "948155"
+      ],
+      "input_bytes": 3494,
+      "output_count": 6144,
+      "commands": 691
+    },
+    {
+      "start": "9BB0EC",
+      "end": "9BBD87",
+      "kind": "descriptor",
+      "reference": [
+        "948001",
+        "94805C",
+        "948113",
+        "948198",
+        "948278"
+      ],
+      "input_bytes": 3227,
+      "output_count": 6144,
+      "commands": 524
+    },
+    {
+      "start": "9BBD89",
+      "end": "9BCB82",
+      "kind": "descriptor",
+      "reference": [
+        "948009",
+        "948053",
+        "9482BB",
+        "948347"
+      ],
+      "input_bytes": 3577,
+      "output_count": 6144,
+      "commands": 510
+    },
+    {
+      "start": "9CD56A",
+      "end": "9CF297",
+      "kind": "descriptor",
+      "reference": [
+        "9483E6"
+      ],
+      "input_bytes": 7469,
+      "output_count": 12288,
+      "commands": 1086
+    },
+    {
+      "start": "868001",
+      "end": "86928E",
+      "kind": "direct_call",
+      "reference": "83D0FB",
+      "input_bytes": 4749,
+      "output_count": 8192,
+      "commands": 872
+    },
+    {
+      "start": "9FD7D9",
+      "end": "9FFB30",
+      "kind": "direct_call",
+      "reference": "83D108",
+      "input_bytes": 9047,
+      "output_count": 11424,
+      "commands": 1297
+    },
+    {
+      "start": "848001",
+      "end": "84AC14",
+      "kind": "framed_historical_range",
+      "reference": null,
+      "input_bytes": 11283,
+      "output_count": 16384,
+      "commands": 1821
+    },
+    {
+      "start": "90EA0F",
+      "end": "90F28D",
+      "kind": "framed_historical_range",
+      "reference": null,
+      "input_bytes": 2174,
+      "output_count": 5848,
+      "commands": 202
+    },
+    {
+      "start": "90F28D",
+      "end": "90FD26",
+      "kind": "framed_historical_range",
+      "reference": null,
+      "input_bytes": 2713,
+      "output_count": 7684,
+      "commands": 275
+    },
+    {
+      "start": "99961C",
+      "end": "999935",
+      "kind": "framed_historical_range",
+      "reference": null,
+      "input_bytes": 793,
+      "output_count": 2048,
+      "commands": 144
+    },
+    {
+      "start": "9A9B65",
+      "end": "9AAB42",
+      "kind": "framed_historical_range",
+      "reference": null,
+      "input_bytes": 4061,
+      "output_count": 6144,
+      "commands": 656
+    },
+    {
+      "start": "9AB823",
+      "end": "9ABF21",
+      "kind": "framed_historical_range",
+      "reference": null,
+      "input_bytes": 1790,
+      "output_count": 2048,
+      "commands": 145
+    },
+    {
+      "start": "9B9005",
+      "end": "9B9C56",
+      "kind": "framed_historical_range",
+      "reference": null,
+      "input_bytes": 3153,
+      "output_count": 4096,
+      "commands": 327
+    }
+  ],
+  "audio_frame_count": 50,
+  "audio_source_count": 45,
+  "audio_matched_packet_metadata": [
+    {
+      "source": "9D8001",
+      "reference": "80D182",
+      "start": "9D8005",
+      "end": "9DFFFD",
+      "terminator": "9DFFFD"
+    },
+    {
+      "source": "9E8001",
+      "reference": "80D18B",
+      "start": "9E8005",
+      "end": "9E970D",
+      "terminator": "9E98B5"
+    },
+    {
+      "source": "82C91F",
+      "reference": "80D157",
+      "start": "82C94F",
+      "end": "82DA3F",
+      "terminator": "82DA3F"
+    },
+    {
+      "source": "80D49D",
+      "reference": "80D310",
+      "start": "80D4A1",
+      "end": "80E018",
+      "terminator": "80E018"
+    },
+    {
+      "source": "9EA4D8",
+      "reference": "80D20B",
+      "start": "9EA4DC",
+      "end": "9EBADA",
+      "terminator": "9EBADA"
+    },
+    {
+      "source": "9ECC55",
+      "reference": "80D21F",
+      "start": "9ECC59",
+      "end": "9ED0A7",
+      "terminator": "9ED0A7"
+    },
+    {
+      "source": "9EF3DB",
+      "reference": "80D253",
+      "start": "9EF3DF",
+      "end": "9EF5B1",
+      "terminator": "9EF5B1"
+    },
+    {
+      "source": "9F8A6F",
+      "reference": "80D26B",
+      "start": "9F8A73",
+      "end": "9F9232",
+      "terminator": "9F9232"
+    },
+    {
+      "source": "9FA7F3",
+      "reference": "80D27B",
+      "start": "9FA7F7",
+      "end": "9FB0E4",
+      "terminator": "9FB0E4"
+    },
+    {
+      "source": "9FBA47",
+      "reference": "80D283",
+      "start": "9FBA4B",
+      "end": "9FC42B",
+      "terminator": "9FC42B"
+    },
+    {
+      "source": "9FC42D",
+      "reference": "80D287",
+      "start": "9FC431",
+      "end": "9FC8CE",
+      "terminator": "9FC8CE"
+    },
+    {
+      "source": "9FD620",
+      "reference": "80D2A7",
+      "start": "9FD624",
+      "end": "9FD7D7",
+      "terminator": "9FD7D7"
+    }
+  ],
+  "near_counts": {
+    "non_control_operand": 3,
+    "adjacent_data_or_instruction_fields": 164,
+    "different_bank_long_call": 3,
+    "previously_known_internal_wrapper_call": 1,
+    "current_instruction_context": 16,
+    "different_long_jump": 1,
+    "descriptor_compressed_payload": 11
+  },
+  "far_counts": {
+    "adjacent_data_or_instruction_fields": 7,
+    "apu_packet_payload": 7,
+    "framed_historical_range_compressed_payload": 7,
+    "direct_call_compressed_payload": 1,
+    "historical_payload_label_only": 21,
+    "descriptor_compressed_payload": 16
+  },
+  "verified_variants": [
+    {
+      "variant": "normal",
+      "sha256": "7638d28b0ac0481d1ae20592edf8450dba6af9df906014b4e80c4fac496364e3"
+    },
+    {
+      "variant": "item-chests",
+      "sha256": "56826ba80c09e41d39718a3cfa8ba57ed35c2dbb9b2672048b8d5a7e9e139f80"
+    }
+  ],
+  "decision": {
+    "trial_eligible_item_bytes": 359,
+    "trial_eligible_total": 447,
+    "held_spell_bytes": 1694,
+    "allocated_bytes": 0,
+    "production_reclaimed_bytes": 0,
+    "not_unrestricted_free_space": true
+  }
+}

@@ -1,6 +1,8 @@
 # Test33 — residual reference review and one-byte Trade guard repair
 
-**Decision:** first 88-byte card range is eligible only for a guarded trial allocation; the 359-byte item and 1,694-byte spell ranges remain held. No candidate bytes changed or allocated. Zero bytes released for a production build. The current patch repairs a real alternate entrance into the old item lookup; it is not a new text design. Both Test32b live audit sessions are documented separately. The user expressly reported no visual defect in Session 02 (28 Dec 2026).
+**Current disposition (29 December 2026):** 447 bytes (88 cards + 359 items) eligible for separately guarded supervised trials only; 1,694 spell bytes held. See [item residual follow-up](item-residual-followup/README.md). The initial decision below was 88 bytes eligible and both other regions held.
+
+**Initial decision:** first 88-byte card range is eligible only for a guarded trial allocation; the 359-byte item and 1,694-byte spell ranges remain held. No candidate bytes changed or allocated. Zero bytes released for a production build. The current patch repairs a real alternate entrance into the old item lookup; it is not a new text design. Both Test32b live audit sessions are documented separately. The user expressly reported no visual defect in Session 02 (28 Dec 2026).
 
 ## Method and results
 
@@ -80,7 +82,7 @@ Générer Test33 en ouvrant le HTML local et en sélectionnant la Test32b exacte
 | ROM inclusive | Bytes | Status |
 |---|---:|---|
 | $85:F038–F08F | 88 | Eligible for guarded trial allocation only (no owner or write yet) |
-| $85:EE9A–F000 | 359 | Held: remaining data/entry review; focused runtime check received, intermittent cursor defect not reproduced on focused retest |
+| $85:EE9A–F000 | 359 | Eligible for guarded trial only (follow-up audit; no owner or write); intermittent cursor defect not reproduced on focused retest |
 | $85:E356–E9F3 | 1,694 | Held: remaining data/entry and indirect path review |
 | Total | 2,141 | 0 production-reclaimed, 0 allocated |
 
@@ -95,3 +97,7 @@ Trigger narrowed to after accepting an exchange. See [focused read-only trace](t
 ### Item residual review — 29 December 2026
 
 [Static review and reproducible audit](item-residual-review/README.md): both exact Test33 variants passed. 25 descriptor-bounded compressed streams account for 32 of 134 item-name raw references, including 12 of 13 open historical contexts. Three same-bank words are unaligned numeric-table matches; two item and one spell transfer-shaped patterns lie in compressed graphics. Expanded old-reader raw inventory distinguishes the live spell handler at $87:89C2 from the preceding inspected window; no code-tail space is declared free. Other base words, data contexts and indirect entries remain pending. No new ROM or allocation; the 359-byte range remains held.
+
+### Item residual follow-up — 29 December 2026
+
+[Follow-up audit](item-residual-followup/README.md) supersedes the earlier item disposition. Both Test33 variants passed: all four formerly open item base-word contexts fall inside verified audio transfer packets, and the final open shop-data match is within a directly called compressed stream. A further 29 item catalogue matches and all 258 previously pending raw tail matches received reviewed contexts; 21 far matches remain historical payload-label-only, not consumer proof. **The 359-byte range is now eligible for a separately guarded supervised trial, not production release.** Total trial-eligible 447 bytes; 1,694 spell bytes held; 0 allocated/reclaimed. No ROM modification or trial patch. The earlier intermittent visual defect remains not reproduced, no fix claimed.

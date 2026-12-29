@@ -2,8 +2,8 @@
   "scope": "exact Test32b and Test33 research line, not production release",
   "rom_size_bytes": 2097152,
   "candidate_bytes": 2141,
-  "guarded_trial_eligible_bytes": 88,
-  "held_for_more_review_bytes": 2053,
+  "guarded_trial_eligible_bytes": 447,
+  "held_for_more_review_bytes": 1694,
   "production_reclaimed_bytes": 0,
   "allocated_bytes": 0,
   "spans": [
@@ -22,10 +22,11 @@
       "first": "85EE9A",
       "last": "85F000",
       "size": 359,
-      "state": "held",
+      "state": "guarded_trial_eligible",
       "owner": null,
       "allocated": false,
-      "terminator": "85F001"
+      "terminator": "85F001",
+      "trial_basis": "item-residual-followup/README.md"
     },
     {
       "name": "old_spells",
@@ -104,5 +105,20 @@
     "live_spell_handler": "8789C2",
     "refined_end_exclusive": "8789C2",
     "allocation_change": false
+  },
+  "item_residual_followup": {
+    "record": "item-residual-followup/README.md",
+    "report": "item-residual-followup/report.json",
+    "variants_verified": 2,
+    "exact_base_words_closed": 4,
+    "additional_bounded_catalogue_matches": 29,
+    "additional_graphics_streams": 32,
+    "reviewed_pending_near_words": 199,
+    "reviewed_pending_far_values": 59,
+    "far_historical_label_only": 21,
+    "item_trial_eligible_bytes": 359,
+    "allocation_change": false,
+    "production_reclaimed_bytes": 0,
+    "patch_applied": false
   }
 }

@@ -62,3 +62,5 @@ Intermittent underline clarification: after accepted Trade. [Targeted diagnostic
 [Session 04](prototypes/release-review/session-04-trade-cursor.md): three successful item Trade returns with no visual recurrence and no reported trace errors. Prior intermittent issue remains documented, no fix claimed. All allocation dispositions unchanged.
 
 [Item residual review](prototypes/release-review/item-residual-review/README.md), 29 December 2026: 25 descriptor-bounded compressed streams and 32 classified item catalogue matches; 3 numeric-table crossings and a live spell handler boundary at $87:89C2 confirmed. The 359-byte old item region remains held, not allocated; no new ROM patch.
+
+[Item residual follow-up](prototypes/release-review/item-residual-followup/README.md), 29 December 2026: all four previously open exact item base-word contexts and the last open shop graphics context now have actual bounded consumers; 21 far tail matches remain historical label-only. Current ledger supersedes the earlier item hold: 447 bytes trial-eligible (88 cards + 359 items), 1,694 spell bytes held, 0 allocated and 0 production-reclaimed. No ROM change. No tail code declared free.

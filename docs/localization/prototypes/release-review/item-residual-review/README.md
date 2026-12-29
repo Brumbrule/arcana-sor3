@@ -87,3 +87,5 @@ by the player is required for this static stage.
 Ledger unchanged: 88 bytes eligible for guarded trial, 359 items + 1,694
 spells held, 2,141 total candidates, 0 allocated, 0 production-reclaimed.
 Do not overwrite any of these areas as part of this audit.
+
+**Subsequent disposition:** [follow-up audit](../item-residual-followup/README.md) resolves the four exact item base words and the shop context, and promotes 359 bytes to the guarded trial tier; no production allocation. This page preserves the initial findings.

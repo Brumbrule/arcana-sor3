@@ -1,0 +1,268 @@
+[
+  {
+    "start": 8898997,
+    "length": 674,
+    "output": 1024,
+    "descriptor": [
+      8502891
+    ],
+    "hits": [
+      8899638
+    ]
+  },
+  {
+    "start": 8899671,
+    "length": 532,
+    "output": 1024,
+    "descriptor": [
+      8502899
+    ],
+    "hits": [
+      8900181
+    ]
+  },
+  {
+    "start": 8900850,
+    "length": 740,
+    "output": 1024,
+    "descriptor": [
+      8502915
+    ],
+    "hits": [
+      8901036
+    ]
+  },
+  {
+    "start": 8902298,
+    "length": 645,
+    "output": 1024,
+    "descriptor": [
+      8502800
+    ],
+    "hits": [
+      8902921
+    ]
+  },
+  {
+    "start": 8902943,
+    "length": 685,
+    "output": 1024,
+    "descriptor": [
+      8502808
+    ],
+    "hits": [
+      8903474,
+      8903486
+    ]
+  },
+  {
+    "start": 8904333,
+    "length": 698,
+    "output": 1024,
+    "descriptor": [
+      8502825
+    ],
+    "hits": [
+      8904641
+    ]
+  },
+  {
+    "start": 8905031,
+    "length": 629,
+    "output": 1024,
+    "descriptor": [
+      8502833
+    ],
+    "hits": [
+      8905638
+    ]
+  },
+  {
+    "start": 8906378,
+    "length": 722,
+    "output": 1024,
+    "descriptor": [
+      8502849
+    ],
+    "hits": [
+      8906554
+    ]
+  },
+  {
+    "start": 8907820,
+    "length": 594,
+    "output": 1024,
+    "descriptor": [
+      8502866
+    ],
+    "hits": [
+      8908392
+    ]
+  },
+  {
+    "start": 8908414,
+    "length": 755,
+    "output": 1024,
+    "descriptor": [
+      8502874
+    ],
+    "hits": [
+      8909013
+    ]
+  },
+  {
+    "start": 9740055,
+    "length": 3350,
+    "output": 4096,
+    "descriptor": [
+      9732114
+    ],
+    "hits": [
+      9741207
+    ]
+  },
+  {
+    "start": 9744035,
+    "length": 1547,
+    "output": 2048,
+    "descriptor": [
+      9732130
+    ],
+    "hits": [
+      9744510
+    ]
+  },
+  {
+    "start": 9745582,
+    "length": 3702,
+    "output": 6144,
+    "descriptor": [
+      9732215,
+      9732446
+    ],
+    "hits": [
+      9746180
+    ]
+  },
+  {
+    "start": 9801798,
+    "length": 2977,
+    "output": 4096,
+    "descriptor": [
+      9732313
+    ],
+    "hits": [
+      9802122
+    ]
+  },
+  {
+    "start": 9811185,
+    "length": 906,
+    "output": 2048,
+    "descriptor": [
+      9732404
+    ],
+    "hits": [
+      9811647
+    ]
+  },
+  {
+    "start": 9827947,
+    "length": 1475,
+    "output": 2048,
+    "descriptor": [
+      9732943
+    ],
+    "hits": [
+      9828174
+    ]
+  },
+  {
+    "start": 9869710,
+    "length": 4574,
+    "output": 6144,
+    "descriptor": [
+      9732870,
+      9733154
+    ],
+    "hits": [
+      9873790
+    ]
+  },
+  {
+    "start": 9879171,
+    "length": 1119,
+    "output": 2048,
+    "descriptor": [
+      9733111
+    ],
+    "hits": [
+      9880087
+    ]
+  },
+  {
+    "start": 9882609,
+    "length": 1036,
+    "output": 2048,
+    "descriptor": [
+      9733137
+    ],
+    "hits": [
+      9882961
+    ]
+  },
+  {
+    "start": 10126791,
+    "length": 3494,
+    "output": 6144,
+    "descriptor": [
+      9732437
+    ],
+    "hits": [
+      10130169
+    ]
+  },
+  {
+    "start": 10203372,
+    "length": 3227,
+    "output": 6144,
+    "descriptor": [
+      9732097,
+      9732188,
+      9732371,
+      9732504,
+      9732728
+    ],
+    "hits": [
+      10204684
+    ]
+  },
+  {
+    "start": 10206601,
+    "length": 3577,
+    "output": 6144,
+    "descriptor": [
+      9732105,
+      9732179,
+      9732795,
+      9732935
+    ],
+    "hits": [
+      10206828,
+      10208769,
+      10209600
+    ]
+  },
+  {
+    "start": 10278250,
+    "length": 7469,
+    "output": 12288,
+    "descriptor": [
+      9733094
+    ],
+    "hits": [
+      10279835,
+      10279845
+    ]
+  }
+]

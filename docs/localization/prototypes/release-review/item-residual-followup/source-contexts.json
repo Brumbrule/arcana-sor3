@@ -1,0 +1,4176 @@
+[
+  {
+    "kind": "far",
+    "source": "809739",
+    "target": "8789A3",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8427321,
+        "b": "dw",
+        "line": 3263,
+        "operand": "0009A3",
+        "len": 2
+      },
+      {
+        "a": 8427323,
+        "b": "dw",
+        "line": 3264,
+        "operand": "0009C7",
+        "len": 2
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "80A426",
+    "target": "8789BB",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8430629,
+        "b": "dl",
+        "line": 4897,
+        "operand": "09BB7B",
+        "len": 3
+      },
+      {
+        "a": 8430632,
+        "b": "dl",
+        "line": 4898,
+        "operand": "09BC07",
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "80D5E7",
+    "target": "8789A2",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8443367,
+        "b": "db",
+        "line": 12800,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8443368,
+        "b": "db",
+        "line": 12801,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8443369,
+        "b": "db",
+        "line": 12802,
+        "operand": "00005F",
+        "len": 1
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "80DCA2",
+    "target": "87896F",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8445090,
+        "b": "db",
+        "line": 14523,
+        "operand": "5E4709",
+        "len": 1
+      },
+      {
+        "a": 8445091,
+        "b": "db",
+        "line": 14524,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8445092,
+        "b": "db",
+        "line": 14525,
+        "operand": "00005E",
+        "len": 1
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "80DFBD",
+    "target": "878970",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8445885,
+        "b": "db",
+        "line": 15318,
+        "operand": "00DFC8",
+        "len": 1
+      },
+      {
+        "a": 8445886,
+        "b": "db",
+        "line": 15319,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8445887,
+        "b": "db",
+        "line": 15320,
+        "operand": "00005F",
+        "len": 1
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "83BE55",
+    "target": "87BE71",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8633941,
+        "b": "dw",
+        "line": 10255,
+        "operand": "03BE71",
+        "len": 2
+      },
+      {
+        "a": 8633943,
+        "b": "db",
+        "line": 10256,
+        "operand": null,
+        "len": 1
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "85886F",
+    "target": "878993",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8751215,
+        "b": "dw",
+        "line": 1308,
+        "operand": "058993",
+        "len": 2
+      },
+      {
+        "a": 8751217,
+        "b": "db",
+        "line": 1309,
+        "operand": null,
+        "len": 1
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "879FEE",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888302,
+        "b": "RTL",
+        "line": 4511,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888303,
+        "b": "LDA.W",
+        "line": 4513,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "87A016",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888342,
+        "b": "RTL",
+        "line": 4532,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888343,
+        "b": "LDA.W",
+        "line": 4534,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "far",
+    "source": "87B1C9",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892873,
+        "b": "RTL",
+        "line": 6932,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892874,
+        "b": "LDA.W",
+        "line": 6934,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8393B9",
+    "target": "83DD20",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8623032,
+        "b": "STZ.W",
+        "line": 3099,
+        "operand": "7EDD20",
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "83BF56",
+    "target": "83DD1A",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8634198,
+        "b": "db",
+        "line": 10417,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8634199,
+        "b": "dw",
+        "line": 10418,
+        "operand": "03BEDD",
+        "len": 2
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "83C028",
+    "target": "83DD1A",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8634408,
+        "b": "db",
+        "line": 10556,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8634409,
+        "b": "dw",
+        "line": 10557,
+        "operand": "03BEDD",
+        "len": 2
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "83C0B4",
+    "target": "83DD1A",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8634548,
+        "b": "db",
+        "line": 10650,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8634549,
+        "b": "dw",
+        "line": 10651,
+        "operand": "03BEDD",
+        "len": 2
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "83DE77",
+    "target": "83DD18",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8642165,
+        "b": "LDA.W",
+        "line": 15086,
+        "operand": "0018FF",
+        "len": 3
+      },
+      {
+        "a": 8642168,
+        "b": "CMP.W",
+        "line": 15088,
+        "operand": "03DEB3",
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87800F",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880143,
+        "b": "RTL",
+        "line": 9,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880144,
+        "b": "LDA.W",
+        "line": 11,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878037",
+    "target": "87A981",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880181,
+        "b": "JSR.W",
+        "line": 33,
+        "operand": "07813E",
+        "len": 3
+      },
+      {
+        "a": 8880184,
+        "b": "LDA.W",
+        "line": 34,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87803E",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880190,
+        "b": "PLA",
+        "line": 39,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880191,
+        "b": "LDA.W",
+        "line": 41,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878081",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880257,
+        "b": "PLA",
+        "line": 80,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880258,
+        "b": "LDA.W",
+        "line": 82,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878167",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880484,
+        "b": "JSL.L",
+        "line": 211,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8880488,
+        "b": "LDA.W",
+        "line": 212,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8781AE",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880558,
+        "b": "RTS",
+        "line": 254,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880559,
+        "b": "LDA.W",
+        "line": 256,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878214",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880660,
+        "b": "RTS",
+        "line": 309,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880661,
+        "b": "LDA.W",
+        "line": 311,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878254",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880724,
+        "b": "PLA",
+        "line": 341,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880725,
+        "b": "LDA.W",
+        "line": 342,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878259",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880729,
+        "b": "PLA",
+        "line": 345,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880730,
+        "b": "LDA.W",
+        "line": 346,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87825E",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880734,
+        "b": "PLA",
+        "line": 349,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880735,
+        "b": "LDA.W",
+        "line": 350,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878263",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880739,
+        "b": "PLA",
+        "line": 353,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880740,
+        "b": "LDA.W",
+        "line": 354,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878268",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880744,
+        "b": "PLA",
+        "line": 357,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880745,
+        "b": "LDA.W",
+        "line": 358,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87826D",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880749,
+        "b": "PLA",
+        "line": 361,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880750,
+        "b": "LDA.W",
+        "line": 362,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8782AE",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880814,
+        "b": "PLA",
+        "line": 395,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880815,
+        "b": "LDA.W",
+        "line": 397,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87831F",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880927,
+        "b": "RTL",
+        "line": 442,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880928,
+        "b": "LDA.W",
+        "line": 444,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87833B",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8880955,
+        "b": "RTL",
+        "line": 458,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8880956,
+        "b": "LDA.W",
+        "line": 460,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878382",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8881026,
+        "b": "RTL",
+        "line": 494,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8881027,
+        "b": "LDA.W",
+        "line": 496,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8783E0",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8881120,
+        "b": "RTL",
+        "line": 551,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8881121,
+        "b": "LDA.W",
+        "line": 553,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8783F9",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8881145,
+        "b": "RTL",
+        "line": 564,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8881146,
+        "b": "LDA.W",
+        "line": 566,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87848E",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8881294,
+        "b": "RTL",
+        "line": 639,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8881295,
+        "b": "LDA.W",
+        "line": 641,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878509",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8881417,
+        "b": "RTL",
+        "line": 698,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8881418,
+        "b": "LDA.W",
+        "line": 700,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878665",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8881765,
+        "b": "RTL",
+        "line": 871,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8881766,
+        "b": "LDA.W",
+        "line": 873,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878678",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8881784,
+        "b": "RTL",
+        "line": 881,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8881785,
+        "b": "LDA.W",
+        "line": 883,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8787C1",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8882113,
+        "b": "RTL",
+        "line": 1044,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8882114,
+        "b": "LDA.W",
+        "line": 1046,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8787D4",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8882132,
+        "b": "RTL",
+        "line": 1054,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8882133,
+        "b": "LDA.W",
+        "line": 1056,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8789F7",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8882679,
+        "b": "RTL",
+        "line": 1349,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8882680,
+        "b": "LDA.W",
+        "line": 1351,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878A1F",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8882719,
+        "b": "RTL",
+        "line": 1368,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8882720,
+        "b": "LDA.W",
+        "line": 1370,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878AC6",
+    "target": "87898B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8882884,
+        "b": "JMP.W",
+        "line": 1455,
+        "operand": "078BB8",
+        "len": 3
+      },
+      {
+        "a": 8882887,
+        "b": "BIT.W",
+        "line": 1457,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878B45",
+    "target": "87898B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883011,
+        "b": "JMP.W",
+        "line": 1524,
+        "operand": "078BB8",
+        "len": 3
+      },
+      {
+        "a": 8883014,
+        "b": "BIT.W",
+        "line": 1526,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878C1C",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883228,
+        "b": "RTL",
+        "line": 1626,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8883229,
+        "b": "LDA.W",
+        "line": 1628,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878C42",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883266,
+        "b": "RTL",
+        "line": 1643,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8883267,
+        "b": "LDA.W",
+        "line": 1645,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878CA1",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883361,
+        "b": "RTL",
+        "line": 1688,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8883362,
+        "b": "LDA.W",
+        "line": 1690,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878CD5",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883413,
+        "b": "RTL",
+        "line": 1715,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8883414,
+        "b": "LDA.W",
+        "line": 1717,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878D5D",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883546,
+        "b": "JSL.L",
+        "line": 1787,
+        "operand": "008905",
+        "len": 4
+      },
+      {
+        "a": 8883550,
+        "b": "LDA.W",
+        "line": 1788,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878D78",
+    "target": "878979",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883575,
+        "b": "JSL.L",
+        "line": 1799,
+        "operand": "008979",
+        "len": 4
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878DAB",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883627,
+        "b": "RTL",
+        "line": 1827,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8883628,
+        "b": "LDA.W",
+        "line": 1829,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878DC7",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883652,
+        "b": "JSL.L",
+        "line": 1842,
+        "operand": "008905",
+        "len": 4
+      },
+      {
+        "a": 8883656,
+        "b": "LDA.W",
+        "line": 1843,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878DE2",
+    "target": "878979",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883681,
+        "b": "JSL.L",
+        "line": 1854,
+        "operand": "008979",
+        "len": 4
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878E0C",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883721,
+        "b": "JSL.L",
+        "line": 1878,
+        "operand": "008905",
+        "len": 4
+      },
+      {
+        "a": 8883725,
+        "b": "LDA.W",
+        "line": 1879,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878E27",
+    "target": "878979",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883750,
+        "b": "JSL.L",
+        "line": 1890,
+        "operand": "008979",
+        "len": 4
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "878E91",
+    "target": "87A16B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8883857,
+        "b": "RTL",
+        "line": 1945,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8883858,
+        "b": "dw",
+        "line": 1947,
+        "operand": null,
+        "len": 2
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879188",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8884616,
+        "b": "RTL",
+        "line": 2589,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8884617,
+        "b": "LDA.W",
+        "line": 2591,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8791B7",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8884663,
+        "b": "RTL",
+        "line": 2614,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8884664,
+        "b": "LDA.W",
+        "line": 2616,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8791BB",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8884667,
+        "b": "RTL",
+        "line": 2617,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8884668,
+        "b": "LDA.W",
+        "line": 2619,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8791BF",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8884671,
+        "b": "RTL",
+        "line": 2620,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8884672,
+        "b": "LDA.W",
+        "line": 2622,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8791C3",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8884675,
+        "b": "RTL",
+        "line": 2623,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8884676,
+        "b": "LDA.W",
+        "line": 2625,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8791E4",
+    "target": "87A968",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8884708,
+        "b": "PLA",
+        "line": 2641,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8884709,
+        "b": "LDA.W",
+        "line": 2643,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879212",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8884754,
+        "b": "RTL",
+        "line": 2664,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8884755,
+        "b": "LDA.W",
+        "line": 2666,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8793D2",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885202,
+        "b": "RTL",
+        "line": 2876,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8885203,
+        "b": "LDA.W",
+        "line": 2878,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8794A7",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885415,
+        "b": "RTL",
+        "line": 2981,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8885416,
+        "b": "LDA.W",
+        "line": 2983,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879545",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885573,
+        "b": "RTL",
+        "line": 3060,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8885574,
+        "b": "LDA.W",
+        "line": 3061,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87955E",
+    "target": "878947",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885597,
+        "b": "BNE",
+        "line": 3071,
+        "operand": "0795A6",
+        "len": 2
+      },
+      {
+        "a": 8885599,
+        "b": "BIT.W",
+        "line": 3072,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879563",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885602,
+        "b": "BNE",
+        "line": 3073,
+        "operand": "0795C4",
+        "len": 2
+      },
+      {
+        "a": 8885604,
+        "b": "LDA.W",
+        "line": 3075,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879578",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885624,
+        "b": "RTL",
+        "line": 3084,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8885625,
+        "b": "LDA.W",
+        "line": 3086,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87959B",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885659,
+        "b": "RTL",
+        "line": 3100,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8885660,
+        "b": "LDA.W",
+        "line": 3102,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8795B9",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885689,
+        "b": "RTL",
+        "line": 3114,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8885690,
+        "b": "LDA.W",
+        "line": 3116,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "8795FF",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8885759,
+        "b": "RTS",
+        "line": 3150,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8885760,
+        "b": "LDA.W",
+        "line": 3152,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879822",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8886306,
+        "b": "RTL",
+        "line": 3482,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8886307,
+        "b": "LDA.W",
+        "line": 3484,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879C28",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8887336,
+        "b": "RTL",
+        "line": 3997,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8887337,
+        "b": "LDA.W",
+        "line": 3999,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879C74",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8887412,
+        "b": "RTL",
+        "line": 4034,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8887413,
+        "b": "LDA.W",
+        "line": 4036,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879C8C",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8887436,
+        "b": "RTL",
+        "line": 4046,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8887437,
+        "b": "LDA.W",
+        "line": 4048,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879CDF",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8887519,
+        "b": "RTL",
+        "line": 4091,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8887520,
+        "b": "LDA.W",
+        "line": 4093,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879E31",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8887857,
+        "b": "RTL",
+        "line": 4263,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8887858,
+        "b": "LDA.W",
+        "line": 4265,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879FC6",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888262,
+        "b": "RTL",
+        "line": 4490,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888263,
+        "b": "LDA.W",
+        "line": 4492,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "879FEE",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888302,
+        "b": "RTL",
+        "line": 4511,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888303,
+        "b": "LDA.W",
+        "line": 4513,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A016",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888342,
+        "b": "RTL",
+        "line": 4532,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888343,
+        "b": "LDA.W",
+        "line": 4534,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A0A5",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888485,
+        "b": "RTL",
+        "line": 4607,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888486,
+        "b": "LDA.W",
+        "line": 4609,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A0CF",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888527,
+        "b": "RTL",
+        "line": 4632,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888528,
+        "b": "LDA.W",
+        "line": 4634,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A0EB",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888555,
+        "b": "RTL",
+        "line": 4647,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888556,
+        "b": "LDA.W",
+        "line": 4649,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A116",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8888598,
+        "b": "RTL",
+        "line": 4672,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8888599,
+        "b": "LDA.W",
+        "line": 4674,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A419",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8889369,
+        "b": "RTS",
+        "line": 5075,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8889370,
+        "b": "LDA.W",
+        "line": 5077,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A47F",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8889471,
+        "b": "RTS",
+        "line": 5136,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8889472,
+        "b": "LDA.W",
+        "line": 5138,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A4B5",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8889525,
+        "b": "RTS",
+        "line": 5164,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8889526,
+        "b": "LDA.W",
+        "line": 5166,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A4F5",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8889589,
+        "b": "RTS",
+        "line": 5202,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8889590,
+        "b": "LDA.W",
+        "line": 5204,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A599",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8889753,
+        "b": "RTL",
+        "line": 5290,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8889754,
+        "b": "LDA.W",
+        "line": 5292,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A5D6",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8889814,
+        "b": "RTL",
+        "line": 5320,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8889815,
+        "b": "LDA.W",
+        "line": 5322,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A634",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8889908,
+        "b": "RTS",
+        "line": 5370,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8889909,
+        "b": "LDA.W",
+        "line": 5372,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A66D",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8889965,
+        "b": "RTL",
+        "line": 5402,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8889966,
+        "b": "LDA.W",
+        "line": 5404,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A78B",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890251,
+        "b": "RTL",
+        "line": 5538,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8890252,
+        "b": "LDA.W",
+        "line": 5540,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A822",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890402,
+        "b": "RTL",
+        "line": 5609,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8890403,
+        "b": "LDA.W",
+        "line": 5611,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A8AA",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890535,
+        "b": "JSL.L",
+        "line": 5671,
+        "operand": "00A688",
+        "len": 4
+      },
+      {
+        "a": 8890539,
+        "b": "LDA.W",
+        "line": 5672,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A8AE",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890542,
+        "b": "RTL",
+        "line": 5673,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8890543,
+        "b": "LDA.W",
+        "line": 5675,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A8FB",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890616,
+        "b": "JSL.L",
+        "line": 5711,
+        "operand": "00A688",
+        "len": 4
+      },
+      {
+        "a": 8890620,
+        "b": "LDA.W",
+        "line": 5712,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A8FF",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890623,
+        "b": "RTL",
+        "line": 5713,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8890624,
+        "b": "LDA.W",
+        "line": 5715,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A959",
+    "target": "87A95C",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890712,
+        "b": "JSR.W",
+        "line": 5757,
+        "operand": "07A95C",
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87A9F4",
+    "target": "87A97D",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890868,
+        "b": "ADC.W",
+        "line": 5845,
+        "operand": "0013A9",
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AA06",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8890886,
+        "b": "RTS",
+        "line": 5854,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8890887,
+        "b": "LDA.W",
+        "line": 5856,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AA83",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891011,
+        "b": "RTS",
+        "line": 5923,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891012,
+        "b": "LDA.W",
+        "line": 5925,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AABA",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891066,
+        "b": "RTL",
+        "line": 5953,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891067,
+        "b": "LDA.W",
+        "line": 5955,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AABE",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891070,
+        "b": "RTL",
+        "line": 5956,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891071,
+        "b": "LDA.W",
+        "line": 5958,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AAC2",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891074,
+        "b": "RTL",
+        "line": 5959,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891075,
+        "b": "LDA.W",
+        "line": 5961,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AAC6",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891078,
+        "b": "RTL",
+        "line": 5962,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891079,
+        "b": "LDA.W",
+        "line": 5964,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AACA",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891082,
+        "b": "RTL",
+        "line": 5965,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891083,
+        "b": "LDA.W",
+        "line": 5967,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AADB",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891099,
+        "b": "RTL",
+        "line": 5974,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891100,
+        "b": "LDA.W",
+        "line": 5976,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87ABA5",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891301,
+        "b": "RTL",
+        "line": 6079,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891302,
+        "b": "LDA.W",
+        "line": 6081,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87ABB5",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891317,
+        "b": "RTL",
+        "line": 6088,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891318,
+        "b": "LDA.W",
+        "line": 6090,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87ABC6",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891334,
+        "b": "RTL",
+        "line": 6098,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891335,
+        "b": "LDA.W",
+        "line": 6100,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87ABD7",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891351,
+        "b": "RTL",
+        "line": 6108,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891352,
+        "b": "LDA.W",
+        "line": 6110,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87ABE8",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8891368,
+        "b": "RTL",
+        "line": 6118,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8891369,
+        "b": "LDA.W",
+        "line": 6120,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AEEB",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892139,
+        "b": "RTL",
+        "line": 6531,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892140,
+        "b": "LDA.W",
+        "line": 6533,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AF34",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892212,
+        "b": "RTL",
+        "line": 6572,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892213,
+        "b": "LDA.W",
+        "line": 6574,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AF7E",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892286,
+        "b": "RTL",
+        "line": 6610,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892287,
+        "b": "LDA.W",
+        "line": 6612,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AF99",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892313,
+        "b": "RTL",
+        "line": 6626,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892314,
+        "b": "LDA.W",
+        "line": 6628,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AFD7",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892375,
+        "b": "RTL",
+        "line": 6660,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892376,
+        "b": "LDA.W",
+        "line": 6662,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87AFDB",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892379,
+        "b": "RTL",
+        "line": 6663,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892380,
+        "b": "LDA.W",
+        "line": 6665,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B030",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892464,
+        "b": "RTL",
+        "line": 6705,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892465,
+        "b": "LDA.W",
+        "line": 6707,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B034",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892468,
+        "b": "RTL",
+        "line": 6708,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892469,
+        "b": "LDA.W",
+        "line": 6710,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B078",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892536,
+        "b": "RTL",
+        "line": 6744,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892537,
+        "b": "LDA.W",
+        "line": 6746,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B07C",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892540,
+        "b": "RTL",
+        "line": 6747,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892541,
+        "b": "LDA.W",
+        "line": 6749,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B096",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892566,
+        "b": "RTL",
+        "line": 6762,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892567,
+        "b": "LDA.W",
+        "line": 6764,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B09A",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892570,
+        "b": "RTL",
+        "line": 6765,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892571,
+        "b": "LDA.W",
+        "line": 6767,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B0AB",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892587,
+        "b": "RTL",
+        "line": 6774,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892588,
+        "b": "LDA.W",
+        "line": 6776,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B0DC",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892636,
+        "b": "RTL",
+        "line": 6801,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892637,
+        "b": "LDA.W",
+        "line": 6803,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B10F",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892687,
+        "b": "RTS",
+        "line": 6830,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892688,
+        "b": "LDA.W",
+        "line": 6832,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B113",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892691,
+        "b": "RTS",
+        "line": 6833,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892692,
+        "b": "LDA.W",
+        "line": 6835,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B117",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892695,
+        "b": "RTS",
+        "line": 6836,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892696,
+        "b": "LDA.W",
+        "line": 6838,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B1B1",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892849,
+        "b": "RTL",
+        "line": 6914,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892850,
+        "b": "LDA.W",
+        "line": 6916,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B1B5",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892853,
+        "b": "RTL",
+        "line": 6917,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892854,
+        "b": "LDA.W",
+        "line": 6919,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B1B9",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892857,
+        "b": "RTL",
+        "line": 6920,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892858,
+        "b": "LDA.W",
+        "line": 6922,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B1BD",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892861,
+        "b": "RTL",
+        "line": 6923,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892862,
+        "b": "LDA.W",
+        "line": 6925,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B1C1",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892865,
+        "b": "RTL",
+        "line": 6926,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892866,
+        "b": "LDA.W",
+        "line": 6928,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B1C5",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892869,
+        "b": "RTL",
+        "line": 6929,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892870,
+        "b": "LDA.W",
+        "line": 6931,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B1C9",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892873,
+        "b": "RTL",
+        "line": 6932,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892874,
+        "b": "LDA.W",
+        "line": 6934,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B1F4",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892916,
+        "b": "RTS",
+        "line": 6956,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892917,
+        "b": "LDA.W",
+        "line": 6958,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B22F",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8892975,
+        "b": "RTS",
+        "line": 6990,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8892976,
+        "b": "LDA.W",
+        "line": 6992,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B251",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893009,
+        "b": "RTL",
+        "line": 7008,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8893010,
+        "b": "LDA.W",
+        "line": 7010,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B2EF",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893167,
+        "b": "RTL",
+        "line": 7089,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8893168,
+        "b": "LDA.W",
+        "line": 7091,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B49C",
+    "target": "87A960",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893596,
+        "b": "RTS",
+        "line": 7301,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8893597,
+        "b": "LDA.W",
+        "line": 7303,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B4E6",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893667,
+        "b": "JSL.L",
+        "line": 7343,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8893671,
+        "b": "LDA.W",
+        "line": 7344,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B504",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893697,
+        "b": "JSL.L",
+        "line": 7356,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8893701,
+        "b": "LDA.W",
+        "line": 7357,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B522",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893727,
+        "b": "JSL.L",
+        "line": 7369,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8893731,
+        "b": "LDA.W",
+        "line": 7370,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B56F",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893804,
+        "b": "JSL.L",
+        "line": 7409,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8893808,
+        "b": "LDA.W",
+        "line": 7410,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B5C0",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893885,
+        "b": "JSL.L",
+        "line": 7451,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8893889,
+        "b": "LDA.W",
+        "line": 7452,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B627",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8893991,
+        "b": "RTL",
+        "line": 7506,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8893992,
+        "b": "LDA.W",
+        "line": 7508,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B71E",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8894238,
+        "b": "RTL",
+        "line": 7629,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8894239,
+        "b": "LDA.W",
+        "line": 7631,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B779",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8894326,
+        "b": "JSL.L",
+        "line": 7673,
+        "operand": "00A688",
+        "len": 4
+      },
+      {
+        "a": 8894330,
+        "b": "LDA.W",
+        "line": 7674,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B77D",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8894333,
+        "b": "RTL",
+        "line": 7675,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8894334,
+        "b": "LDA.W",
+        "line": 7677,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B7C5",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8894402,
+        "b": "JSL.L",
+        "line": 7712,
+        "operand": "00A688",
+        "len": 4
+      },
+      {
+        "a": 8894406,
+        "b": "LDA.W",
+        "line": 7713,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87B7C9",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8894409,
+        "b": "RTL",
+        "line": 7714,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8894410,
+        "b": "LDA.W",
+        "line": 7715,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BAB4",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8895156,
+        "b": "RTL",
+        "line": 8098,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8895157,
+        "b": "LDA.W",
+        "line": 8100,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BABB",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8895163,
+        "b": "RTL",
+        "line": 8102,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8895164,
+        "b": "LDA.W",
+        "line": 8104,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BAF2",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8895218,
+        "b": "RTL",
+        "line": 8129,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8895219,
+        "b": "LDA.W",
+        "line": 8131,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BB30",
+    "target": "87A18D",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8895280,
+        "b": "STA.W",
+        "line": 8165,
+        "operand": "0011A1",
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BC3D",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8895549,
+        "b": "RTL",
+        "line": 8287,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8895550,
+        "b": "LDA.W",
+        "line": 8289,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BD62",
+    "target": "87896B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8895842,
+        "b": "RTL",
+        "line": 8430,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8895843,
+        "b": "BIT.W",
+        "line": 8432,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BE07",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8896004,
+        "b": "JSL.L",
+        "line": 8514,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8896008,
+        "b": "LDA.W",
+        "line": 8515,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BE47",
+    "target": "878988",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8896071,
+        "b": "DEY",
+        "line": 8549,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8896072,
+        "b": "CMP.B",
+        "line": 8550,
+        "operand": null,
+        "len": 2
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BE63",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8896096,
+        "b": "JSL.L",
+        "line": 8566,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8896100,
+        "b": "LDA.W",
+        "line": 8567,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BE87",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8896132,
+        "b": "JSL.L",
+        "line": 8581,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8896136,
+        "b": "LDA.W",
+        "line": 8582,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BF28",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8896296,
+        "b": "RTL",
+        "line": 8661,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8896297,
+        "b": "LDA.W",
+        "line": 8663,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BF4F",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8896335,
+        "b": "RTL",
+        "line": 8683,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8896336,
+        "b": "LDA.W",
+        "line": 8685,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87BF80",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8896381,
+        "b": "JSL.L",
+        "line": 8704,
+        "operand": "00A688",
+        "len": 4
+      },
+      {
+        "a": 8896385,
+        "b": "LDA.W",
+        "line": 8705,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C2B8",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8897205,
+        "b": "JSL.L",
+        "line": 9114,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8897209,
+        "b": "LDA.W",
+        "line": 9115,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C304",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8897281,
+        "b": "JSL.L",
+        "line": 9145,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8897285,
+        "b": "LDA.W",
+        "line": 9146,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C407",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8897540,
+        "b": "JSL.L",
+        "line": 9265,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8897544,
+        "b": "LDA.W",
+        "line": 9266,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C4C9",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8897734,
+        "b": "JSL.L",
+        "line": 9333,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8897738,
+        "b": "LDA.W",
+        "line": 9334,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C59D",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8897946,
+        "b": "JSL.L",
+        "line": 9411,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8897950,
+        "b": "LDA.W",
+        "line": 9412,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C698",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898197,
+        "b": "JSL.L",
+        "line": 9519,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8898201,
+        "b": "LDA.W",
+        "line": 9520,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C6E3",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898272,
+        "b": "JSL.L",
+        "line": 9552,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8898276,
+        "b": "LDA.W",
+        "line": 9553,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C772",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898415,
+        "b": "JSL.L",
+        "line": 9610,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8898419,
+        "b": "LDA.W",
+        "line": 9611,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C7F1",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898542,
+        "b": "JSL.L",
+        "line": 9666,
+        "operand": "00A688",
+        "len": 4
+      },
+      {
+        "a": 8898546,
+        "b": "LDA.W",
+        "line": 9667,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C81D",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898586,
+        "b": "JSL.L",
+        "line": 9685,
+        "operand": "00A688",
+        "len": 4
+      },
+      {
+        "a": 8898590,
+        "b": "LDA.W",
+        "line": 9686,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C8AF",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898735,
+        "b": "RTL",
+        "line": 9762,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8898736,
+        "b": "LDA.W",
+        "line": 9764,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C8B3",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898739,
+        "b": "RTL",
+        "line": 9765,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8898740,
+        "b": "LDA.W",
+        "line": 9767,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C948",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898885,
+        "b": "JSL.L",
+        "line": 9848,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8898889,
+        "b": "LDA.W",
+        "line": 9849,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C970",
+    "target": "87A96B",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898928,
+        "b": "RTL",
+        "line": 9864,
+        "operand": null,
+        "len": 1
+      },
+      {
+        "a": 8898929,
+        "b": "LDA.W",
+        "line": 9866,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C97B",
+    "target": "87A95C",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898939,
+        "b": "JML.L",
+        "line": 9870,
+        "operand": "07C9A9",
+        "len": 4
+      }
+    ]
+  },
+  {
+    "kind": "near",
+    "source": "87C988",
+    "target": "87A980",
+    "status": "pending_context",
+    "stream": null,
+    "contexts": [
+      {
+        "a": 8898949,
+        "b": "JSL.L",
+        "line": 9874,
+        "operand": "008A39",
+        "len": 4
+      },
+      {
+        "a": 8898953,
+        "b": "LDA.W",
+        "line": 9875,
+        "operand": null,
+        "len": 3
+      }
+    ]
+  }
+]
