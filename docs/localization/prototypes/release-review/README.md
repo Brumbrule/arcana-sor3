@@ -71,12 +71,16 @@ These tests do not emulate the renderer, DMA, controller, complete transaction s
 
 Générer Test33 en ouvrant le HTML local et en sélectionnant la Test32b exacte **normale ou CoffresObjets** (pas LateAudit). Ne pas redémarrer toute la campagne s'il existe une sauvegarde ordinaire compatible hors d'une routine active. Charger le nouveau script Lua dans Mesen et ouvrir la boutique, acheter si nécessaire, accéder à la proposition de reprise d'un consommable, parcourir jusqu'à la dernière page, revenir et si possible réaliser un échange. Vérifier les noms, le curseur, les séparateurs et le footer. Pas besoin de retester la magie ou les coffres. Copier le journal au prochain CAD_SUMMARY. Le marqueur trade_lookup doit être non nul; trade_oob peut rester nul en navigation légale (le cas hors limites a été volontairement testé dans le modèle). Le statut CONTROLS_INCOMPLETE est attendu en dehors des autres catalogues. Ne pas forcer une sélection invalide ou utiliser une sauvegarde LateAudit pour l'audit de comportement normal.
 
+## Session 03 — focused Test33 runtime evidence (29 December 2026)
+
+[Session 03](session-03-trade.md) records the exact CoffresObjets ROM: 7,500 frames, 4,252 canonical item reads, 24 Trade lookup entries, zero out-of-bounds marker, zero candidate hits or mapping errors. One of three controls active, as intended. No runtime coverage of the abnormal branch; bounded model coverage stands. Visual/transaction confirmation pending. Remaining item data/entry review is still required; no allocation status changes.
+
 ## Ledger
 
 | ROM inclusive | Bytes | Status |
 |---|---:|---|
 | $85:F038–F08F | 88 | Eligible for guarded trial allocation only (no owner or write yet) |
-| $85:EE9A–F000 | 359 | Held: Test33 live check and remaining data/entry review |
+| $85:EE9A–F000 | 359 | Held: remaining data/entry review; focused runtime check received, visual/transaction confirmation pending |
 | $85:E356–E9F3 | 1,694 | Held: remaining data/entry and indirect path review |
 | Total | 2,141 | 0 production-reclaimed, 0 allocated |
 

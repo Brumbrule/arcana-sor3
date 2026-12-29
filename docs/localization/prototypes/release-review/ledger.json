@@ -7,9 +7,56 @@
   "production_reclaimed_bytes": 0,
   "allocated_bytes": 0,
   "spans": [
-    {"name":"old_cards","first":"85F038","last":"85F08F","size":88,"state":"guarded_trial_eligible","owner":null,"allocated":false,"terminator":"85F090"},
-    {"name":"old_items","first":"85EE9A","last":"85F000","size":359,"state":"held","owner":null,"allocated":false,"terminator":"85F001"},
-    {"name":"old_spells","first":"85E356","last":"85E9F3","size":1694,"state":"held","owner":null,"allocated":false,"preserve":["85E340-85E355","85E9F4-85EA4B","85EA4C-85EA9D"]}
+    {
+      "name": "old_cards",
+      "first": "85F038",
+      "last": "85F08F",
+      "size": 88,
+      "state": "guarded_trial_eligible",
+      "owner": null,
+      "allocated": false,
+      "terminator": "85F090"
+    },
+    {
+      "name": "old_items",
+      "first": "85EE9A",
+      "last": "85F000",
+      "size": 359,
+      "state": "held",
+      "owner": null,
+      "allocated": false,
+      "terminator": "85F001"
+    },
+    {
+      "name": "old_spells",
+      "first": "85E356",
+      "last": "85E9F3",
+      "size": 1694,
+      "state": "held",
+      "owner": null,
+      "allocated": false,
+      "preserve": [
+        "85E340-85E355",
+        "85E9F4-85EA4B",
+        "85EA4C-85EA9D"
+      ]
+    }
   ],
-  "test33_change":"83D873 branch displacement 07 to 04; checksum updated"
+  "test33_change": "83D873 branch displacement 07 to 04; checksum updated",
+  "test33_live_session": {
+    "variant": "item-chests",
+    "sha1": "4e5e685a3a69aab92e2136f5adc135912f9d3f09",
+    "last_summary_frame": 7500,
+    "new_item_reads": 4252,
+    "trade_lookup": 24,
+    "trade_oob": 0,
+    "candidate_hits": 0,
+    "mapping_errors": 0,
+    "resets": 0,
+    "loads": 0,
+    "active_controls": 1,
+    "expected_controls": 3,
+    "visual_transaction_confirmation": "pending",
+    "record": "session-03-trade.md"
+  }
 }
