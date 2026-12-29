@@ -61,9 +61,10 @@
     "visual_issue": {
       "status": "open_not_reproduced",
       "symptom": "red selection underline blinked at bottom of screen",
-      "trigger": "unknown",
+      "trigger": "after accepted exchange; type and precise screen phase unknown",
       "cause": "unestablished",
-      "monitor_coverage": "cursor position and drawing state not monitored"
+      "monitor_coverage": "cursor position and drawing state not monitored",
+      "diagnostic": "trade-cursor/audit_test33_trade_cursor.lua"
     }
   }
 }

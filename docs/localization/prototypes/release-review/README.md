@@ -85,3 +85,7 @@ Générer Test33 en ouvrant le HTML local et en sélectionnant la Test32b exacte
 | Total | 2,141 | 0 production-reclaimed, 0 allocated |
 
 For any first actual trial, specify owner, size and addresses, verify exact input and unchanged neighbours, reject overlap, build separate reversible ROM, and run a matched watchpoint/regression pass. If any stale legacy read or unexpected execution occurs, withdraw the trial. A later safe allocator must not treat a zero fill or this provisional classification as an unconditional free-space declaration. The first 88 bytes were not consumed by Test33. No original ROM or private save distributed.
+
+### Trade cursor follow-up
+
+Trigger narrowed to after accepting an exchange. See [focused read-only trace](trade-cursor/README.md), for existing Test33 without ROM changes. Visual issue remains open.
