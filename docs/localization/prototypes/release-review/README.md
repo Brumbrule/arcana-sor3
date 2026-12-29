@@ -104,3 +104,5 @@ Trigger narrowed to after accepting an exchange. See [focused read-only trace](t
 
 
 [Spell residual review and Test34](spell-residual-review/README.md), 29 December 2026: guarded cast-announcement invalid-ID path; 447 bytes trial-eligible, 1,694 held; live validation pending. No candidate bytes allocated or production-reclaimed.
+
+[Targeted Test34 live casts](spell-residual-review/session-01-live-casts.md): 17/17 canonical announcement paths, 9,604 new-spell reads, zero candidate hits or invalid markers. Visual confirmation pending, candidate disposition unchanged.

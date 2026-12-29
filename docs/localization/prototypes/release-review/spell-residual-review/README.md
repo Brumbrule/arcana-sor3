@@ -46,3 +46,6 @@ Create Test34 locally from exact same Test33 variant; don't edit/load a differen
 
 
 **Optional preparation of current test save:** [one-shot Mesen test party helper](boost/README.md), for when Rooks/Teefa/Sylph lack usable spells or gear. No new ROM build or change to candidate spans. Explicit diagnostic-only WRAM mutation, separate from the read-only audit; back up test save first.
+
+
+**Live result:** [Session 01](session-01-live-casts.md) — 17/17 canonical cast announcements in item-chests Test34, zero old-region hits, zero invalid-ID markers. Targeted valid path passes; visual confirmation and residual review pending. No new allocations.

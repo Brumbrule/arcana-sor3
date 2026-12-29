@@ -126,7 +126,23 @@
     "helper": "87FD50-87FD7F",
     "padding_consumed_bytes_outside_candidates": 5,
     "invalid_announcement_ids": "82–65535 resolve to canonical empty ID 0",
-    "status": "modeled and locally built; live emulation pending",
-    "allocation_disposition": "unchanged"
+    "status": "targeted valid-ID announcement live check passed on item-chests; visual confirmation and residual review pending",
+    "allocation_disposition": "unchanged",
+    "live_session": {
+      "reference": "spell-residual-review/session-01-live-casts.md",
+      "variant": "item-chests",
+      "samples": 93,
+      "frames": 27600,
+      "old_candidate_hits": 0,
+      "active_controls": 2,
+      "new_items_reads": 64,
+      "new_spells_reads": 9604,
+      "protected_spell_flags_reads": 418,
+      "cast_entry": 17,
+      "cast_canonical": 17,
+      "cast_native": 0,
+      "cast_invalid": 0,
+      "visual_confirmation": false
+    }
   }
 }
