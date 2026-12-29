@@ -117,3 +117,8 @@ Trigger narrowed to after accepting an exchange. See [focused read-only trace](t
 ## Test35 confirmation and guarded trial disposition — 30 December 2026
 
 Tester expressly confirmed no visual or behavioral anomaly in the targeted Test35 session. Together with the preceding static and live evidence, this supports promoting the 1,694 retired spell-name bytes at $85:E356–E9F3 to **guarded trial eligibility only**. All three retired catalogue ranges are now eligible for separately supervised trials (2,141 bytes total: 88 cards + 359 items + 1,694 spells). No bytes are allocated or production-reclaimed. Nine historical label-only spell catalogue contexts remain, so this is not exhaustive proof of all consumers; credits have not been newly observed visually. Before actual reuse, use an exact-hash, independently reversible experimental build, specify ownership and size, protect neighbouring terminators/special records/flags and retain the candidate read/exec audit. Stop and investigate any unexpected access or regression. No ROM modified by this signoff.
+
+
+## Test36 — first supervised diagnostic allocation
+
+[Trial plan, exact hash-pinned local generator and read-only monitor](guarded-trial/README.md). $85:F038–F057 (32 bytes) now experimentally owned by an original nonzero diagnostic marker; 56 remaining card bytes, 359 item bytes and 1,694 spell bytes still unallocated and trial-eligible (2,109 total). This supersedes prior zero-allocation status for Test36 only; production-reclaimed remains zero. Both private variants have an exactly reversible 36-byte diff (32 + 4 checksum). No intentional consumer, gameplay changes or published ROM; live pass pending.

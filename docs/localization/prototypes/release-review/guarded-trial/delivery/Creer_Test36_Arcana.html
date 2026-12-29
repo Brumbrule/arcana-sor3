@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test36 — Création locale</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;background:#f4f6fa;color:#17233c;max-width:740px;margin:40px auto;padding:0 20px}main{background:white;border:1px solid #dfe4eb;border-radius:12px;padding:24px}button{background:#214a8b;color:white;padding:12px 18px;font:inherit;border:0;border-radius:6px;cursor:pointer}button:disabled{opacity:.5;cursor:default}#status{padding:10px 0;overflow-wrap:anywhere}input{max-width:100%}h1{line-height:1.2}</style></head>
+<body><main><h1>Test36 — essai surveillé de réutilisation mémoire</h1>
+<p>Un marqueur diagnostique occupe 32 octets de l’ancienne table des cartes. Les noms, les règles et le code du jeu ne changent pas. Aucun changement de statistiques, ni des coffres, ni du taux de rencontre.</p>
+<ol><li>Sélectionne ta ROM <strong>Test35 exacte</strong> (normale ou CoffresObjets), pas la LateAudit.</li><li>Crée Test36 ; le fichier source reste intact.</li><li>Utilise une sauvegarde ordinaire compatible hors d’un menu actif, et lance le script de surveillance Test36 avant la reprise du jeu ; vérifie les cartes en boutique, à l’inventaire et en combat.</li></ol>
+<p>Aucune ROM n'est transmise. Le fichier source reste intact et conserve la Test35 pour revenir en arrière. Arrête le test si le journal signale un CAD_HIT ou CAD_PILOT_HIT.</p>
+<label for="rom">ROM Test35 :</label><br><input type="file" id="rom" accept=".sfc,.smc">
+<p id="status" role="status">En attente du fichier.</p><button id="create" disabled>Créer ma ROM Test36</button>
+</main><script>
+"use strict";
+const VARIANTS={"dc4ecf02d6f5f06f6e6d8d4b1c4470153f8f03c1d99e0bb770402e378f09548a":{"hash":"10fcc377e23a16adfc5c25c1ab493473ea4c0e8051a22e7621f9453e9e0599fc","label":"normal","name":"Arcana_SOR_3.1b9_Test36.sfc"},"56dfec49682bf67c31683e37f2eb41b0240e0ee08f8268bc28384b2603cf8729":{"hash":"157c0676dd13f0385a89afb8fc2538350c63fec166ad6cf844d8b7ecc484f700","label":"item-chests","name":"Arcana_SOR_3.1b9_Test36_CoffresObjets.sfc"}};
+async function hash(data){if(!globalThis.crypto?.subtle)throw new Error("Ouvre ce fichier dans un navigateur moderne compatible SHA-256.");return [...new Uint8Array(await crypto.subtle.digest("SHA-256",data))].map(x=>x.toString(16).padStart(2,"0")).join("");}
+async function selectVariant(source){if(source.length!==2097152)throw new Error("Taille incorrecte : sélectionne une ROM Test35 sans en-tête.");const v=VARIANTS[await hash(source)];if(!v)throw new Error("Version incorrecte : sélectionne exactement la Test35 normale ou CoffresObjets.");return v;}
+async function patch(source){
+  const v=await selectVariant(source),out=new Uint8Array(source);
+  const start=192568,end=192600;
+  if(out.slice(start,192656).some(x=>x!==0))throw new Error("Zone pilote non conforme.");
+  out.set([84, 69, 83, 84, 51, 54, 45, 67, 65, 82, 68, 83, 45, 84, 82, 73, 65, 76, 45, 68, 79, 45, 78, 79, 84, 45, 82, 69, 85, 83, 69, 33],start);
+  const view=new DataView(out.buffer);
+  out.set([255,255,0,0],32732);
+  let c=0;for(const b of out)c=(c+b)&65535;
+  view.setUint16(32732,c^65535,true);view.setUint16(32734,c,true);
+  if(await hash(out)!==v.hash)throw new Error("Vérification du résultat échouée.");
+  return out;
+}
+const input=document.getElementById("rom"), status=document.getElementById("status"), button=document.getElementById("create");let source=null,serial=0;
+input.addEventListener("change",async()=>{const id=++serial;source=null;button.disabled=true;if(!input.files.length){status.textContent="En attente du fichier.";return;}status.textContent="Vérification…";try{const bytes=new Uint8Array(await input.files[0].arrayBuffer());const v=await selectVariant(bytes);if(id!==serial)return;source=bytes;status.textContent="Test35 reconnue ("+v.label+"). Prêt.";button.disabled=false;}catch(e){if(id===serial)status.textContent=e.message;}});
+button.addEventListener("click",async()=>{if(!source)return;const id=serial,bytes=source;button.disabled=true;status.textContent="Création et vérification…";try{const v=await selectVariant(bytes),out=await patch(bytes);if(id!==serial)return;const url=URL.createObjectURL(new Blob([out],{type:"application/octet-stream"}));const a=document.createElement("a");a.href=url;a.download=v.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);status.textContent="ROM vérifiée : "+v.name;}catch(e){if(id===serial)status.textContent=e.message;}finally{if(id===serial)button.disabled=false;}});
+</script></body></html>

@@ -1,21 +1,33 @@
 {
-  "scope": "exact Test32b through Test35 research line, not production release",
+  "scope": "exact Test32b through Test36 research line, not production release",
   "rom_size_bytes": 2097152,
   "candidate_bytes": 2141,
-  "guarded_trial_eligible_bytes": 2141,
+  "guarded_trial_eligible_bytes": 2109,
   "held_for_more_review_bytes": 0,
   "production_reclaimed_bytes": 0,
-  "allocated_bytes": 0,
+  "allocated_bytes": 32,
   "spans": [
     {
       "name": "old_cards",
       "first": "85F038",
       "last": "85F08F",
       "size": 88,
-      "state": "guarded_trial_eligible",
-      "owner": null,
-      "allocated": false,
-      "terminator": "85F090"
+      "state": "partially_allocated_guarded_trial",
+      "owner": "Test36 diagnostic marker (32-byte prefix only)",
+      "allocated": true,
+      "terminator": "85F090",
+      "allocated_bytes": 32,
+      "unallocated_guarded_trial_eligible_bytes": 56,
+      "trial_allocation": {
+        "first": "85F038",
+        "last": "85F057",
+        "size": 32,
+        "owner": "Test36 diagnostic marker",
+        "purpose": "nonzero diagnostic canary; no intentional runtime consumer",
+        "status": "live_validation_pending",
+        "reversible": true
+      },
+      "trial_basis": "guarded-trial/README.md"
     },
     {
       "name": "old_items",
@@ -188,6 +200,33 @@
       "basis": "42 of 51 residual contexts classified with stronger structural evidence; nine historical-only contexts remain, not independent consumer proof; Test34 and Test35 canonical paths live observed and tester reported no visual/behavioral anomaly",
       "production_release": false,
       "allocation_performed": false
+    }
+  },
+  "experimental_allocated_bytes": 32,
+  "accounting_note": "guarded_trial_eligible_bytes counts the still-unallocated portion; allocated_bytes in this ledger includes experimental allocations only unless explicitly designated production; production_reclaimed_bytes remains zero.",
+  "test36_trial": {
+    "reference": "guarded-trial/README.md",
+    "allocated_bytes": 32,
+    "unallocated_trial_eligible_bytes": 2109,
+    "production_reclaimed_bytes": 0,
+    "first": "85F038",
+    "last": "85F057",
+    "physical_first": "02F038",
+    "physical_last": "02F057",
+    "owner": "Test36 diagnostic marker",
+    "size_bytes": 2097152,
+    "changed_bytes_per_variant": 36,
+    "checksum_diff_bytes": 4,
+    "rollback_exact_both_variants": true,
+    "status": "local exact byte and Lua contract checks passed; live verification pending",
+    "monitor": "guarded-trial/delivery/audit_test36_mesen.lua",
+    "output_sha256": {
+      "normal": "10fcc377e23a16adfc5c25c1ab493473ea4c0e8051a22e7621f9453e9e0599fc",
+      "item-chests": "157c0676dd13f0385a89afb8fc2538350c63fec166ad6cf844d8b7ecc484f700"
+    },
+    "output_sha1": {
+      "normal": "d6db566dec9c4e78142c39d2d8c563cad2c33575",
+      "item-chests": "feb40ac9be281842d3ee2c8fdaef433b100636ad"
     }
   }
 }
