@@ -46,3 +46,6 @@ No ROM, save, asset or copyrighted text distributed. Runtime confirmation pendin
 
 
 **Village card checkpoint:** [Session 01](session-01-live.md), 3,900 frames, 593 canonical card reads, zero pilot/retired accesses and mapping errors; one active control. Combat/other controls pending; allocation unchanged.
+
+
+**Test36 targeted live pass:** [Session 02](session-02-live.md): separate monitor run, 13,200 frames, 3/3 positive controls, 3,270 canonical reads (1,741 cards, 32 items, 1,497 spells), one canonical cast, zero legacy/pilot hits or mapping errors. Tester confirmed two card types used in combat and no visual or behavioral anomaly. Guarded trial validated for tested routes, not production release. 32 experimental bytes remain allocated; 2,109 unallocated trial-eligible, zero production-reclaimed. Next proposed trial: remaining 56 old-card bytes.

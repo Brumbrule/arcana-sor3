@@ -83,3 +83,6 @@ Tester expressly confirmed no visual or behavioral anomaly in the targeted Test3
 
 
 **Test36 (30 December 2026):** [guarded trial](prototypes/release-review/guarded-trial/README.md) occupies $85:F038–F057 (32 bytes) experimentally with a diagnostic marker, not a game-data consumer. Keep $85:F090 reserved; $85:F058–F08F (56 bytes) plus 359 item and 1,694 spell bytes remain unallocated guarded-trial-eligible (2,109 bytes). 32 experimentally allocated, 0 production-reclaimed. Both exact private inputs round-trip byte-exact. Read/exec monitor follows all old ranges and counts pilot accesses separately without double counting. Runtime validation pending.
+
+
+**Test36 targeted live pass:** [Session 02](prototypes/release-review/guarded-trial/session-02-live.md): separate monitor run, 13,200 frames, 3/3 positive controls, 3,270 canonical reads (1,741 cards, 32 items, 1,497 spells), one canonical cast, zero legacy/pilot hits or mapping errors. Tester confirmed two card types used in combat and no visual or behavioral anomaly. Guarded trial validated for tested routes, not production release. 32 experimental bytes remain allocated; 2,109 unallocated trial-eligible, zero production-reclaimed. Next proposed trial: remaining 56 old-card bytes.

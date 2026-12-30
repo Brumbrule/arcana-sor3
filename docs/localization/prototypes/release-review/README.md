@@ -122,3 +122,6 @@ Tester expressly confirmed no visual or behavioral anomaly in the targeted Test3
 ## Test36 — first supervised diagnostic allocation
 
 [Trial plan, exact hash-pinned local generator and read-only monitor](guarded-trial/README.md). $85:F038–F057 (32 bytes) now experimentally owned by an original nonzero diagnostic marker; 56 remaining card bytes, 359 item bytes and 1,694 spell bytes still unallocated and trial-eligible (2,109 total). This supersedes prior zero-allocation status for Test36 only; production-reclaimed remains zero. Both private variants have an exactly reversible 36-byte diff (32 + 4 checksum). No intentional consumer, gameplay changes or published ROM; live pass pending.
+
+
+**Test36 targeted live pass:** [Session 02](guarded-trial/session-02-live.md): separate monitor run, 13,200 frames, 3/3 positive controls, 3,270 canonical reads (1,741 cards, 32 items, 1,497 spells), one canonical cast, zero legacy/pilot hits or mapping errors. Tester confirmed two card types used in combat and no visual or behavioral anomaly. Guarded trial validated for tested routes, not production release. 32 experimental bytes remain allocated; 2,109 unallocated trial-eligible, zero production-reclaimed. Next proposed trial: remaining 56 old-card bytes.
