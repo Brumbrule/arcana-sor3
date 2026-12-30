@@ -1,23 +1,23 @@
 {
-  "scope": "exact Test32b through Test36 research line, not production release",
+  "scope": "exact Test32b through Test37 research line, not production release",
   "rom_size_bytes": 2097152,
   "candidate_bytes": 2141,
-  "guarded_trial_eligible_bytes": 2109,
+  "guarded_trial_eligible_bytes": 2053,
   "held_for_more_review_bytes": 0,
   "production_reclaimed_bytes": 0,
-  "allocated_bytes": 32,
+  "allocated_bytes": 88,
   "spans": [
     {
       "name": "old_cards",
       "first": "85F038",
       "last": "85F08F",
       "size": 88,
-      "state": "partially_allocated_guarded_trial",
-      "owner": "Test36 diagnostic marker (32-byte prefix only)",
+      "state": "fully_allocated_guarded_trial",
+      "owner": "Test36 diagnostic marker (32-byte prefix) + Test37 diagnostic marker (56-byte extension)",
       "allocated": true,
       "terminator": "85F090",
-      "allocated_bytes": 32,
-      "unallocated_guarded_trial_eligible_bytes": 56,
+      "allocated_bytes": 88,
+      "unallocated_guarded_trial_eligible_bytes": 0,
       "trial_allocation": {
         "first": "85F038",
         "last": "85F057",
@@ -28,7 +28,17 @@
         "reversible": true,
         "live_reference": "guarded-trial/session-02-live.md"
       },
-      "trial_basis": "guarded-trial/README.md"
+      "trial_basis": "guarded-trial/README.md",
+      "trial_extension": {
+        "first": "85F058",
+        "last": "85F08F",
+        "size": 56,
+        "owner": "Test37 diagnostic extension",
+        "purpose": "nonzero diagnostic canary; no intentional runtime consumer",
+        "status": "live_validation_pending",
+        "reversible": true
+      },
+      "extension_basis": "guarded-card-extension/README.md"
     },
     {
       "name": "old_items",
@@ -203,7 +213,7 @@
       "allocation_performed": false
     }
   },
-  "experimental_allocated_bytes": 32,
+  "experimental_allocated_bytes": 88,
   "accounting_note": "guarded_trial_eligible_bytes counts the still-unallocated portion; allocated_bytes in this ledger includes experimental allocations only unless explicitly designated production; production_reclaimed_bytes remains zero.",
   "test36_trial": {
     "reference": "guarded-trial/README.md",
@@ -282,6 +292,34 @@
       "visual_confirmation": true,
       "user_confirmed_two_card_types_in_combat": true,
       "separate_monitor_session": true
+    }
+  },
+  "test37_trial": {
+    "reference": "guarded-card-extension/README.md",
+    "newly_allocated_bytes": 56,
+    "total_experimental_allocated_bytes": 88,
+    "unallocated_trial_eligible_bytes": 2053,
+    "production_reclaimed_bytes": 0,
+    "first": "85F058",
+    "last": "85F08F",
+    "physical_first": "02F058",
+    "physical_last": "02F08F",
+    "previous_prefix_preserved": true,
+    "card_terminator_preserved": true,
+    "owner": "Test37 diagnostic extension",
+    "size_bytes": 2097152,
+    "changed_bytes_per_variant": 60,
+    "checksum_diff_bytes": 4,
+    "rollback_to_test36_exact_both_variants": true,
+    "status": "local exact byte and Lua contract checks passed; live verification pending",
+    "monitor": "guarded-card-extension/delivery/audit_test37_mesen.lua",
+    "output_sha256": {
+      "normal": "bff706245ad7bffb899e60e32cbf55e7e8f273e663f06c42e68987c8939c75cc",
+      "item-chests": "cc40db7903b28f2b562671241d708030530818479e8d6aa4a1a0a40c0ad5b51b"
+    },
+    "output_sha1": {
+      "normal": "51fb3e2b8f090275380d7e633b31f8fd1e7ad620",
+      "item-chests": "73efba11c5423246ebaf3837f162278980f095b7"
     }
   }
 }
