@@ -43,3 +43,6 @@ Both exact private variants pass. 60 differing bytes per variant; both rollback 
 5. En cas de `CAD_PILOT_HIT`, `CAD_EXTENSION_HIT`, `CAD_HIT`, `CAD_MAPPING_ERROR` ou anomalie, arrête le test et transmets le journal et l'action. Le moniteur ne suspend pas l'émulateur ni ne modifie les données. Recharge Test36 et la sauvegarde de secours si nécessaire. Même sans anomalie, transmets un dernier `CAD_SUMMARY` après la dernière action et confirme le rendu. `active=3/3` est un contrôle des trois nouvelles tables, pas une preuve totale. Aucun hit n'est attendu dans les régions retraitées.
 
 No ROM, save, game assets or copyrighted text distributed. Runtime confirmation pending. A successful pilot will not by itself prove all old catalogue locations safe for unrestricted production reuse.
+
+
+**Test37 targeted live pass:** [Session 01](session-01-live.md): 12,000 frames, 3/3 positive controls, 6,508 canonical reads (1,791 cards, 1,686 items, 3,031 spells), one canonical cast, zero legacy/pilot/extension hits or mapping errors. Tester confirmed card shop, inventory and battle checks without visual or behavioral anomaly. Full 88-byte experimental card allocation passed observed routes, not production release. 88 experimentally allocated, 2,053 unallocated trial-eligible, zero production-reclaimed. Next proposed trial: 359 old-item bytes.

@@ -35,8 +35,9 @@
         "size": 56,
         "owner": "Test37 diagnostic extension",
         "purpose": "nonzero diagnostic canary; no intentional runtime consumer",
-        "status": "live_validation_pending",
-        "reversible": true
+        "status": "targeted_runtime_pass_no_hits",
+        "reversible": true,
+        "live_reference": "guarded-card-extension/session-01-live.md"
       },
       "extension_basis": "guarded-card-extension/README.md"
     },
@@ -311,7 +312,7 @@
     "changed_bytes_per_variant": 60,
     "checksum_diff_bytes": 4,
     "rollback_to_test36_exact_both_variants": true,
-    "status": "local exact byte and Lua contract checks passed; live verification pending",
+    "status": "local exact byte and contract checks passed; item-chests all-three catalogue runtime pass; tester confirms village shop, inventory and combat card checks without visual or behavioral anomaly; guarded trial only",
     "monitor": "guarded-card-extension/delivery/audit_test37_mesen.lua",
     "output_sha256": {
       "normal": "bff706245ad7bffb899e60e32cbf55e7e8f273e663f06c42e68987c8939c75cc",
@@ -320,6 +321,40 @@
     "output_sha1": {
       "normal": "51fb3e2b8f090275380d7e633b31f8fd1e7ad620",
       "item-chests": "73efba11c5423246ebaf3837f162278980f095b7"
+    },
+    "runtime_session": {
+      "reference": "guarded-card-extension/session-01-live.md",
+      "variant": "item-chests",
+      "sha1": "73efba11c5423246ebaf3837f162278980f095b7",
+      "log_sha256": "476fbe6672b19cb2edafe3e46186d1f0b675ac3b37f92c738434e3566e0fd89c",
+      "frames": 12000,
+      "summaries": 41,
+      "active_controls": 3,
+      "expected_controls": 3,
+      "first_all_controls_summary_frame": 7500,
+      "new_cards_reads": 1791,
+      "new_items_reads": 1686,
+      "new_spells_reads": 3031,
+      "total_canonical_reads": 6508,
+      "old_candidate_hits": 0,
+      "pilot_reads": 0,
+      "pilot_execs": 0,
+      "extension_reads": 0,
+      "extension_execs": 0,
+      "mapping_errors": 0,
+      "resets": 0,
+      "loads": 0,
+      "cast_entry": 1,
+      "cast_canonical": 1,
+      "cast_native": 0,
+      "cast_invalid": 0,
+      "protected_spell_flags_reads": 126,
+      "credits_terminator_reads": 0,
+      "protected_special_spell_reads": 0,
+      "trade_lookup": 0,
+      "trade_oob": 0,
+      "visual_confirmation": true,
+      "user_confirmed_card_shop_inventory_combat": true
     }
   }
 }
