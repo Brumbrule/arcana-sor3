@@ -133,3 +133,8 @@ Tester expressly confirmed no visual or behavioral anomaly in the targeted Test3
 
 
 **Test37 targeted live pass:** [Session 01](guarded-card-extension/session-01-live.md): 12,000 frames, 3/3 positive controls, 6,508 canonical reads (1,791 cards, 1,686 items, 3,031 spells), one canonical cast, zero legacy/pilot/extension hits or mapping errors. Tester confirmed card shop, inventory and battle checks without visual or behavioral anomaly. Full 88-byte experimental card allocation passed observed routes, not production release. 88 experimentally allocated, 2,053 unallocated trial-eligible, zero production-reclaimed. Next proposed trial: 359 old-item bytes.
+
+
+## Test38 — full guarded item-catalogue trial
+
+[Trial plan, exact hash-pinned local generator and read-only monitor](guarded-item-trial/README.md). Extend the confirmed Test37 diagnostic allocation by 359 bytes at $85:EE9A–F000, preserving the original 88 card-marker bytes and reserved $85:F001 / $85:F090 terminators. 447 bytes experimentally occupied; 1,694 spell bytes still unallocated and trial-eligible. Both private variants show only 359 data bytes + four checksum bytes changed and exact rollback to Test37. No intended runtime consumer or gameplay changes; no production reclamation, live verification pending.

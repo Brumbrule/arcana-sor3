@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test38 — Création locale</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;background:#f4f6fa;color:#17233c;max-width:740px;margin:40px auto;padding:0 20px}main{background:white;border:1px solid #dfe4eb;border-radius:12px;padding:24px}button{background:#214a8b;color:white;padding:12px 18px;font:inherit;border:0;border-radius:6px;cursor:pointer}button:disabled{opacity:.5;cursor:default}#status{padding:10px 0;overflow-wrap:anywhere}input{max-width:100%}h1{line-height:1.2}</style></head>
+<body><main><h1>Test38 — essai surveillé de réutilisation mémoire</h1>
+<p>Le marqueur diagnostique occupe les 359 octets de l’ancienne table des objets. Les 88 octets des cartes déjà validés et les terminateurs sont conservés. Les noms, les règles et le code du jeu ne changent pas. Aucun changement de statistiques, ni des coffres, ni du taux de rencontre.</p>
+<ol><li>Sélectionne ta ROM <strong>Test37 exacte</strong> (normale ou CoffresObjets), pas la LateAudit.</li><li>Crée Test38 ; le fichier source reste intact.</li><li>Utilise une sauvegarde ordinaire compatible hors d’un menu actif, et lance le script de surveillance Test38 avant la reprise du jeu ; vérifie les objets en boutique, à l’inventaire et lors de leur utilisation.</li></ol>
+<p>Aucune ROM n'est transmise. Le fichier source reste intact : conserve la Test37 pour revenir en arrière. Arrête le test si le journal signale un CAD_HIT, CAD_PILOT_HIT, CAD_EXTENSION_HIT ou CAD_ITEM_PILOT_HIT.</p>
+<label for="rom">ROM Test37 :</label><br><input type="file" id="rom" accept=".sfc,.smc">
+<p id="status" role="status">En attente du fichier.</p><button id="create" disabled>Créer ma ROM Test38</button>
+</main><script>
+"use strict";
+const VARIANTS={"bff706245ad7bffb899e60e32cbf55e7e8f273e663f06c42e68987c8939c75cc":{"hash":"c18a8984a2422ff66a3b0a2e3b7707308a913f9057f803f6423eaee3201303ef","label":"normal","name":"Arcana_SOR_3.1b9_Test38.sfc"},"cc40db7903b28f2b562671241d708030530818479e8d6aa4a1a0a40c0ad5b51b":{"hash":"4996c56dc58041019500088dbde973824bdb0b026bb5be23c45a12dd60f7a80b","label":"item-chests","name":"Arcana_SOR_3.1b9_Test38_CoffresObjets.sfc"}};
+async function hash(data){if(!globalThis.crypto?.subtle)throw new Error("Ouvre ce fichier dans un navigateur moderne compatible SHA-256.");return [...new Uint8Array(await crypto.subtle.digest("SHA-256",data))].map(x=>x.toString(16).padStart(2,"0")).join("");}
+async function selectVariant(source){if(source.length!==2097152)throw new Error("Taille incorrecte : sélectionne une ROM Test37 sans en-tête.");const v=VARIANTS[await hash(source)];if(!v)throw new Error("Version incorrecte : sélectionne exactement la Test37 normale ou CoffresObjets.");return v;}
+async function patch(source){
+  const v=await selectVariant(source),out=new Uint8Array(source);
+  const start=192154,end=192513,cards=[84, 69, 83, 84, 51, 54, 45, 67, 65, 82, 68, 83, 45, 84, 82, 73, 65, 76, 45, 68, 79, 45, 78, 79, 84, 45, 82, 69, 85, 83, 69, 33, 84, 69, 83, 84, 51, 55, 45, 67, 65, 82, 68, 83, 45, 69, 88, 84, 69, 78, 83, 73, 79, 78, 45, 68, 73, 65, 71, 78, 79, 83, 84, 73, 67, 45, 79, 78, 76, 89, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33, 33];
+  if(!cards.every((b,i)=>out[192568+i]===b))throw new Error("Marqueur cartes Test37 non conforme.");
+  if(out.slice(start,end).some(x=>x!==0))throw new Error("Zone objets non conforme.");
+  const marker=Uint8Array.from("TEST38-ITEMS-DIAGNOSTIC-ONLY-DO-NOT-REUSE!".repeat(10).slice(0,359),c=>c.charCodeAt(0));
+  out.set(marker,start);
+  const view=new DataView(out.buffer);
+  out.set([255,255,0,0],32732);
+  let c=0;for(const b of out)c=(c+b)&65535;
+  view.setUint16(32732,c^65535,true);view.setUint16(32734,c,true);
+  if(await hash(out)!==v.hash)throw new Error("Vérification du résultat échouée.");
+  return out;
+}
+const input=document.getElementById("rom"), status=document.getElementById("status"), button=document.getElementById("create");let source=null,serial=0;
+input.addEventListener("change",async()=>{const id=++serial;source=null;button.disabled=true;if(!input.files.length){status.textContent="En attente du fichier.";return;}status.textContent="Vérification…";try{const bytes=new Uint8Array(await input.files[0].arrayBuffer());const v=await selectVariant(bytes);if(id!==serial)return;source=bytes;status.textContent="Test37 reconnue ("+v.label+"). Prêt.";button.disabled=false;}catch(e){if(id===serial)status.textContent=e.message;}});
+button.addEventListener("click",async()=>{if(!source)return;const id=serial,bytes=source;button.disabled=true;status.textContent="Création et vérification…";try{const v=await selectVariant(bytes),out=await patch(bytes);if(id!==serial)return;const url=URL.createObjectURL(new Blob([out],{type:"application/octet-stream"}));const a=document.createElement("a");a.href=url;a.download=v.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);status.textContent="ROM vérifiée : "+v.name;}catch(e){if(id===serial)status.textContent=e.message;}finally{if(id===serial)button.disabled=false;}});
+</script></body></html>
