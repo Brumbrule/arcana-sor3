@@ -218,7 +218,7 @@
     "changed_bytes_per_variant": 36,
     "checksum_diff_bytes": 4,
     "rollback_exact_both_variants": true,
-    "status": "local exact byte and Lua contract checks passed; live verification pending",
+    "status": "local checks passed; village card catalogue live checkpoint passed; combat and additional controls pending",
     "monitor": "guarded-trial/delivery/audit_test36_mesen.lua",
     "output_sha256": {
       "normal": "10fcc377e23a16adfc5c25c1ab493473ea4c0e8051a22e7621f9453e9e0599fc",
@@ -227,6 +227,27 @@
     "output_sha1": {
       "normal": "d6db566dec9c4e78142c39d2d8c563cad2c33575",
       "item-chests": "feb40ac9be281842d3ee2c8fdaef433b100636ad"
+    },
+    "village_checkpoint": {
+      "reference": "guarded-trial/session-01-live.md",
+      "variant": "item-chests",
+      "sha1": "feb40ac9be281842d3ee2c8fdaef433b100636ad",
+      "frames": 3900,
+      "summaries": 14,
+      "active_controls": 1,
+      "expected_controls": 3,
+      "new_cards_reads": 593,
+      "new_items_reads": 0,
+      "new_spells_reads": 0,
+      "pilot_reads": 0,
+      "pilot_execs": 0,
+      "old_candidate_hits": 0,
+      "mapping_errors": 0,
+      "resets": 0,
+      "loads": 0,
+      "first_control_frame": 798,
+      "first_control_bus": "85FC24",
+      "visual_confirmation": null
     }
   }
 }

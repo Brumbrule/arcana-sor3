@@ -43,3 +43,6 @@ Tested both exact private variants. 36 differing bytes per variant (32 data + 4 
 5. Si `CAD_PILOT_HIT`, `CAD_HIT`, `CAD_MAPPING_ERROR`, ou anomalie : arrête le test, copie le journal et décris l'action. Le moniteur ne suspend pas l'émulateur ni ne modifie les données. Recharge Test35 et la sauvegarde de secours si nécessaire. Même sans anomalie, laisse passer un résumé périodique après ta dernière action, copie le journal. `active=1/3` est acceptable pour les cartes seules ; `3/3` indique que les trois catalogues canoniques ont été effectivement lus, pas une preuve totale. Aucun hit n'est attendu dans les régions retraitées.
 
 No ROM, save, asset or copyrighted text distributed. Runtime confirmation pending. A successful pilot will not by itself prove all old catalogue locations safe for unrestricted production reuse.
+
+
+**Village card checkpoint:** [Session 01](session-01-live.md), 3,900 frames, 593 canonical card reads, zero pilot/retired accesses and mapping errors; one active control. Combat/other controls pending; allocation unchanged.
